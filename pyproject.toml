@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "blindchess-dev"
+version = "0.5.0.dev3"
+description = "Text-only blindfold chess diagnostics for agent state, planning and orchestration"
+requires-python = ">=3.11"
+dependencies = ["chess==1.11.2"]
+readme = "README.md"
+
+[project.optional-dependencies]
+agents = ["smolagents==1.22.0", "autogen-agentchat==0.7.5", "autogen-core==0.7.5"]
+
+[tool.setuptools]
+package-dir = {"" = "harness"}
+py-modules = ["blindchess_paths"]
+
+[tool.setuptools.packages.find]
+where = ["harness"]
+include = ["blindchess_*"]
