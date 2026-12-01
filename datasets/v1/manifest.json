@@ -1,0 +1,7 @@
+{
+  "cases": 10,
+  "source": "harness/blindchess_pilot/tasks.py",
+  "source_sha256": "cefedff98546172e5ee2069b32464602fb08992b4db44766110d8a524bb62383",
+  "cases_sha256": "88ea7918eceb55569a4980cf73396604fac8dc9f188ecf30ee3a83b8f11dafb9",
+  "export": "dataclasses.asdict only; no solving or model inference; runtime still uses original cases()"
+}

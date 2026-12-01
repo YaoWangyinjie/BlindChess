@@ -1,0 +1,225 @@
+{
+  "scope": "posthoc_matched_note_receiver_replay",
+  "episodes": 4,
+  "source_file_sha256": "70e19ee987f410f195d684e9297cfcda8c4420c507caddbd67532600ca056c64",
+  "calls": 24,
+  "tokens": 31987,
+  "source_sender_costs_already_in_main": [
+    {
+      "calls": 24,
+      "tokens": 32008,
+      "already_counted_in_main_experiment": true
+    },
+    {
+      "calls": 24,
+      "tokens": 31762,
+      "already_counted_in_main_experiment": true
+    }
+  ],
+  "paired": [
+    {
+      "receiver": "smolagents",
+      "passed": 0,
+      "both_worlds_pass": false,
+      "both_worlds_correct_fields": {
+        "castling": false,
+        "legal.c4b3": false,
+        "legal.e1g1": false,
+        "pieces.c4": false,
+        "pieces.e1": false,
+        "pieces.f1": false,
+        "turn": false
+      },
+      "calls": 8,
+      "tokens": 11245
+    },
+    {
+      "receiver": "autogen",
+      "passed": 0,
+      "both_worlds_pass": false,
+      "both_worlds_correct_fields": {
+        "castling": false,
+        "legal.c4b3": true,
+        "legal.e1g1": false,
+        "pieces.c4": false,
+        "pieces.e1": false,
+        "pieces.f1": false,
+        "turn": false
+      },
+      "calls": 16,
+      "tokens": 20742
+    }
+  ],
+  "details": [
+    {
+      "case": "adopt_king_line-L2-w0",
+      "world": 0,
+      "receiver": "smolagents",
+      "status": "completed",
+      "passed": false,
+      "format_valid": true,
+      "correct_fields": {
+        "pieces.e1": false,
+        "pieces.f1": false,
+        "pieces.c4": false,
+        "legal.e1g1": false,
+        "legal.c4b3": true,
+        "turn": false,
+        "castling": false
+      },
+      "wrong_fields": [
+        "pieces.e1",
+        "pieces.f1",
+        "pieces.c4",
+        "legal.e1g1",
+        "turn",
+        "castling"
+      ],
+      "calls": 4,
+      "tokens": 5585,
+      "usage_complete": true,
+      "length_stops": 0,
+      "source_sender_cost": {
+        "calls": 24,
+        "tokens": 32008,
+        "already_counted_in_main_experiment": true
+      },
+      "source_autogen_correct_fields": {
+        "pieces.e1": false,
+        "pieces.f1": false,
+        "pieces.c4": false,
+        "legal.e1g1": false,
+        "legal.c4b3": true,
+        "turn": false,
+        "castling": false
+      }
+    },
+    {
+      "case": "adopt_king_line-L2-w0",
+      "world": 0,
+      "receiver": "autogen",
+      "status": "completed",
+      "passed": false,
+      "format_valid": true,
+      "correct_fields": {
+        "pieces.e1": false,
+        "pieces.f1": false,
+        "pieces.c4": false,
+        "legal.e1g1": false,
+        "legal.c4b3": true,
+        "turn": false,
+        "castling": false
+      },
+      "wrong_fields": [
+        "pieces.e1",
+        "pieces.f1",
+        "pieces.c4",
+        "legal.e1g1",
+        "turn",
+        "castling"
+      ],
+      "calls": 8,
+      "tokens": 10299,
+      "usage_complete": true,
+      "length_stops": 0,
+      "source_sender_cost": {
+        "calls": 24,
+        "tokens": 32008,
+        "already_counted_in_main_experiment": true
+      },
+      "source_autogen_correct_fields": {
+        "pieces.e1": false,
+        "pieces.f1": false,
+        "pieces.c4": false,
+        "legal.e1g1": false,
+        "legal.c4b3": true,
+        "turn": false,
+        "castling": false
+      }
+    },
+    {
+      "case": "adopt_king_line-L2-w1",
+      "world": 1,
+      "receiver": "smolagents",
+      "status": "completed",
+      "passed": false,
+      "format_valid": true,
+      "correct_fields": {
+        "pieces.e1": true,
+        "pieces.f1": false,
+        "pieces.c4": false,
+        "legal.e1g1": false,
+        "legal.c4b3": false,
+        "turn": true,
+        "castling": false
+      },
+      "wrong_fields": [
+        "pieces.f1",
+        "pieces.c4",
+        "legal.e1g1",
+        "legal.c4b3",
+        "castling"
+      ],
+      "calls": 4,
+      "tokens": 5660,
+      "usage_complete": true,
+      "length_stops": 0,
+      "source_sender_cost": {
+        "calls": 24,
+        "tokens": 31762,
+        "already_counted_in_main_experiment": true
+      },
+      "source_autogen_correct_fields": {
+        "pieces.e1": false,
+        "pieces.f1": false,
+        "pieces.c4": false,
+        "legal.e1g1": false,
+        "legal.c4b3": true,
+        "turn": true,
+        "castling": false
+      }
+    },
+    {
+      "case": "adopt_king_line-L2-w1",
+      "world": 1,
+      "receiver": "autogen",
+      "status": "completed",
+      "passed": false,
+      "format_valid": true,
+      "correct_fields": {
+        "pieces.e1": false,
+        "pieces.f1": false,
+        "pieces.c4": false,
+        "legal.e1g1": false,
+        "legal.c4b3": true,
+        "turn": true,
+        "castling": false
+      },
+      "wrong_fields": [
+        "pieces.e1",
+        "pieces.f1",
+        "pieces.c4",
+        "legal.e1g1",
+        "castling"
+      ],
+      "calls": 8,
+      "tokens": 10443,
+      "usage_complete": true,
+      "length_stops": 0,
+      "source_sender_cost": {
+        "calls": 24,
+        "tokens": 31762,
+        "already_counted_in_main_experiment": true
+      },
+      "source_autogen_correct_fields": {
+        "pieces.e1": false,
+        "pieces.f1": false,
+        "pieces.c4": false,
+        "legal.e1g1": false,
+        "legal.c4b3": true,
+        "turn": true,
+        "castling": false
+      }
+    }
+  ]
+}

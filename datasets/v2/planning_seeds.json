@@ -1,0 +1,627 @@
+{
+  "generator_version": "composed-branching-mate2-v1",
+  "search_seed": 20261124,
+  "requested": 18,
+  "trials_examined": 2162,
+  "positions": [
+    {
+      "initial_fen": "3k4/8/8/3K4/8/8/1p4Q1/8 w - - 0 1",
+      "search_trial": 129,
+      "solution": {
+        "d5d6": {
+          "d8e8": [
+            "g2g8"
+          ],
+          "d8c8": [
+            "g2a8"
+          ],
+          "b2b1q": [
+            "g2g8"
+          ],
+          "b2b1r": [
+            "g2g8"
+          ],
+          "b2b1b": [
+            "g2a8",
+            "g2g8"
+          ],
+          "b2b1n": [
+            "g2a8",
+            "g2g8"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 4,
+        "legal_first_moves": 26,
+        "winning_first_moves": 1,
+        "min_defenses": 6,
+        "max_defenses": 6,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "5K2/3p4/1B2Q3/7k/p7/8/8/8 w - - 0 1",
+      "search_trial": 140,
+      "solution": {
+        "e6f5": {
+          "h5h6": [
+            "b6e3"
+          ],
+          "h5h4": [
+            "b6f2"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 36,
+        "winning_first_moves": 1,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "6Q1/8/8/8/3N2K1/8/1p5k/8 w - - 0 1",
+      "search_trial": 162,
+      "solution": {
+        "g4f3": {
+          "h2h3": [
+            "g8g3",
+            "g8h7",
+            "g8h8"
+          ],
+          "h2h1": [
+            "g8g2"
+          ],
+          "b2b1q": [
+            "g8g2"
+          ],
+          "b2b1r": [
+            "g8g2"
+          ],
+          "b2b1b": [
+            "g8g2"
+          ],
+          "b2b1n": [
+            "g8g2"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 5,
+        "legal_first_moves": 31,
+        "winning_first_moves": 1,
+        "min_defenses": 6,
+        "max_defenses": 6,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "8/6p1/3B4/pQ1K4/8/8/8/3k4 w - - 0 1",
+      "search_trial": 332,
+      "solution": {
+        "b5d3": {
+          "d1e1": [
+            "d6g3"
+          ],
+          "d1c1": [
+            "d6a3"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 36,
+        "winning_first_moves": 1,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "5K1k/8/8/p5b1/8/8/5P2/5Q2 w - - 0 1",
+      "search_trial": 335,
+      "solution": {
+        "f1h3": {
+          "g5h6": [
+            "h3h6"
+          ],
+          "g5h4": [
+            "h3h4"
+          ]
+        },
+        "f1h1": {
+          "g5h6": [
+            "h1h6"
+          ],
+          "g5h4": [
+            "h1h4"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 18,
+        "winning_first_moves": 2,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "8/7B/8/8/3K3Q/8/p2p4/6k1 w - - 0 1",
+      "search_trial": 436,
+      "solution": {
+        "h4g3": {
+          "g1h1": [
+            "h7e4"
+          ],
+          "g1f1": [
+            "h7d3"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 30,
+        "winning_first_moves": 1,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "8/7Q/8/8/4K3/8/8/4k3 w - - 0 1",
+      "search_trial": 456,
+      "solution": {
+        "e4e3": {
+          "e1f1": [
+            "h7h1"
+          ],
+          "e1d1": [
+            "h7b1"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 3,
+        "legal_first_moves": 25,
+        "winning_first_moves": 1,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "8/p7/5Q2/B5p1/8/3K4/k7/8 w - - 0 1",
+      "search_trial": 580,
+      "solution": {
+        "d3c2": {
+          "a2a3": [
+            "f6a1"
+          ],
+          "a7a6": [
+            "f6b2"
+          ],
+          "g5g4": [
+            "f6b2"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 39,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "2k5/3pK3/8/3Q4/4p3/4B3/8/8 w - - 0 1",
+      "search_trial": 780,
+      "solution": {
+        "e3a7": {
+          "c8c7": [
+            "d5d7"
+          ],
+          "d7d6": [
+            "d5c6"
+          ],
+          "e4e3": [
+            "d5d7"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 39,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "2k5/5Q2/8/2K5/8/8/8/8 w - - 0 1",
+      "search_trial": 952,
+      "solution": {
+        "c5c6": {
+          "c8d8": [
+            "f7d7",
+            "f7f8"
+          ],
+          "c8b8": [
+            "f7b7"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 3,
+        "legal_first_moves": 31,
+        "winning_first_moves": 1,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "8/8/1Q6/8/p3p3/3K4/5B2/k7 w - - 0 1",
+      "search_trial": 1260,
+      "solution": {
+        "d3c2": {
+          "a1a2": [
+            "b6b2"
+          ],
+          "e4e3": [
+            "b6b1",
+            "b6b2"
+          ],
+          "a4a3": [
+            "b6b1"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 8,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "1b6/8/7p/8/2KP4/8/4Q3/1k6 w - - 0 1",
+      "search_trial": 1311,
+      "solution": {
+        "c4c3": {
+          "b8c7": [
+            "e2b2"
+          ],
+          "b8a7": [
+            "e2b2"
+          ],
+          "b8d6": [
+            "e2b2"
+          ],
+          "b8e5": [
+            "e2b2"
+          ],
+          "b8f4": [
+            "e2b2"
+          ],
+          "b8g3": [
+            "e2b2"
+          ],
+          "b8h2": [
+            "e2b2"
+          ],
+          "b1c1": [
+            "e2c2",
+            "e2e1",
+            "e2f1"
+          ],
+          "b1a1": [
+            "e2b2"
+          ],
+          "h6h5": [
+            "e2b2"
+          ]
+        },
+        "c4b3": {
+          "b8c7": [
+            "e2b2",
+            "e2d1",
+            "e2e1",
+            "e2f1"
+          ],
+          "b8a7": [
+            "e2b2",
+            "e2d1",
+            "e2e1",
+            "e2f1"
+          ],
+          "b8d6": [
+            "e2b2",
+            "e2d1",
+            "e2e1",
+            "e2f1"
+          ],
+          "b8e5": [
+            "e2b2",
+            "e2d1",
+            "e2e1",
+            "e2f1"
+          ],
+          "b8f4": [
+            "e2b2"
+          ],
+          "b8g3": [
+            "e2b2",
+            "e2d1"
+          ],
+          "b8h2": [
+            "e2b2",
+            "e2d1",
+            "e2e1",
+            "e2f1"
+          ],
+          "b1c1": [
+            "e2c2",
+            "e2e1"
+          ],
+          "b1a1": [
+            "e2a2",
+            "e2b2",
+            "e2d1",
+            "e2e1",
+            "e2f1"
+          ],
+          "h6h5": [
+            "e2b2",
+            "e2d1",
+            "e2e1",
+            "e2f1"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 28,
+        "winning_first_moves": 2,
+        "min_defenses": 10,
+        "max_defenses": 10,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "1Q6/8/3p4/8/8/3K4/8/2Nk4 w - - 0 1",
+      "search_trial": 1354,
+      "solution": {
+        "b8a7": {
+          "d1e1": [
+            "a7g1"
+          ],
+          "d1c1": [
+            "a7a1"
+          ],
+          "d6d5": [
+            "a7g1"
+          ]
+        },
+        "b8b2": {
+          "d1e1": [
+            "b2e2"
+          ],
+          "d6d5": [
+            "b2d2"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 5,
+        "legal_first_moves": 25,
+        "winning_first_moves": 2,
+        "min_defenses": 2,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "8/7k/8/2p1K3/8/6Q1/8/8 w - - 0 1",
+      "search_trial": 1609,
+      "solution": {
+        "e5f6": {
+          "h7h8": [
+            "g3g7"
+          ],
+          "h7h6": [
+            "g3g6",
+            "g3h2",
+            "g3h3",
+            "g3h4"
+          ],
+          "c5c4": [
+            "g3g7"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 4,
+        "legal_first_moves": 26,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "8/7N/1p6/k1KQ4/8/8/8/8 w - - 0 1",
+      "search_trial": 1650,
+      "solution": {
+        "c5c4": {
+          "a5a6": [
+            "d5a8"
+          ],
+          "a5a4": [
+            "d5a8"
+          ],
+          "b6b5": [
+            "d5b5"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 5,
+        "legal_first_moves": 4,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "6k1/8/2Q2K2/8/8/4N2p/8/8 w - - 0 1",
+      "search_trial": 1810,
+      "solution": {
+        "c6d7": {
+          "g8h8": [
+            "d7g7"
+          ],
+          "g8f8": [
+            "d7c8",
+            "d7d8",
+            "d7f7"
+          ],
+          "h3h2": [
+            "d7g7"
+          ]
+        },
+        "c6c7": {
+          "g8h8": [
+            "c7g7"
+          ],
+          "g8f8": [
+            "c7b8",
+            "c7c8",
+            "c7d8",
+            "c7f7"
+          ],
+          "h3h2": [
+            "c7g7"
+          ]
+        },
+        "c6b7": {
+          "g8h8": [
+            "b7g7"
+          ],
+          "g8f8": [
+            "b7a8",
+            "b7b8",
+            "b7c8",
+            "b7f7"
+          ],
+          "h3h2": [
+            "b7g7"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 5,
+        "legal_first_moves": 36,
+        "winning_first_moves": 3,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      }
+    },
+    {
+      "initial_fen": "8/8/7k/p3K2N/8/8/6Q1/8 w - - 0 1",
+      "search_trial": 1826,
+      "solution": {
+        "e5f6": {
+          "h6h7": [
+            "g2g7"
+          ],
+          "h6h5": [
+            "g2g5",
+            "g2h3"
+          ],
+          "a5a4": [
+            "g2g6"
+          ]
+        },
+        "e5f5": {
+          "h6h7": [
+            "g2g7"
+          ],
+          "h6h5": [
+            "g2g5",
+            "g2h1",
+            "g2h2",
+            "g2h3"
+          ],
+          "a5a4": [
+            "g2g6"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 5,
+        "legal_first_moves": 35,
+        "winning_first_moves": 2,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 3,
+        "max_required_distinct_continuations": 3
+      }
+    },
+    {
+      "initial_fen": "8/8/pQ6/8/3K4/k7/8/8 w - - 0 1",
+      "search_trial": 2161,
+      "solution": {
+        "d4c3": {
+          "a3a4": [
+            "b6a6",
+            "b6b4"
+          ],
+          "a3a2": [
+            "b6b2"
+          ],
+          "a6a5": [
+            "b6a5",
+            "b6b3"
+          ]
+        }
+      },
+      "complexity": {
+        "pieces": 4,
+        "legal_first_moves": 27,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 3,
+        "max_required_distinct_continuations": 3
+      }
+    }
+  ]
+}

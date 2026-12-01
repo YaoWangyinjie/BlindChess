@@ -1,0 +1,358 @@
+{
+  "date": "2026-11-30",
+  "scope": "isolated_codex_structural_hard_case_diagnostic",
+  "cases_sha256": "ca04302f349ec9b557d672b654850c8abff3fd0fabe972b7d3a61b57f7cc5cff",
+  "jobs": [
+    {
+      "episode": "H001",
+      "case": "new-rebase_proposal-L1-w0",
+      "condition": "stream",
+      "level": 1,
+      "domain": "dialogue",
+      "track": "state"
+    },
+    {
+      "episode": "H002",
+      "case": "new-rebase_proposal-L1-w0",
+      "condition": "gold",
+      "level": 1,
+      "domain": "dialogue",
+      "track": "state"
+    },
+    {
+      "episode": "H003",
+      "case": "new-rebase_proposal-L2-w0",
+      "condition": "stream",
+      "level": 2,
+      "domain": "dialogue",
+      "track": "state"
+    },
+    {
+      "episode": "H004",
+      "case": "new-rebase_proposal-L2-w0",
+      "condition": "gold",
+      "level": 2,
+      "domain": "dialogue",
+      "track": "state"
+    },
+    {
+      "episode": "H005",
+      "case": "new-rebase_proposal-L3-w0",
+      "condition": "stream",
+      "level": 3,
+      "domain": "dialogue",
+      "track": "state"
+    },
+    {
+      "episode": "H006",
+      "case": "new-rebase_proposal-L3-w0",
+      "condition": "gold",
+      "level": 3,
+      "domain": "dialogue",
+      "track": "state"
+    },
+    {
+      "episode": "H007",
+      "case": "new-rebase_proposal-L4-w0",
+      "condition": "stream",
+      "level": 4,
+      "domain": "dialogue",
+      "track": "state"
+    },
+    {
+      "episode": "H008",
+      "case": "new-rebase_proposal-L4-w0",
+      "condition": "gold",
+      "level": 4,
+      "domain": "dialogue",
+      "track": "state"
+    },
+    {
+      "episode": "H009",
+      "case": "new-rebase_proposal-L2-w0",
+      "condition": "summary",
+      "level": 2,
+      "domain": "dialogue",
+      "track": "memory"
+    },
+    {
+      "episode": "H010",
+      "case": "new-rebase_proposal-L2-w1",
+      "condition": "summary",
+      "level": 2,
+      "domain": "dialogue",
+      "track": "memory"
+    },
+    {
+      "episode": "H011",
+      "case": "plan-l1-scholars-color_mirror",
+      "condition": "full",
+      "level": 1,
+      "domain": "planning",
+      "track": "planning"
+    },
+    {
+      "episode": "H012",
+      "case": "plan-l1-scholars-color_mirror",
+      "condition": "gold",
+      "level": 1,
+      "domain": "planning",
+      "track": "planning"
+    },
+    {
+      "episode": "H013",
+      "case": "plan-l2-queen-knight-file_mirror",
+      "condition": "full",
+      "level": 2,
+      "domain": "planning",
+      "track": "planning"
+    },
+    {
+      "episode": "H014",
+      "case": "plan-l2-queen-knight-file_mirror",
+      "condition": "gold",
+      "level": 2,
+      "domain": "planning",
+      "track": "planning"
+    },
+    {
+      "episode": "H015",
+      "case": "plan-l3-bishop-switch-file_mirror",
+      "condition": "full",
+      "level": 3,
+      "domain": "planning",
+      "track": "planning"
+    },
+    {
+      "episode": "H016",
+      "case": "plan-l3-bishop-switch-file_mirror",
+      "condition": "gold",
+      "level": 3,
+      "domain": "planning",
+      "track": "planning"
+    },
+    {
+      "episode": "H017",
+      "case": "plan-l4-rook-pair-color_mirror",
+      "condition": "full",
+      "level": 4,
+      "domain": "planning",
+      "track": "planning"
+    },
+    {
+      "episode": "H018",
+      "case": "plan-l4-rook-pair-color_mirror",
+      "condition": "gold",
+      "level": 4,
+      "domain": "planning",
+      "track": "planning"
+    },
+    {
+      "episode": "H019",
+      "case": "new-cooperation-evidence_routing-00-lost-L2",
+      "condition": "autonomous",
+      "level": 2,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H020",
+      "case": "new-cooperation-evidence_routing-00-lost-L2",
+      "condition": "centralized",
+      "level": 2,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H021",
+      "case": "new-cooperation-evidence_routing-00-lost-L3",
+      "condition": "autonomous",
+      "level": 3,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H022",
+      "case": "new-cooperation-evidence_routing-00-lost-L3",
+      "condition": "centralized",
+      "level": 3,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H023",
+      "case": "new-cooperation-evidence_routing-00-lost-L4",
+      "condition": "autonomous",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H024",
+      "case": "new-cooperation-evidence_routing-00-lost-L4",
+      "condition": "centralized",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H025",
+      "case": "new-cooperation-evidence_routing-00-lost-L4",
+      "condition": "no_communication",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H026",
+      "case": "new-cooperation-evidence_routing-00-retained-L4",
+      "condition": "autonomous",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H027",
+      "case": "new-cooperation-evidence_routing-00-retained-L4",
+      "condition": "centralized",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H028",
+      "case": "new-cooperation-evidence_routing-00-retained-L4",
+      "condition": "no_communication",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H029",
+      "case": "new-cooperation-evidence_routing-00-white-retained-black-lost-L4",
+      "condition": "autonomous",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H030",
+      "case": "new-cooperation-evidence_routing-00-white-retained-black-lost-L4",
+      "condition": "centralized",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H031",
+      "case": "new-cooperation-evidence_routing-00-white-retained-black-lost-L4",
+      "condition": "no_communication",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H032",
+      "case": "new-cooperation-evidence_routing-00-white-lost-black-retained-L4",
+      "condition": "autonomous",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H033",
+      "case": "new-cooperation-evidence_routing-00-white-lost-black-retained-L4",
+      "condition": "centralized",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    },
+    {
+      "episode": "H034",
+      "case": "new-cooperation-evidence_routing-00-white-lost-black-retained-L4",
+      "condition": "no_communication",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration"
+    }
+  ],
+  "selection": [
+    {
+      "case": "new-rebase_proposal-L1-w0",
+      "criterion": "maximum source event count among context/dialogue at level, world=0 fixed before outcomes",
+      "events": 7
+    },
+    {
+      "case": "new-rebase_proposal-L2-w0",
+      "criterion": "maximum source event count among context/dialogue at level, world=0 fixed before outcomes",
+      "events": 16
+    },
+    {
+      "case": "new-rebase_proposal-L3-w0",
+      "criterion": "maximum source event count among context/dialogue at level, world=0 fixed before outcomes",
+      "events": 56
+    },
+    {
+      "case": "new-rebase_proposal-L4-w0",
+      "criterion": "maximum source event count among context/dialogue at level, world=0 fixed before outcomes",
+      "events": 171
+    },
+    {
+      "case": "plan-l1-scholars-color_mirror",
+      "criterion": "lexicographic maximum full-tree call bound, maximum defense fanout, legal first-move count, then stable case id",
+      "structural_key": [
+        2,
+        0,
+        43,
+        "plan-l1-scholars-color_mirror"
+      ]
+    },
+    {
+      "case": "plan-l2-queen-knight-file_mirror",
+      "criterion": "lexicographic maximum full-tree call bound, maximum defense fanout, legal first-move count, then stable case id",
+      "structural_key": [
+        8,
+        1,
+        32,
+        "plan-l2-queen-knight-file_mirror"
+      ]
+    },
+    {
+      "case": "plan-l3-bishop-switch-file_mirror",
+      "criterion": "lexicographic maximum full-tree call bound, maximum defense fanout, legal first-move count, then stable case id",
+      "structural_key": [
+        30,
+        3,
+        39,
+        "plan-l3-bishop-switch-file_mirror"
+      ]
+    },
+    {
+      "case": "plan-l4-rook-pair-color_mirror",
+      "criterion": "lexicographic maximum full-tree call bound, maximum defense fanout, legal first-move count, then stable case id",
+      "structural_key": [
+        77,
+        3,
+        31,
+        "plan-l4-rook-pair-color_mirror"
+      ]
+    }
+  ],
+  "candidate": "fresh Codex collaboration contexts with fork_turns=none; no model override",
+  "repeats": 1,
+  "candidate_tools": [],
+  "limitations": [
+    "Difficulty is structural, not an empirically proven ranking.",
+    "Single worlds at most levels; only memory L2 and cooperation L4 have complete world groups.",
+    "Native reference/smolagents/AutoGen adapters are not being compared in this external transport study.",
+    "No private reasoning snapshot or independent token/tool-call audit is available.",
+    "Context and instruction isolation does not revoke operating-system tool capabilities."
+  ],
+  "analysis_plan": [
+    "Separate JSON/schema failures, incorrect state fields, first observed probe error, note bytes and post-reset results.",
+    "Compare stream and gold for same cases, without treating the single trial as causal proof.",
+    "Separate legal/winning first action, contingent policy correctness, actual continuations and commitment consistency.",
+    "Compare autonomous, centralized, and no_communication on complete four-world L4 family.",
+    "Report null results, infrastructure faults, missing opportunities and all protocol deviations."
+  ]
+}

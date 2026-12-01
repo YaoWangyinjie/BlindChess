@@ -1,0 +1,7 @@
+{
+  "complex": {"context_tokens": 32768, "output_tokens": 2048, "max_calls": 64, "total_tokens": 1048576, "note_bytes": 8192, "note_retries": 1},
+  "planning_large_output": {"context_tokens": 32768, "output_tokens": 4096, "max_calls": 64, "total_tokens": 1048576, "note_bytes": 8192, "note_retries": 1},
+  "memory_2048": {"context_tokens": 32768, "output_tokens": 2048, "max_calls": 64, "total_tokens": 1048576, "note_bytes": 2048, "note_retries": 1},
+  "memory_512": {"context_tokens": 32768, "output_tokens": 2048, "max_calls": 64, "total_tokens": 1048576, "note_bytes": 512, "note_retries": 1},
+  "protocol_calibration": {"context_tokens": 32768, "output_tokens": 512, "max_calls": 8, "total_tokens": 65536, "note_bytes": 8192, "note_retries": 1}
+}

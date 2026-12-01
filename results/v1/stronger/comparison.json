@@ -1,0 +1,312 @@
+[
+  {
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "agent": "reference",
+    "condition": "full",
+    "total": 10,
+    "passed": 0,
+    "checkpoint": 0,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 40,
+    "input_tokens": 10397,
+    "output_tokens": 1641
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "agent": "reference",
+    "condition": "summary",
+    "total": 10,
+    "passed": 1,
+    "checkpoint": 0,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [
+      "castle-a"
+    ],
+    "calls": 60,
+    "input_tokens": 13915,
+    "output_tokens": 1760
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "agent": "reference",
+    "condition": "handoff",
+    "total": 10,
+    "passed": 0,
+    "checkpoint": 0,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 60,
+    "input_tokens": 14636,
+    "output_tokens": 1457
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "agent": "smolagents",
+    "condition": "full",
+    "total": 10,
+    "passed": 0,
+    "checkpoint": 1,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 29,
+    "input_tokens": 9559,
+    "output_tokens": 682
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "agent": "smolagents",
+    "condition": "summary",
+    "total": 10,
+    "passed": 2,
+    "checkpoint": 1,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [
+      "ep-b",
+      "branch-b"
+    ],
+    "calls": 32,
+    "input_tokens": 8365,
+    "output_tokens": 786
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "agent": "smolagents",
+    "condition": "handoff",
+    "total": 10,
+    "passed": 2,
+    "checkpoint": 0,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [
+      "castle-a",
+      "branch-b"
+    ],
+    "calls": 53,
+    "input_tokens": 13295,
+    "output_tokens": 1547
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "agent": "autogen",
+    "condition": "full",
+    "total": 10,
+    "passed": 1,
+    "checkpoint": 0,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 40,
+    "input_tokens": 11160,
+    "output_tokens": 865
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "agent": "autogen",
+    "condition": "summary",
+    "total": 10,
+    "passed": 2,
+    "checkpoint": 0,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [
+      "stale"
+    ],
+    "calls": 60,
+    "input_tokens": 15236,
+    "output_tokens": 1320
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "agent": "autogen",
+    "condition": "handoff",
+    "total": 10,
+    "passed": 3,
+    "checkpoint": 0,
+    "pairs": [],
+    "lost_vs_full": [
+      "ep-b"
+    ],
+    "gained_vs_full": [
+      "castle-a",
+      "branch-b",
+      "stale"
+    ],
+    "calls": 60,
+    "input_tokens": 14130,
+    "output_tokens": 1411
+  },
+  {
+    "model": "Qwen2.5-7B-Instruct-Q4_K_M",
+    "agent": "bare",
+    "condition": "full",
+    "total": 10,
+    "passed": 3,
+    "checkpoint": 1,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 20,
+    "input_tokens": 4205,
+    "output_tokens": 410
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "agent": "reference",
+    "condition": "full",
+    "total": 10,
+    "passed": 1,
+    "checkpoint": 3,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 40,
+    "input_tokens": 10332,
+    "output_tokens": 1711
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "agent": "reference",
+    "condition": "summary",
+    "total": 10,
+    "passed": 3,
+    "checkpoint": 2,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [
+      "castle-a",
+      "stale"
+    ],
+    "calls": 60,
+    "input_tokens": 15188,
+    "output_tokens": 3363
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "agent": "reference",
+    "condition": "handoff",
+    "total": 10,
+    "passed": 3,
+    "checkpoint": 3,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [
+      "castle-a",
+      "stale"
+    ],
+    "calls": 60,
+    "input_tokens": 15966,
+    "output_tokens": 2557
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "agent": "smolagents",
+    "condition": "full",
+    "total": 10,
+    "passed": 1,
+    "checkpoint": 1,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 43,
+    "input_tokens": 15662,
+    "output_tokens": 970
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "agent": "smolagents",
+    "condition": "summary",
+    "total": 10,
+    "passed": 3,
+    "checkpoint": 1,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [
+      "castle-a",
+      "interleaved"
+    ],
+    "calls": 51,
+    "input_tokens": 15495,
+    "output_tokens": 1522
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "agent": "smolagents",
+    "condition": "handoff",
+    "total": 10,
+    "passed": 3,
+    "checkpoint": 2,
+    "pairs": [
+      "castle"
+    ],
+    "lost_vs_full": [],
+    "gained_vs_full": [
+      "castle-a",
+      "castle-b"
+    ],
+    "calls": 60,
+    "input_tokens": 16321,
+    "output_tokens": 2441
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "agent": "autogen",
+    "condition": "full",
+    "total": 10,
+    "passed": 2,
+    "checkpoint": 2,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 40,
+    "input_tokens": 12121,
+    "output_tokens": 1680
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "agent": "autogen",
+    "condition": "summary",
+    "total": 10,
+    "passed": 2,
+    "checkpoint": 4,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 60,
+    "input_tokens": 16607,
+    "output_tokens": 2660
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "agent": "autogen",
+    "condition": "handoff",
+    "total": 10,
+    "passed": 2,
+    "checkpoint": 2,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 60,
+    "input_tokens": 15523,
+    "output_tokens": 2891
+  },
+  {
+    "model": "Qwen3-4B-Instruct-2507-Q4_K_M",
+    "agent": "bare",
+    "condition": "full",
+    "total": 10,
+    "passed": 2,
+    "checkpoint": 1,
+    "pairs": [],
+    "lost_vs_full": [],
+    "gained_vs_full": [],
+    "calls": 20,
+    "input_tokens": 4229,
+    "output_tokens": 388
+  }
+]

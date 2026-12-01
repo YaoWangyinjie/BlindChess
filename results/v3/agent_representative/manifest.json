@@ -1,0 +1,546 @@
+{
+  "version": 1,
+  "scope": "representative_agent_development",
+  "model": "q3",
+  "weights": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "budget": {
+    "context_tokens": 16384,
+    "output_tokens": 512,
+    "max_calls": 192,
+    "total_tokens": 1048576,
+    "note_bytes": 4096,
+    "note_retries": 0
+  },
+  "seed": 20261125,
+  "temperature": 0,
+  "server_seed": 42,
+  "device": "Vulkan1",
+  "cases_sha256": "fe24bdf9611e6a5376e82208d0217ec1a57f813a67270982ef06f42b5c3f850c",
+  "source_hashes": {
+    "blindchess_pilot/local_runtime.py": "3ab7e5977e475a9e0d7409175ca191f2611449c0e1de7f66c8f946a6b61ce9ec",
+    "blindchess_pilot/model.py": "1256350c710b6dc5f25c9384efd3fe05c96c3baf0b9987bda1583f18e0d06380",
+    "blindchess_v2/adapters.py": "cc34e5547b66d6822d013c7d4516cb0a4b8afcf0cbc7879867e43ccb02b54069",
+    "blindchess_v2/budget.py": "af91f0ba6fe860f245422dc0529b2844fd9230cf6ed3630e113eda1d94bb69bc",
+    "blindchess_v2/core.py": "6bdacbcdaea2da4a17d81bb8e6ca5cee9d03ad4e333b3de689293b9f6acc2f35",
+    "blindchess_v3/__init__.py": "cd77ef6800fe2ee6501b37d891cc3fc9eb227dddaf8b6c5bc6e09e4d2b3a6553",
+    "blindchess_v3/calibrate.py": "994602f0c0ce75854c7773875972787864a2bfddb1eeab5896fc1419e63ee46a",
+    "blindchess_v3/contract.py": "c8129ab6932ea2a2d727301615bf416ca0b46c3cdbd30a3670d4eacc430af692",
+    "blindchess_v3/dialogue.py": "15d9c39f63eca8d89d6e1fd2cc6fe7c6ad67e126d1a6174361cf837ab263b519",
+    "blindchess_v3/ladder.py": "aa2887456b622598b6f9346e544c7e65cf5b81262d343487c098fa41883c78c8",
+    "blindchess_v3/plans.py": "35d71ea15042c2b7d6a6b4cc4bb2b342ff751118403f5ffbb13e68042be59c7e",
+    "blindchess_v3/representative.py": "3ae83f3eac89577e5833acdcb9226c43227de624f93100ca2fb010e3588ef8d4",
+    "blindchess_v3/run.py": "ce499740f2c58c0e02c8f058ab4f9832a1d1b3a2d749f5c6b1a92f5ae586af11",
+    "blindchess_v3/session_agents.py": "7bd0fc9dd77fdafcb93585e9c0abe57a36a7bf2425d0f1ca2033b92a3102b6d0",
+    "blindchess_v3/sessions.py": "00ff04fc816956ebb755c3c015bd6cc57ef2c23dd7f562c26f6c7f0afbe3f943"
+  },
+  "adapter_versions": {
+    "smolagents": "1.22.0",
+    "autogen-agentchat": "0.7.5",
+    "autogen-core": "0.7.5"
+  },
+  "reference_workflow_version": 2,
+  "protocol_sha256": "0fcb3b38e056b102f8c2f05565c8e04d36b97f8dafd4ebc80a6b597c52ea8044",
+  "max_model_calls": 1046,
+  "jobs": [
+    {
+      "job_id": "cross_handoff:adopt_king_line-L2-w1:handoff:reference:autogen",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "handoff",
+      "agent": "reference",
+      "receiver": "autogen",
+      "scenario": "cross_handoff",
+      "max_environment_calls": 10,
+      "max_model_calls": 32
+    },
+    {
+      "job_id": "cross_handoff:adopt_king_line-L2-w0:handoff:reference:autogen",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "handoff",
+      "agent": "reference",
+      "receiver": "autogen",
+      "scenario": "cross_handoff",
+      "max_environment_calls": 10,
+      "max_model_calls": 32
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:retain_note:reference:reference",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "retain_note",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 40
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:retain_note:reference:reference",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "retain_note",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 40
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:gold:reference:reference",
+      "case": "rook_return-L1-w0",
+      "condition": "gold",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "continuous_state",
+      "max_environment_calls": 1,
+      "max_model_calls": 4
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:gold:reference:reference",
+      "case": "rook_return-L1-w1",
+      "condition": "gold",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "continuous_state",
+      "max_environment_calls": 1,
+      "max_model_calls": 4
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:full:bare:bare",
+      "case": "plan-l3-queen-block",
+      "condition": "full",
+      "agent": "bare",
+      "receiver": "bare",
+      "scenario": "branch_planning",
+      "max_environment_calls": 7,
+      "max_model_calls": 7
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:reference:reference",
+      "case": "plan-l3-queen-block",
+      "condition": "given_plan",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "branch_planning",
+      "max_environment_calls": 9,
+      "max_model_calls": 36
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:gold:autogen:autogen",
+      "case": "rook_return-L1-w0",
+      "condition": "gold",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "continuous_state",
+      "max_environment_calls": 1,
+      "max_model_calls": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:gold:autogen:autogen",
+      "case": "rook_return-L1-w1",
+      "condition": "gold",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "continuous_state",
+      "max_environment_calls": 1,
+      "max_model_calls": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:gold:bare:bare",
+      "case": "plan-l3-queen-block",
+      "condition": "gold",
+      "agent": "bare",
+      "receiver": "bare",
+      "scenario": "branch_planning",
+      "max_environment_calls": 7,
+      "max_model_calls": 7
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:retain_note:smolagents:smolagents",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "retain_note",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 30
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:retain_note:smolagents:smolagents",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "retain_note",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 30
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:full:reference:reference",
+      "case": "plan-l3-queen-block",
+      "condition": "full",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "branch_planning",
+      "max_environment_calls": 7,
+      "max_model_calls": 28
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:full:autogen:autogen",
+      "case": "plan-l3-queen-block",
+      "condition": "full",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "branch_planning",
+      "max_environment_calls": 7,
+      "max_model_calls": 14
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:bare:bare",
+      "case": "plan-l3-queen-block",
+      "condition": "given_plan",
+      "agent": "bare",
+      "receiver": "bare",
+      "scenario": "branch_planning",
+      "max_environment_calls": 9,
+      "max_model_calls": 9
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:gold:smolagents:smolagents",
+      "case": "rook_return-L1-w0",
+      "condition": "gold",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "continuous_state",
+      "max_environment_calls": 1,
+      "max_model_calls": 3
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:gold:smolagents:smolagents",
+      "case": "rook_return-L1-w1",
+      "condition": "gold",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "continuous_state",
+      "max_environment_calls": 1,
+      "max_model_calls": 3
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:autogen:autogen",
+      "case": "plan-l3-queen-block",
+      "condition": "given_plan",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "branch_planning",
+      "max_environment_calls": 9,
+      "max_model_calls": 18
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:full:smolagents:smolagents",
+      "case": "plan-l3-queen-block",
+      "condition": "full",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "branch_planning",
+      "max_environment_calls": 7,
+      "max_model_calls": 21
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:gold_memory:smolagents:smolagents",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "gold_memory",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 30
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:gold_memory:smolagents:smolagents",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "gold_memory",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 30
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:gold:reference:reference",
+      "case": "plan-l3-queen-block",
+      "condition": "gold",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "branch_planning",
+      "max_environment_calls": 7,
+      "max_model_calls": 28
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:gold:smolagents:smolagents",
+      "case": "plan-l3-queen-block",
+      "condition": "gold",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "branch_planning",
+      "max_environment_calls": 7,
+      "max_model_calls": 21
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:summary:reference:reference",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "summary",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 40
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:summary:reference:reference",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "summary",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 40
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:stream:reference:reference",
+      "case": "rook_return-L1-w0",
+      "condition": "stream",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "continuous_state",
+      "max_environment_calls": 6,
+      "max_model_calls": 24
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:stream:reference:reference",
+      "case": "rook_return-L1-w1",
+      "condition": "stream",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "continuous_state",
+      "max_environment_calls": 6,
+      "max_model_calls": 24
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:summary:autogen:autogen",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "summary",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 20
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:summary:autogen:autogen",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "summary",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 20
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:stream:smolagents:smolagents",
+      "case": "rook_return-L1-w0",
+      "condition": "stream",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "continuous_state",
+      "max_environment_calls": 6,
+      "max_model_calls": 18
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:stream:smolagents:smolagents",
+      "case": "rook_return-L1-w1",
+      "condition": "stream",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "continuous_state",
+      "max_environment_calls": 6,
+      "max_model_calls": 18
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:summary:smolagents:smolagents",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "summary",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 30
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:summary:smolagents:smolagents",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "summary",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 30
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:gold_memory:autogen:autogen",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "gold_memory",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 20
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:gold_memory:autogen:autogen",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "gold_memory",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 20
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:stream:bare:bare",
+      "case": "rook_return-L1-w0",
+      "condition": "stream",
+      "agent": "bare",
+      "receiver": "bare",
+      "scenario": "continuous_state",
+      "max_environment_calls": 6,
+      "max_model_calls": 6
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:stream:bare:bare",
+      "case": "rook_return-L1-w1",
+      "condition": "stream",
+      "agent": "bare",
+      "receiver": "bare",
+      "scenario": "continuous_state",
+      "max_environment_calls": 6,
+      "max_model_calls": 6
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:stream:autogen:autogen",
+      "case": "rook_return-L1-w1",
+      "condition": "stream",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "continuous_state",
+      "max_environment_calls": 6,
+      "max_model_calls": 12
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:stream:autogen:autogen",
+      "case": "rook_return-L1-w0",
+      "condition": "stream",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "continuous_state",
+      "max_environment_calls": 6,
+      "max_model_calls": 12
+    },
+    {
+      "job_id": "cross_handoff:adopt_king_line-L2-w0:handoff:reference:smolagents",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "handoff",
+      "agent": "reference",
+      "receiver": "smolagents",
+      "scenario": "cross_handoff",
+      "max_environment_calls": 10,
+      "max_model_calls": 36
+    },
+    {
+      "job_id": "cross_handoff:adopt_king_line-L2-w1:handoff:reference:smolagents",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "handoff",
+      "agent": "reference",
+      "receiver": "smolagents",
+      "scenario": "cross_handoff",
+      "max_environment_calls": 10,
+      "max_model_calls": 36
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:retain_note:autogen:autogen",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "retain_note",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 20
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:retain_note:autogen:autogen",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "retain_note",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 20
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:gold_memory:reference:reference",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "gold_memory",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 40
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:gold_memory:reference:reference",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "gold_memory",
+      "agent": "reference",
+      "receiver": "reference",
+      "scenario": "memory",
+      "max_environment_calls": 10,
+      "max_model_calls": 40
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:gold:bare:bare",
+      "case": "rook_return-L1-w0",
+      "condition": "gold",
+      "agent": "bare",
+      "receiver": "bare",
+      "scenario": "continuous_state",
+      "max_environment_calls": 1,
+      "max_model_calls": 1
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:gold:bare:bare",
+      "case": "rook_return-L1-w1",
+      "condition": "gold",
+      "agent": "bare",
+      "receiver": "bare",
+      "scenario": "continuous_state",
+      "max_environment_calls": 1,
+      "max_model_calls": 1
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:gold:autogen:autogen",
+      "case": "plan-l3-queen-block",
+      "condition": "gold",
+      "agent": "autogen",
+      "receiver": "autogen",
+      "scenario": "branch_planning",
+      "max_environment_calls": 7,
+      "max_model_calls": 14
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:smolagents:smolagents",
+      "case": "plan-l3-queen-block",
+      "condition": "given_plan",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "scenario": "branch_planning",
+      "max_environment_calls": 9,
+      "max_model_calls": 27
+    }
+  ]
+}

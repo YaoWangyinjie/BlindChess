@@ -1,0 +1,10 @@
+{
+  "context_per_slot": 16384,
+  "slots": 2,
+  "build_info": "b12669-30ec35ae2",
+  "chat_template_sha256": "4e9918361c284a93880606d182d64da6a9fe97cdc1f5c5a78c1c8840444246fc",
+  "source": "GET /props default_generation_settings.n_ctx",
+  "model": "qwen2.5-0.5b-q4",
+  "counted_prompt_tokens": 26,
+  "generation_calls": 0
+}

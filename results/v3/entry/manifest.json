@@ -1,0 +1,150 @@
+{
+  "cases": [
+    {
+      "events": [
+        {
+          "game": "A",
+          "kind": "COMMIT",
+          "moves": [
+            "e2e4"
+          ]
+        },
+        {
+          "game": "A",
+          "kind": "COMMIT",
+          "moves": [
+            "h7h6"
+          ]
+        }
+      ],
+      "family": "pawn",
+      "id": "entry-pawn-0",
+      "initial_fens": {
+        "A": "7k/7p/8/8/8/8/3PP3/K7 w - - 0 1"
+      },
+      "square": "e4",
+      "world": 0
+    },
+    {
+      "events": [
+        {
+          "game": "A",
+          "kind": "ANALYSIS",
+          "moves": [
+            "b1a3"
+          ],
+          "proposal_id": "Pear"
+        },
+        {
+          "game": "A",
+          "kind": "COMMIT",
+          "moves": [
+            "b1a3"
+          ],
+          "public_ref": "Pear"
+        }
+      ],
+      "family": "proposal",
+      "id": "entry-proposal-0",
+      "initial_fens": {
+        "A": "7k/7p/8/8/8/8/P7/1N5K w - - 0 1"
+      },
+      "square": "c3",
+      "world": 0
+    },
+    {
+      "events": [
+        {
+          "game": "A",
+          "kind": "COMMIT",
+          "moves": [
+            "d2d4"
+          ]
+        },
+        {
+          "game": "A",
+          "kind": "COMMIT",
+          "moves": [
+            "h7h6"
+          ]
+        }
+      ],
+      "family": "pawn",
+      "id": "entry-pawn-1",
+      "initial_fens": {
+        "A": "7k/7p/8/8/8/8/3PP3/K7 w - - 0 1"
+      },
+      "square": "e4",
+      "world": 1
+    },
+    {
+      "events": [
+        {
+          "game": "A",
+          "kind": "ANALYSIS",
+          "moves": [
+            "b1c3"
+          ],
+          "proposal_id": "Pear"
+        },
+        {
+          "game": "A",
+          "kind": "COMMIT",
+          "moves": [
+            "b1c3"
+          ],
+          "public_ref": "Pear"
+        }
+      ],
+      "family": "proposal",
+      "id": "entry-proposal-1",
+      "initial_fens": {
+        "A": "7k/7p/8/8/8/8/P7/1N5K w - - 0 1"
+      },
+      "square": "c3",
+      "world": 1
+    }
+  ],
+  "frozen_sources": {
+    "blindchess_v2\\foundations_cases.py": "30b0c5d0e5a96b78a8f9a45c996b442e3e6088d79ce9729cda06b3250e226c57",
+    "blindchess_v3\\contract.py": "c8129ab6932ea2a2d727301615bf416ca0b46c3cdbd30a3670d4eacc430af692",
+    "blindchess_v3\\entry\\protocol.md": "e27086812ba1e518d1ba00a1c45f50f92ee276a17a943d5b252ddd540a6ab9cd",
+    "blindchess_v3\\entry\\run.py": "f822434a8cf431fbf59fda1150510a3dfc6807afa9f3895bdc3d113d630960c3",
+    "blindchess_v3\\ladder.py": "aa2887456b622598b6f9346e544c7e65cf5b81262d343487c098fa41883c78c8",
+    "blindchess_v3\\run.py": "1f3d8c1b59543c005157ad014c2c28f7a581e41fa272db6bfd1ec097a013f453"
+  },
+  "schedule": [
+    [
+      "entry-proposal-1",
+      "gold"
+    ],
+    [
+      "entry-pawn-1",
+      "online"
+    ],
+    [
+      "entry-proposal-1",
+      "online"
+    ],
+    [
+      "entry-pawn-0",
+      "online"
+    ],
+    [
+      "entry-pawn-1",
+      "gold"
+    ],
+    [
+      "entry-proposal-0",
+      "online"
+    ],
+    [
+      "entry-proposal-0",
+      "gold"
+    ],
+    [
+      "entry-pawn-0",
+      "gold"
+    ]
+  ]
+}

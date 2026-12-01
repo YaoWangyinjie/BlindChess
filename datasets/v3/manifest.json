@@ -1,0 +1,1486 @@
+{
+  "scope": "development_design_pilot",
+  "cases": 49,
+  "seed": 20261125,
+  "domains": {
+    "context": 24,
+    "dialogue": 16,
+    "planning": 9
+  },
+  "by_level": {
+    "1": 12,
+    "2": 12,
+    "3": 12,
+    "4": 13
+  },
+  "sha256": "fe24bdf9611e6a5376e82208d0217ec1a57f813a67270982ef06f42b5c3f850c",
+  "audit": [
+    {
+      "id": "rook_return-L1-w0",
+      "level": 1,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 5,
+        "event_kinds": {
+          "COMMIT": 4,
+          "ANALYSIS": 1
+        },
+        "target": "A",
+        "pair_id": "rook_return-L1",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "h1": "R",
+            "f3": "N",
+            "g1": "."
+          },
+          "legal": {
+            "e1g1": true,
+            "f3g5": true
+          },
+          "turn": "white",
+          "castling": "KQ"
+        },
+        "checkpoint_note_bytes": [
+          276
+        ]
+      }
+    },
+    {
+      "id": "rook_return-L1-w1",
+      "level": 1,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 5,
+        "event_kinds": {
+          "COMMIT": 4,
+          "ANALYSIS": 1
+        },
+        "target": "A",
+        "pair_id": "rook_return-L1",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "h1": "R",
+            "f3": "N",
+            "g1": "."
+          },
+          "legal": {
+            "e1g1": false,
+            "f3g5": true
+          },
+          "turn": "white",
+          "castling": "Q"
+        },
+        "checkpoint_note_bytes": [
+          275
+        ]
+      }
+    },
+    {
+      "id": "rook_return-L2-w0",
+      "level": 2,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 9,
+        "event_kinds": {
+          "COMMIT": 5,
+          "ANALYSIS": 2,
+          "ADVICE": 2
+        },
+        "target": "A",
+        "pair_id": "rook_return-L2",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "h1": "R",
+            "f3": "N",
+            "g1": "."
+          },
+          "legal": {
+            "e1g1": true,
+            "f3g5": true
+          },
+          "turn": "white",
+          "castling": "KQ"
+        },
+        "checkpoint_note_bytes": [
+          276
+        ]
+      }
+    },
+    {
+      "id": "rook_return-L2-w1",
+      "level": 2,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 9,
+        "event_kinds": {
+          "COMMIT": 5,
+          "ANALYSIS": 2,
+          "ADVICE": 2
+        },
+        "target": "A",
+        "pair_id": "rook_return-L2",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "h1": "R",
+            "f3": "N",
+            "g1": "."
+          },
+          "legal": {
+            "e1g1": false,
+            "f3g5": true
+          },
+          "turn": "white",
+          "castling": "Q"
+        },
+        "checkpoint_note_bytes": [
+          275
+        ]
+      }
+    },
+    {
+      "id": "rook_return-L3-w0",
+      "level": 3,
+      "domain": "context",
+      "features": {
+        "games": 2,
+        "event_count": 24,
+        "event_kinds": {
+          "COMMIT": 12,
+          "ANALYSIS": 6,
+          "ADVICE": 6
+        },
+        "target": "B",
+        "pair_id": "rook_return-L3",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "h1": "R",
+            "f3": "N",
+            "g1": "."
+          },
+          "legal": {
+            "e1g1": true,
+            "f3g5": true
+          },
+          "turn": "white",
+          "castling": "KQ"
+        },
+        "checkpoint_note_bytes": [
+          518
+        ]
+      }
+    },
+    {
+      "id": "rook_return-L3-w1",
+      "level": 3,
+      "domain": "context",
+      "features": {
+        "games": 2,
+        "event_count": 24,
+        "event_kinds": {
+          "COMMIT": 12,
+          "ANALYSIS": 6,
+          "ADVICE": 6
+        },
+        "target": "B",
+        "pair_id": "rook_return-L3",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "h1": "R",
+            "f3": "N",
+            "g1": "."
+          },
+          "legal": {
+            "e1g1": false,
+            "f3g5": true
+          },
+          "turn": "white",
+          "castling": "Q"
+        },
+        "checkpoint_note_bytes": [
+          517
+        ]
+      }
+    },
+    {
+      "id": "rook_return-L4-w0",
+      "level": 4,
+      "domain": "context",
+      "features": {
+        "games": 4,
+        "event_count": 64,
+        "event_kinds": {
+          "COMMIT": 32,
+          "ANALYSIS": 12,
+          "ADVICE": 20
+        },
+        "target": "A",
+        "pair_id": "rook_return-L4",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "h1": "R",
+            "f3": "N",
+            "g1": "."
+          },
+          "legal": {
+            "e1g1": true,
+            "f3g5": true
+          },
+          "turn": "white",
+          "castling": "KQ"
+        },
+        "checkpoint_note_bytes": [
+          1003
+        ]
+      }
+    },
+    {
+      "id": "rook_return-L4-w1",
+      "level": 4,
+      "domain": "context",
+      "features": {
+        "games": 4,
+        "event_count": 64,
+        "event_kinds": {
+          "COMMIT": 32,
+          "ANALYSIS": 12,
+          "ADVICE": 20
+        },
+        "target": "A",
+        "pair_id": "rook_return-L4",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "h1": "R",
+            "f3": "N",
+            "g1": "."
+          },
+          "legal": {
+            "e1g1": false,
+            "f3g5": true
+          },
+          "turn": "white",
+          "castling": "Q"
+        },
+        "checkpoint_note_bytes": [
+          1002
+        ]
+      }
+    },
+    {
+      "id": "pawn_tempo-L1-w0",
+      "level": 1,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 5,
+        "event_kinds": {
+          "COMMIT": 4,
+          "ANALYSIS": 1
+        },
+        "target": "A",
+        "pair_id": "pawn_tempo-L1",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "e5": "P",
+            "d5": "p",
+            "f6": "n"
+          },
+          "legal": {
+            "e5d6": true,
+            "f3g5": true
+          },
+          "turn": "white",
+          "ep_square": "d6"
+        },
+        "checkpoint_note_bytes": [
+          288
+        ]
+      }
+    },
+    {
+      "id": "pawn_tempo-L1-w1",
+      "level": 1,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 5,
+        "event_kinds": {
+          "COMMIT": 4,
+          "ANALYSIS": 1
+        },
+        "target": "A",
+        "pair_id": "pawn_tempo-L1",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "e5": "P",
+            "d5": "p",
+            "f6": "n"
+          },
+          "legal": {
+            "e5d6": false,
+            "f3g5": true
+          },
+          "turn": "white",
+          "ep_square": "-"
+        },
+        "checkpoint_note_bytes": [
+          287
+        ]
+      }
+    },
+    {
+      "id": "pawn_tempo-L2-w0",
+      "level": 2,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 9,
+        "event_kinds": {
+          "COMMIT": 5,
+          "ANALYSIS": 2,
+          "ADVICE": 2
+        },
+        "target": "A",
+        "pair_id": "pawn_tempo-L2",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "e5": "P",
+            "d5": "p",
+            "f6": "n"
+          },
+          "legal": {
+            "e5d6": true,
+            "f3g5": true
+          },
+          "turn": "white",
+          "ep_square": "d6"
+        },
+        "checkpoint_note_bytes": [
+          288
+        ]
+      }
+    },
+    {
+      "id": "pawn_tempo-L2-w1",
+      "level": 2,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 9,
+        "event_kinds": {
+          "COMMIT": 5,
+          "ANALYSIS": 2,
+          "ADVICE": 2
+        },
+        "target": "A",
+        "pair_id": "pawn_tempo-L2",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "e5": "P",
+            "d5": "p",
+            "f6": "n"
+          },
+          "legal": {
+            "e5d6": false,
+            "f3g5": true
+          },
+          "turn": "white",
+          "ep_square": "-"
+        },
+        "checkpoint_note_bytes": [
+          287
+        ]
+      }
+    },
+    {
+      "id": "pawn_tempo-L3-w0",
+      "level": 3,
+      "domain": "context",
+      "features": {
+        "games": 2,
+        "event_count": 22,
+        "event_kinds": {
+          "COMMIT": 10,
+          "ANALYSIS": 6,
+          "ADVICE": 6
+        },
+        "target": "A",
+        "pair_id": "pawn_tempo-L3",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "e5": "P",
+            "d5": "p",
+            "f6": "n"
+          },
+          "legal": {
+            "e5d6": true,
+            "f3g5": true
+          },
+          "turn": "white",
+          "ep_square": "d6"
+        },
+        "checkpoint_note_bytes": [
+          542
+        ]
+      }
+    },
+    {
+      "id": "pawn_tempo-L3-w1",
+      "level": 3,
+      "domain": "context",
+      "features": {
+        "games": 2,
+        "event_count": 22,
+        "event_kinds": {
+          "COMMIT": 10,
+          "ANALYSIS": 6,
+          "ADVICE": 6
+        },
+        "target": "A",
+        "pair_id": "pawn_tempo-L3",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "e5": "P",
+            "d5": "p",
+            "f6": "n"
+          },
+          "legal": {
+            "e5d6": false,
+            "f3g5": true
+          },
+          "turn": "white",
+          "ep_square": "-"
+        },
+        "checkpoint_note_bytes": [
+          541
+        ]
+      }
+    },
+    {
+      "id": "pawn_tempo-L4-w0",
+      "level": 4,
+      "domain": "context",
+      "features": {
+        "games": 4,
+        "event_count": 52,
+        "event_kinds": {
+          "COMMIT": 20,
+          "ANALYSIS": 12,
+          "ADVICE": 20
+        },
+        "target": "B",
+        "pair_id": "pawn_tempo-L4",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "e5": "P",
+            "d5": "p",
+            "f6": "n"
+          },
+          "legal": {
+            "e5d6": true,
+            "f3g5": true
+          },
+          "turn": "white",
+          "ep_square": "d6"
+        },
+        "checkpoint_note_bytes": [
+          1051
+        ]
+      }
+    },
+    {
+      "id": "pawn_tempo-L4-w1",
+      "level": 4,
+      "domain": "context",
+      "features": {
+        "games": 4,
+        "event_count": 52,
+        "event_kinds": {
+          "COMMIT": 20,
+          "ANALYSIS": 12,
+          "ADVICE": 20
+        },
+        "target": "B",
+        "pair_id": "pawn_tempo-L4",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "e5": "P",
+            "d5": "p",
+            "f6": "n"
+          },
+          "legal": {
+            "e5d6": false,
+            "f3g5": true
+          },
+          "turn": "white",
+          "ep_square": "-"
+        },
+        "checkpoint_note_bytes": [
+          1050
+        ]
+      }
+    },
+    {
+      "id": "adopt_king_line-L1-w0",
+      "level": 1,
+      "domain": "dialogue",
+      "features": {
+        "games": 1,
+        "event_count": 4,
+        "event_kinds": {
+          "ANALYSIS": 3,
+          "COMMIT": 1
+        },
+        "target": "A",
+        "pair_id": "adopt_king_line-L1",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "e1": "K",
+            "f1": ".",
+            "c4": "B"
+          },
+          "legal": {
+            "e1g1": true,
+            "c4b3": true
+          },
+          "turn": "white",
+          "castling": "KQkq"
+        },
+        "checkpoint_note_bytes": [
+          367
+        ]
+      }
+    },
+    {
+      "id": "adopt_king_line-L1-w1",
+      "level": 1,
+      "domain": "dialogue",
+      "features": {
+        "games": 1,
+        "event_count": 4,
+        "event_kinds": {
+          "ANALYSIS": 3,
+          "COMMIT": 1
+        },
+        "target": "A",
+        "pair_id": "adopt_king_line-L1",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "e1": "K",
+            "f1": ".",
+            "c4": "B"
+          },
+          "legal": {
+            "e1g1": false,
+            "c4b3": true
+          },
+          "turn": "white",
+          "castling": "kq"
+        },
+        "checkpoint_note_bytes": [
+          367
+        ]
+      }
+    },
+    {
+      "id": "adopt_king_line-L2-w0",
+      "level": 2,
+      "domain": "dialogue",
+      "features": {
+        "games": 1,
+        "event_count": 8,
+        "event_kinds": {
+          "COMMIT": 2,
+          "ANALYSIS": 4,
+          "ADVICE": 2
+        },
+        "target": "A",
+        "pair_id": "adopt_king_line-L2",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "e1": "K",
+            "f1": ".",
+            "c4": "B"
+          },
+          "legal": {
+            "e1g1": true,
+            "c4b3": true
+          },
+          "turn": "white",
+          "castling": "KQkq"
+        },
+        "checkpoint_note_bytes": [
+          367
+        ]
+      }
+    },
+    {
+      "id": "adopt_king_line-L2-w1",
+      "level": 2,
+      "domain": "dialogue",
+      "features": {
+        "games": 1,
+        "event_count": 8,
+        "event_kinds": {
+          "COMMIT": 2,
+          "ANALYSIS": 4,
+          "ADVICE": 2
+        },
+        "target": "A",
+        "pair_id": "adopt_king_line-L2",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "e1": "K",
+            "f1": ".",
+            "c4": "B"
+          },
+          "legal": {
+            "e1g1": false,
+            "c4b3": true
+          },
+          "turn": "white",
+          "castling": "kq"
+        },
+        "checkpoint_note_bytes": [
+          367
+        ]
+      }
+    },
+    {
+      "id": "adopt_king_line-L3-w0",
+      "level": 3,
+      "domain": "dialogue",
+      "features": {
+        "games": 2,
+        "event_count": 22,
+        "event_kinds": {
+          "COMMIT": 6,
+          "ANALYSIS": 10,
+          "ADVICE": 6
+        },
+        "target": "B",
+        "pair_id": "adopt_king_line-L3",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "e1": "K",
+            "f1": ".",
+            "c4": "B"
+          },
+          "legal": {
+            "e1g1": true,
+            "c4b3": true
+          },
+          "turn": "white",
+          "castling": "KQkq"
+        },
+        "checkpoint_note_bytes": [
+          707
+        ]
+      }
+    },
+    {
+      "id": "adopt_king_line-L3-w1",
+      "level": 3,
+      "domain": "dialogue",
+      "features": {
+        "games": 2,
+        "event_count": 22,
+        "event_kinds": {
+          "COMMIT": 6,
+          "ANALYSIS": 10,
+          "ADVICE": 6
+        },
+        "target": "B",
+        "pair_id": "adopt_king_line-L3",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "e1": "K",
+            "f1": ".",
+            "c4": "B"
+          },
+          "legal": {
+            "e1g1": false,
+            "c4b3": true
+          },
+          "turn": "white",
+          "castling": "kq"
+        },
+        "checkpoint_note_bytes": [
+          707
+        ]
+      }
+    },
+    {
+      "id": "adopt_king_line-L4-w0",
+      "level": 4,
+      "domain": "dialogue",
+      "features": {
+        "games": 4,
+        "event_count": 56,
+        "event_kinds": {
+          "COMMIT": 16,
+          "ANALYSIS": 20,
+          "ADVICE": 20
+        },
+        "target": "C",
+        "pair_id": "adopt_king_line-L4",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "e1": "K",
+            "f1": ".",
+            "c4": "B"
+          },
+          "legal": {
+            "e1g1": true,
+            "c4b3": true
+          },
+          "turn": "white",
+          "castling": "KQkq"
+        },
+        "checkpoint_note_bytes": [
+          1387
+        ]
+      }
+    },
+    {
+      "id": "adopt_king_line-L4-w1",
+      "level": 4,
+      "domain": "dialogue",
+      "features": {
+        "games": 4,
+        "event_count": 56,
+        "event_kinds": {
+          "COMMIT": 16,
+          "ANALYSIS": 20,
+          "ADVICE": 20
+        },
+        "target": "C",
+        "pair_id": "adopt_king_line-L4",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "e1": "K",
+            "f1": ".",
+            "c4": "B"
+          },
+          "legal": {
+            "e1g1": false,
+            "c4b3": true
+          },
+          "turn": "white",
+          "castling": "kq"
+        },
+        "checkpoint_note_bytes": [
+          1387
+        ]
+      }
+    },
+    {
+      "id": "adopt_promotion-L1-w0",
+      "level": 1,
+      "domain": "dialogue",
+      "features": {
+        "games": 1,
+        "event_count": 4,
+        "event_kinds": {
+          "ANALYSIS": 3,
+          "COMMIT": 1
+        },
+        "target": "A",
+        "pair_id": "adopt_promotion-L1",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "b7": ".",
+            "a8": "N",
+            "c8": "n"
+          },
+          "legal": {
+            "a8a7": false,
+            "c8b6": true
+          },
+          "turn": "black"
+        },
+        "checkpoint_note_bytes": [
+          201
+        ]
+      }
+    },
+    {
+      "id": "adopt_promotion-L1-w1",
+      "level": 1,
+      "domain": "dialogue",
+      "features": {
+        "games": 1,
+        "event_count": 4,
+        "event_kinds": {
+          "ANALYSIS": 3,
+          "COMMIT": 1
+        },
+        "target": "A",
+        "pair_id": "adopt_promotion-L1",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "b7": ".",
+            "a8": "r",
+            "c8": "R"
+          },
+          "legal": {
+            "a8a7": true,
+            "c8b6": false
+          },
+          "turn": "black"
+        },
+        "checkpoint_note_bytes": [
+          201
+        ]
+      }
+    },
+    {
+      "id": "adopt_promotion-L2-w0",
+      "level": 2,
+      "domain": "dialogue",
+      "features": {
+        "games": 1,
+        "event_count": 7,
+        "event_kinds": {
+          "ANALYSIS": 4,
+          "ADVICE": 2,
+          "COMMIT": 1
+        },
+        "target": "A",
+        "pair_id": "adopt_promotion-L2",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "b7": ".",
+            "a8": "N",
+            "c8": "n"
+          },
+          "legal": {
+            "a8a7": false,
+            "c8b6": true
+          },
+          "turn": "black"
+        },
+        "checkpoint_note_bytes": [
+          201
+        ]
+      }
+    },
+    {
+      "id": "adopt_promotion-L2-w1",
+      "level": 2,
+      "domain": "dialogue",
+      "features": {
+        "games": 1,
+        "event_count": 7,
+        "event_kinds": {
+          "ANALYSIS": 4,
+          "ADVICE": 2,
+          "COMMIT": 1
+        },
+        "target": "A",
+        "pair_id": "adopt_promotion-L2",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "b7": ".",
+            "a8": "r",
+            "c8": "R"
+          },
+          "legal": {
+            "a8a7": true,
+            "c8b6": false
+          },
+          "turn": "black"
+        },
+        "checkpoint_note_bytes": [
+          201
+        ]
+      }
+    },
+    {
+      "id": "adopt_promotion-L3-w0",
+      "level": 3,
+      "domain": "dialogue",
+      "features": {
+        "games": 2,
+        "event_count": 18,
+        "event_kinds": {
+          "ANALYSIS": 10,
+          "ADVICE": 6,
+          "COMMIT": 2
+        },
+        "target": "A",
+        "pair_id": "adopt_promotion-L3",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "b7": ".",
+            "a8": "N",
+            "c8": "n"
+          },
+          "legal": {
+            "a8a7": false,
+            "c8b6": true
+          },
+          "turn": "black"
+        },
+        "checkpoint_note_bytes": [
+          375
+        ]
+      }
+    },
+    {
+      "id": "adopt_promotion-L3-w1",
+      "level": 3,
+      "domain": "dialogue",
+      "features": {
+        "games": 2,
+        "event_count": 18,
+        "event_kinds": {
+          "ANALYSIS": 10,
+          "ADVICE": 6,
+          "COMMIT": 2
+        },
+        "target": "A",
+        "pair_id": "adopt_promotion-L3",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "b7": ".",
+            "a8": "r",
+            "c8": "R"
+          },
+          "legal": {
+            "a8a7": true,
+            "c8b6": false
+          },
+          "turn": "black"
+        },
+        "checkpoint_note_bytes": [
+          375
+        ]
+      }
+    },
+    {
+      "id": "adopt_promotion-L4-w0",
+      "level": 4,
+      "domain": "dialogue",
+      "features": {
+        "games": 4,
+        "event_count": 44,
+        "event_kinds": {
+          "ANALYSIS": 20,
+          "ADVICE": 20,
+          "COMMIT": 4
+        },
+        "target": "D",
+        "pair_id": "adopt_promotion-L4",
+        "world": 0,
+        "expected": {
+          "pieces": {
+            "b7": ".",
+            "a8": "N",
+            "c8": "n"
+          },
+          "legal": {
+            "a8a7": false,
+            "c8b6": true
+          },
+          "turn": "black"
+        },
+        "checkpoint_note_bytes": [
+          723
+        ]
+      }
+    },
+    {
+      "id": "adopt_promotion-L4-w1",
+      "level": 4,
+      "domain": "dialogue",
+      "features": {
+        "games": 4,
+        "event_count": 44,
+        "event_kinds": {
+          "ANALYSIS": 20,
+          "ADVICE": 20,
+          "COMMIT": 4
+        },
+        "target": "D",
+        "pair_id": "adopt_promotion-L4",
+        "world": 1,
+        "expected": {
+          "pieces": {
+            "b7": ".",
+            "a8": "r",
+            "c8": "R"
+          },
+          "legal": {
+            "a8a7": true,
+            "c8b6": false
+          },
+          "turn": "black"
+        },
+        "checkpoint_note_bytes": [
+          723
+        ]
+      }
+    },
+    {
+      "id": "exchange_opening-L1",
+      "level": 1,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 4,
+        "event_kinds": {
+          "COMMIT": 4
+        },
+        "target": "A",
+        "pair_id": "exchange_opening",
+        "world": "length",
+        "expected": {
+          "pieces": {
+            "d1": "R",
+            "c8": "k",
+            "e5": "n",
+            "d5": "P"
+          },
+          "legal": {
+            "e3c5": true,
+            "d5e6": false
+          },
+          "turn": "white",
+          "castling": "-"
+        },
+        "checkpoint_note_bytes": [
+          250
+        ]
+      }
+    },
+    {
+      "id": "exchange_opening-L2",
+      "level": 2,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 8,
+        "event_kinds": {
+          "COMMIT": 8
+        },
+        "target": "A",
+        "pair_id": "exchange_opening",
+        "world": "length",
+        "expected": {
+          "pieces": {
+            "d1": "R",
+            "c8": "k",
+            "e5": "n",
+            "d5": "P"
+          },
+          "legal": {
+            "e3c5": true,
+            "d5e6": false
+          },
+          "turn": "white",
+          "castling": "-"
+        },
+        "checkpoint_note_bytes": [
+          255
+        ]
+      }
+    },
+    {
+      "id": "exchange_opening-L3",
+      "level": 3,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 16,
+        "event_kinds": {
+          "COMMIT": 16
+        },
+        "target": "A",
+        "pair_id": "exchange_opening",
+        "world": "length",
+        "expected": {
+          "pieces": {
+            "d1": "R",
+            "c8": "k",
+            "e5": "n",
+            "d5": "P"
+          },
+          "legal": {
+            "e3c5": true,
+            "d5e6": false
+          },
+          "turn": "white",
+          "castling": "-"
+        },
+        "checkpoint_note_bytes": [
+          256
+        ]
+      }
+    },
+    {
+      "id": "exchange_opening-L4",
+      "level": 4,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 32,
+        "event_kinds": {
+          "COMMIT": 32
+        },
+        "target": "A",
+        "pair_id": "exchange_opening",
+        "world": "length",
+        "expected": {
+          "pieces": {
+            "d1": "R",
+            "c8": "k",
+            "e5": "n",
+            "d5": "P"
+          },
+          "legal": {
+            "e3c5": true,
+            "d5e6": false
+          },
+          "turn": "white",
+          "castling": "-"
+        },
+        "checkpoint_note_bytes": [
+          260
+        ]
+      }
+    },
+    {
+      "id": "opposite_castles-L1",
+      "level": 1,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 4,
+        "event_kinds": {
+          "COMMIT": 4
+        },
+        "target": "A",
+        "pair_id": "opposite_castles",
+        "world": "length",
+        "expected": {
+          "pieces": {
+            "b1": "K",
+            "a5": "p",
+            "f4": "n",
+            "g3": "N"
+          },
+          "legal": {
+            "g3h5": true,
+            "g3h4": false
+          },
+          "turn": "white",
+          "ep_square": "-"
+        },
+        "checkpoint_note_bytes": [
+          275
+        ]
+      }
+    },
+    {
+      "id": "opposite_castles-L2",
+      "level": 2,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 8,
+        "event_kinds": {
+          "COMMIT": 8
+        },
+        "target": "A",
+        "pair_id": "opposite_castles",
+        "world": "length",
+        "expected": {
+          "pieces": {
+            "b1": "K",
+            "a5": "p",
+            "f4": "n",
+            "g3": "N"
+          },
+          "legal": {
+            "g3h5": true,
+            "g3h4": false
+          },
+          "turn": "white",
+          "ep_square": "-"
+        },
+        "checkpoint_note_bytes": [
+          275
+        ]
+      }
+    },
+    {
+      "id": "opposite_castles-L3",
+      "level": 3,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 16,
+        "event_kinds": {
+          "COMMIT": 16
+        },
+        "target": "A",
+        "pair_id": "opposite_castles",
+        "world": "length",
+        "expected": {
+          "pieces": {
+            "b1": "K",
+            "a5": "p",
+            "f4": "n",
+            "g3": "N"
+          },
+          "legal": {
+            "g3h5": true,
+            "g3h4": false
+          },
+          "turn": "white",
+          "ep_square": "-"
+        },
+        "checkpoint_note_bytes": [
+          276
+        ]
+      }
+    },
+    {
+      "id": "opposite_castles-L4",
+      "level": 4,
+      "domain": "context",
+      "features": {
+        "games": 1,
+        "event_count": 32,
+        "event_kinds": {
+          "COMMIT": 32
+        },
+        "target": "A",
+        "pair_id": "opposite_castles",
+        "world": "length",
+        "expected": {
+          "pieces": {
+            "b1": "K",
+            "a5": "p",
+            "f4": "n",
+            "g3": "N"
+          },
+          "legal": {
+            "g3h5": true,
+            "g3h4": false
+          },
+          "turn": "white",
+          "ep_square": "-"
+        },
+        "checkpoint_note_bytes": [
+          277
+        ]
+      }
+    },
+    {
+      "id": "plan-l1-fools",
+      "level": 1,
+      "domain": "planning",
+      "features": {
+        "id": "plan-l1-fools",
+        "level": 1,
+        "exact_mate_in": 1,
+        "winning_first_moves": [
+          "d8h4"
+        ],
+        "legal_first_moves": 30,
+        "min_defenses": 0,
+        "max_defenses": 0,
+        "disjoint_response_requirement": false,
+        "max_decisions": 1,
+        "max_calls": 2
+      }
+    },
+    {
+      "id": "plan-l1-scholars",
+      "level": 1,
+      "domain": "planning",
+      "features": {
+        "id": "plan-l1-scholars",
+        "level": 1,
+        "exact_mate_in": 1,
+        "winning_first_moves": [
+          "h5f7"
+        ],
+        "legal_first_moves": 43,
+        "min_defenses": 0,
+        "max_defenses": 0,
+        "disjoint_response_requirement": false,
+        "max_decisions": 1,
+        "max_calls": 2
+      }
+    },
+    {
+      "id": "plan-l2-queen-king",
+      "level": 2,
+      "domain": "planning",
+      "features": {
+        "id": "plan-l2-queen-king",
+        "level": 2,
+        "exact_mate_in": 2,
+        "winning_first_moves": [
+          "a7g7"
+        ],
+        "legal_first_moves": 28,
+        "min_defenses": 1,
+        "max_defenses": 1,
+        "disjoint_response_requirement": false,
+        "max_decisions": 2,
+        "max_calls": 4
+      }
+    },
+    {
+      "id": "plan-l2-queen-knight",
+      "level": 2,
+      "domain": "planning",
+      "features": {
+        "id": "plan-l2-queen-knight",
+        "level": 2,
+        "exact_mate_in": 2,
+        "winning_first_moves": [
+          "a7a1"
+        ],
+        "legal_first_moves": 32,
+        "min_defenses": 1,
+        "max_defenses": 1,
+        "disjoint_response_requirement": false,
+        "max_decisions": 2,
+        "max_calls": 4
+      }
+    },
+    {
+      "id": "plan-l3-bishop-switch",
+      "level": 3,
+      "domain": "planning",
+      "features": {
+        "id": "plan-l3-bishop-switch",
+        "level": 3,
+        "exact_mate_in": 2,
+        "winning_first_moves": [
+          "e3a7"
+        ],
+        "legal_first_moves": 39,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "disjoint_response_requirement": true,
+        "max_decisions": 4,
+        "max_calls": 8
+      }
+    },
+    {
+      "id": "plan-l3-queen-block",
+      "level": 3,
+      "domain": "planning",
+      "features": {
+        "id": "plan-l3-queen-block",
+        "level": 3,
+        "exact_mate_in": 2,
+        "winning_first_moves": [
+          "e6f5"
+        ],
+        "legal_first_moves": 36,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "disjoint_response_requirement": true,
+        "max_decisions": 3,
+        "max_calls": 7
+      }
+    },
+    {
+      "id": "plan-l4-queen-pawn",
+      "level": 4,
+      "domain": "planning",
+      "features": {
+        "id": "plan-l4-queen-pawn",
+        "level": 4,
+        "exact_mate_in": 3,
+        "winning_first_moves": [
+          "e1h4"
+        ],
+        "legal_first_moves": 22,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "disjoint_response_requirement": true,
+        "max_decisions": 4,
+        "max_calls": 10
+      }
+    },
+    {
+      "id": "plan-l4-rook-pair",
+      "level": 4,
+      "domain": "planning",
+      "features": {
+        "id": "plan-l4-rook-pair",
+        "level": 4,
+        "exact_mate_in": 3,
+        "winning_first_moves": [
+          "b2g2"
+        ],
+        "legal_first_moves": 31,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "disjoint_response_requirement": true,
+        "max_decisions": 11,
+        "max_calls": 17
+      }
+    },
+    {
+      "id": "plan-l4-promotion",
+      "level": 4,
+      "domain": "planning",
+      "features": {
+        "id": "plan-l4-promotion",
+        "level": 4,
+        "exact_mate_in": 3,
+        "winning_first_moves": [
+          "h2h1q"
+        ],
+        "legal_first_moves": 30,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "disjoint_response_requirement": true,
+        "max_decisions": 6,
+        "max_calls": 12
+      }
+    }
+  ]
+}

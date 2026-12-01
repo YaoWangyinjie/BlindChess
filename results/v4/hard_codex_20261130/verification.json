@@ -1,0 +1,60 @@
+{
+  "logical_episodes": 34,
+  "completed_responses": 557,
+  "extra_outputs": 26,
+  "runtime_outputs": 583,
+  "valid_contexts": 73,
+  "audited_instances": 77,
+  "frozen_source_files": 28,
+  "source_hashes_match": true,
+  "deterministic_replay_matches": true,
+  "v2_keeps_all_episode_and_decision_outcomes": true,
+  "public_planning_decisions_checked": 33,
+  "public_private_planning_states_match": true,
+  "recorded_tool_calls": 0,
+  "recorded_compaction_markers": 0,
+  "all_received_outputs_match_runtime": true,
+  "all_participant_forks_without_parent_history": true,
+  "interrupted_observed_prefixes_preserved": true,
+  "report_links_exist": true,
+  "costs": {
+    "completed": {
+      "instances": 73,
+      "outputs": 557,
+      "usage": {
+        "input_tokens": 19440997,
+        "cached_input_tokens": 18765184,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 54485,
+        "reasoning_output_tokens": 40507,
+        "total_tokens": 19495482
+      }
+    },
+    "extra_attempts": {
+      "instances": 4,
+      "outputs": 26,
+      "usage": {
+        "input_tokens": 735262,
+        "cached_input_tokens": 696576,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 7327,
+        "reasoning_output_tokens": 6761,
+        "total_tokens": 742589
+      }
+    }
+  },
+  "artifact_sha256": {
+    "protocol.md": "a53e57651e982af3bcaa7fe1ec779ff3fc174f20d57a90944853e216ed3463dd",
+    "spec.json": "bea8393f5a43add3822dc6025377f05ca0488efc63cc8c5cbcfab14a8c0dd3f4",
+    "private/manifest.json": "2b2d811057cb34d3759c42d20a91e3d3d6eb6313c8771b1d50a8ec5cb125d4d5",
+    "analysis.json": "56bc59322c8fca05603c5a5e27de433e9c0bf58bdf8a611633a34c048d005397",
+    "analysis_v2.json": "9d4db5fdddc4d340e70dc6b3c6fb2d1278de49b9822ee0ee987d9c8a755cd508",
+    "runtime_audit.json": "0262bd17ec6eba41a18a40034de2faaa9c6662a9ecd27c89b3a983fe64657960",
+    "public_planning_audit.json": "f605b1c95d6bd3a0ed1729c0386a9986edf7b54361baef21e2b2563b50617e2c",
+    "public_planning_audit_v2.json": "b108c607062979e2fe53ae95b732ee345dfe34961b44b9d80f04ab1b210c5fba",
+    "results.md": "1434fad121bdc0e2bf7218ee03686070122759caf764486287e58b92f8736895",
+    "deviations.md": "44548e3ee73c5375b283759913d3f3cb3e75ad187be8ba14c4761c5b4cc534f7",
+    "attempt_registry.json": "3941033240f92e4ad45797502589b1db441de9c5456dd3e3f64e7f22dd319562",
+    "relay_validation.json": "00bb8c5399d5553b93896e1c75e532616757b95837ca87c2af12d856f893e45e"
+  }
+}

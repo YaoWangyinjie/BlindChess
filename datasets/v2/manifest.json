@@ -1,0 +1,2428 @@
+{
+  "protocol": "blindchess-complex-v2.0",
+  "seed": 20261124,
+  "cases": 66,
+  "domains": {
+    "context": 24,
+    "planning": 18,
+    "cooperation": 24
+  },
+  "splits": {
+    "holdout": 46,
+    "development": 20
+  },
+  "source_families": 48,
+  "split_groups": 30,
+  "legacy_tasks_sha256": "cefedff98546172e5ee2069b32464602fb08992b4db44766110d8a524bb62383",
+  "limitations": [
+    "Procedural pilot; no chess-expert review or human-game provenance.",
+    "Planning positions use explicit composed initialization, not established standard-start reachability.",
+    "Family holdout shares generators/templates; it is not an unseen-template test.",
+    "Planning backgrounds share context sources and are kept in the same split group.",
+    "Token lengths require the model-specific audit, not character estimates.",
+    "No model capability claims follow from referee or scripted integration tests."
+  ],
+  "checks": [
+    {
+      "id": "context-castling_history-00-lost",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "b7": ".",
+          "f3": "N",
+          "g6": "p",
+          "a6": "p"
+        },
+        "legal": {
+          "h2h3": true,
+          "f3g1": true,
+          "e1g1": false,
+          "a7a6": false,
+          "g1h1": false,
+          "g2g3": false
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "context-castling_history-00-retained",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "b7": ".",
+          "f3": "N",
+          "g6": "p",
+          "a6": "p"
+        },
+        "legal": {
+          "h2h3": true,
+          "f3g1": true,
+          "e1g1": true,
+          "a7a6": false,
+          "g1h1": false,
+          "g2g3": false
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "context-castling_history-01-lost",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "a3": "P",
+          "c2": ".",
+          "h8": "r",
+          "g3": "P"
+        },
+        "legal": {
+          "c2c3": false,
+          "f3h4": true,
+          "h8g8": false,
+          "e1g1": false,
+          "h2h4": true,
+          "g8h8": false
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "context-castling_history-01-retained",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "a3": "P",
+          "c2": ".",
+          "h8": "r",
+          "g3": "P"
+        },
+        "legal": {
+          "c2c3": false,
+          "f3h4": true,
+          "h8g8": false,
+          "e1g1": true,
+          "h2h4": true,
+          "g8h8": false
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "context-castling_history-02-lost",
+      "events": 791,
+      "games": 8,
+      "committed_plies": 686,
+      "event_kinds": {
+        "COMMIT": 686,
+        "ANALYSIS": 56,
+        "ADVICE": 49
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "d7": ".",
+          "f3": "N",
+          "a7": ".",
+          "a6": "p"
+        },
+        "legal": {
+          "g8h8": false,
+          "g1h1": false,
+          "d3d4": true,
+          "e1g1": false,
+          "c1d2": true,
+          "a2a3": false
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 36166
+    },
+    {
+      "id": "context-castling_history-02-retained",
+      "events": 791,
+      "games": 8,
+      "committed_plies": 686,
+      "event_kinds": {
+        "COMMIT": 686,
+        "ANALYSIS": 56,
+        "ADVICE": 49
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "d7": ".",
+          "f3": "N",
+          "a7": ".",
+          "a6": "p"
+        },
+        "legal": {
+          "g8h8": false,
+          "g1h1": false,
+          "d3d4": true,
+          "e1g1": true,
+          "c1d2": true,
+          "a2a3": false
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 36166
+    },
+    {
+      "id": "context-state_updates-00",
+      "events": 292,
+      "games": 4,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "c4": ".",
+          "g2": ".",
+          "d5": ".",
+          "g8": ".",
+          "e5": "p",
+          "b1": "R",
+          "b2": ".",
+          "b8": "r"
+        },
+        "legal": {
+          "c4b3": false,
+          "c3a4": true,
+          "b1b5": true,
+          "b3a2": false,
+          "c2c4": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 13035
+    },
+    {
+      "id": "context-state_updates-01",
+      "events": 444,
+      "games": 4,
+      "committed_plies": 384,
+      "event_kinds": {
+        "COMMIT": 384,
+        "ANALYSIS": 32,
+        "ADVICE": 28
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "f7": "k",
+          "e5": "p",
+          "e2": ".",
+          "a7": ".",
+          "b1": ".",
+          "b2": ".",
+          "g4": ".",
+          "c6": "."
+        },
+        "legal": {
+          "e7g8": false,
+          "d1d2": true,
+          "h3h8": false,
+          "b4a5": true,
+          "b7b5": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 20400
+    },
+    {
+      "id": "context-state_updates-02",
+      "events": 292,
+      "games": 4,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "c3": ".",
+          "b6": ".",
+          "b2": ".",
+          "a3": ".",
+          "g8": ".",
+          "h8": ".",
+          "e4": "P",
+          "h5": "p"
+        },
+        "legal": {
+          "c1b2": true,
+          "c1d2": true,
+          "e2c3": false,
+          "b8a6": false,
+          "b4d5": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 13035
+    },
+    {
+      "id": "context-state_updates-03",
+      "events": 888,
+      "games": 8,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "c6": ".",
+          "b8": ".",
+          "e3": ".",
+          "d4": "p",
+          "a1": ".",
+          "e6": "k",
+          "h7": ".",
+          "a4": "K"
+        },
+        "legal": {
+          "f4f8": true,
+          "h1g1": false,
+          "f4h4": true,
+          "g1g2": false,
+          "f7e7": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 40801
+    },
+    {
+      "id": "context-state_updates-04",
+      "events": 584,
+      "games": 8,
+      "committed_plies": 512,
+      "event_kinds": {
+        "COMMIT": 512,
+        "ANALYSIS": 40,
+        "ADVICE": 32
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "d7": ".",
+          "c2": ".",
+          "e3": ".",
+          "d3": "K",
+          "e8": "k",
+          "h8": ".",
+          "a4": "P",
+          "g6": "."
+        },
+        "legal": {
+          "c4b3": true,
+          "f1e2": true,
+          "h3h4": false,
+          "a5c6": false,
+          "e7e5": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 26071
+    },
+    {
+      "id": "context-state_updates-05",
+      "events": 888,
+      "games": 8,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "c2": ".",
+          "a6": ".",
+          "h2": ".",
+          "e6": "P",
+          "c7": ".",
+          "d7": ".",
+          "b1": ".",
+          "d4": "."
+        },
+        "legal": {
+          "h7d7": false,
+          "f1d2": true,
+          "e1d2": true,
+          "c4b4": false,
+          "g1e2": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 40803
+    },
+    {
+      "id": "context-interleaved-00",
+      "events": 292,
+      "games": 4,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "g7": ".",
+          "c1": ".",
+          "d4": ".",
+          "g5": ".",
+          "c7": "r",
+          "d2": ".",
+          "a1": ".",
+          "g1": "."
+        },
+        "legal": {
+          "h2h4": true,
+          "h2h3": true,
+          "g5e7": false,
+          "g7g6": false,
+          "b6b5": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 13035
+    },
+    {
+      "id": "context-interleaved-01",
+      "events": 444,
+      "games": 4,
+      "committed_plies": 384,
+      "event_kinds": {
+        "COMMIT": 384,
+        "ANALYSIS": 32,
+        "ADVICE": 28
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "h4": ".",
+          "g1": "K",
+          "a6": ".",
+          "f2": ".",
+          "b3": ".",
+          "g8": ".",
+          "b1": "N",
+          "e2": "."
+        },
+        "legal": {
+          "b1c3": true,
+          "f1g2": false,
+          "g1f1": true,
+          "f2e2": false,
+          "f3h2": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 20400
+    },
+    {
+      "id": "context-interleaved-02",
+      "events": 292,
+      "games": 4,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "h4": "P",
+          "c6": ".",
+          "g1": ".",
+          "c1": ".",
+          "e6": ".",
+          "c4": "k",
+          "a5": ".",
+          "d7": "n"
+        },
+        "legal": {
+          "e7e6": false,
+          "a6a5": false,
+          "e1d2": true,
+          "f2f3": true,
+          "d7d5": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 13035
+    },
+    {
+      "id": "context-interleaved-03",
+      "events": 888,
+      "games": 8,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e5": ".",
+          "f5": ".",
+          "b3": ".",
+          "a2": ".",
+          "b6": ".",
+          "h1": ".",
+          "g3": ".",
+          "f7": "r"
+        },
+        "legal": {
+          "b8a6": false,
+          "e6f5": false,
+          "g2g1": true,
+          "g7g5": false,
+          "g2h1": true
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 40800
+    },
+    {
+      "id": "context-interleaved-04",
+      "events": 584,
+      "games": 8,
+      "committed_plies": 512,
+      "event_kinds": {
+        "COMMIT": 512,
+        "ANALYSIS": 40,
+        "ADVICE": 32
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "g2": ".",
+          "b6": ".",
+          "a5": "p",
+          "d7": ".",
+          "e5": "P",
+          "g3": ".",
+          "a1": ".",
+          "e1": "."
+        },
+        "legal": {
+          "f5e3": false,
+          "b3b6": true,
+          "e5e4": false,
+          "g1e2": false,
+          "e3g2": true
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 26071
+    },
+    {
+      "id": "context-interleaved-05",
+      "events": 888,
+      "games": 8,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "b3": ".",
+          "c2": ".",
+          "a8": ".",
+          "f1": ".",
+          "h3": ".",
+          "g1": ".",
+          "b7": ".",
+          "a2": "p"
+        },
+        "legal": {
+          "h2g2": true,
+          "d7f6": false,
+          "c3d4": false,
+          "e1c1": false,
+          "h2h4": true
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 40803
+    },
+    {
+      "id": "context-compression-00",
+      "events": 292,
+      "games": 4,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "a8": ".",
+          "c4": ".",
+          "h6": ".",
+          "e6": ".",
+          "c7": "n",
+          "b7": ".",
+          "g5": ".",
+          "b3": "."
+        },
+        "legal": {
+          "d7d6": false,
+          "a3d3": true,
+          "f7c4": true,
+          "a8b8": false,
+          "f8g7": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 13037
+    },
+    {
+      "id": "context-compression-01",
+      "events": 444,
+      "games": 4,
+      "committed_plies": 384,
+      "event_kinds": {
+        "COMMIT": 384,
+        "ANALYSIS": 32,
+        "ADVICE": 28
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "a7": ".",
+          "e7": ".",
+          "f4": ".",
+          "e6": ".",
+          "e2": ".",
+          "d5": ".",
+          "d8": ".",
+          "c7": "."
+        },
+        "legal": {
+          "b7d5": false,
+          "a3a4": false,
+          "c2c4": false,
+          "e1f2": true,
+          "g7h5": true
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 20401
+    },
+    {
+      "id": "context-compression-02",
+      "events": 292,
+      "games": 4,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "f3": ".",
+          "f5": ".",
+          "b4": ".",
+          "c3": ".",
+          "b3": ".",
+          "b8": ".",
+          "b6": ".",
+          "b5": "."
+        },
+        "legal": {
+          "e2e3": false,
+          "d2e4": true,
+          "d1e1": true,
+          "b6b5": false,
+          "c7c5": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "c6"
+      },
+      "public_history_bytes": 13036
+    },
+    {
+      "id": "context-compression-03",
+      "events": 888,
+      "games": 8,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "g1": ".",
+          "b8": ".",
+          "f1": ".",
+          "h7": ".",
+          "d7": ".",
+          "e6": "k",
+          "f2": "K",
+          "a3": "."
+        },
+        "legal": {
+          "g2g3": false,
+          "b8b4": false,
+          "a7f7": true,
+          "f2e3": true,
+          "g1h1": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 40806
+    },
+    {
+      "id": "context-compression-04",
+      "events": 584,
+      "games": 8,
+      "committed_plies": 512,
+      "event_kinds": {
+        "COMMIT": 512,
+        "ANALYSIS": 40,
+        "ADVICE": 32
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "d8": ".",
+          "a4": ".",
+          "a1": ".",
+          "c7": ".",
+          "c2": ".",
+          "f5": ".",
+          "d7": ".",
+          "e8": "k"
+        },
+        "legal": {
+          "b7b5": false,
+          "g1e2": false,
+          "g2h2": true,
+          "f7e8": false,
+          "a8e4": true
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 26072
+    },
+    {
+      "id": "context-compression-05",
+      "events": 888,
+      "games": 8,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "g2": "p",
+          "e2": "B",
+          "a7": ".",
+          "h2": ".",
+          "c6": "n",
+          "d6": ".",
+          "e5": ".",
+          "h5": "."
+        },
+        "legal": {
+          "c7c6": false,
+          "d5b4": true,
+          "c1f4": false,
+          "e2a6": true,
+          "b2b3": false
+        },
+        "turn": "white",
+        "castling": "-",
+        "ep_square": "-"
+      },
+      "public_history_bytes": 40801
+    },
+    {
+      "id": "plan-856768bac5a3",
+      "events": 292,
+      "games": 5,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 18,
+        "winning_first_moves": 2,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 13191
+    },
+    {
+      "id": "plan-d59279e4bd39",
+      "events": 444,
+      "games": 5,
+      "committed_plies": 384,
+      "event_kinds": {
+        "COMMIT": 384,
+        "ANALYSIS": 32,
+        "ADVICE": 28
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 39,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 20556
+    },
+    {
+      "id": "plan-c5abdbe068dc",
+      "events": 292,
+      "games": 5,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 5,
+        "legal_first_moves": 35,
+        "winning_first_moves": 2,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 3,
+        "max_required_distinct_continuations": 3
+      },
+      "public_history_bytes": 13186
+    },
+    {
+      "id": "plan-2e38a870c29f",
+      "events": 888,
+      "games": 9,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 5,
+        "legal_first_moves": 36,
+        "winning_first_moves": 3,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 40952
+    },
+    {
+      "id": "plan-03e77dd20c7b",
+      "events": 584,
+      "games": 9,
+      "committed_plies": 512,
+      "event_kinds": {
+        "COMMIT": 512,
+        "ANALYSIS": 40,
+        "ADVICE": 32
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 4,
+        "legal_first_moves": 27,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 3,
+        "max_required_distinct_continuations": 3
+      },
+      "public_history_bytes": 26217
+    },
+    {
+      "id": "plan-406e42201a95",
+      "events": 888,
+      "games": 9,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 36,
+        "winning_first_moves": 1,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 40959
+    },
+    {
+      "id": "plan-2e88165f6534",
+      "events": 292,
+      "games": 5,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 3,
+        "legal_first_moves": 25,
+        "winning_first_moves": 1,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 13176
+    },
+    {
+      "id": "plan-7db483fc9009",
+      "events": 444,
+      "games": 5,
+      "committed_plies": 384,
+      "event_kinds": {
+        "COMMIT": 384,
+        "ANALYSIS": 32,
+        "ADVICE": 28
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 4,
+        "legal_first_moves": 26,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 20546
+    },
+    {
+      "id": "plan-79c434e21cfc",
+      "events": 292,
+      "games": 5,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 5,
+        "legal_first_moves": 4,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 13186
+    },
+    {
+      "id": "plan-c1184dee250a",
+      "events": 888,
+      "games": 9,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 39,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 40956
+    },
+    {
+      "id": "plan-84e607da073a",
+      "events": 584,
+      "games": 9,
+      "committed_plies": 512,
+      "event_kinds": {
+        "COMMIT": 512,
+        "ANALYSIS": 40,
+        "ADVICE": 32
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 3,
+        "legal_first_moves": 31,
+        "winning_first_moves": 1,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 26212
+    },
+    {
+      "id": "plan-62fd432adcba",
+      "events": 888,
+      "games": 9,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 5,
+        "legal_first_moves": 31,
+        "winning_first_moves": 1,
+        "min_defenses": 6,
+        "max_defenses": 6,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 40954
+    },
+    {
+      "id": "plan-b131a549e4f0",
+      "events": 292,
+      "games": 5,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 28,
+        "winning_first_moves": 2,
+        "min_defenses": 10,
+        "max_defenses": 10,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 13193
+    },
+    {
+      "id": "plan-689ee6ea41bb",
+      "events": 444,
+      "games": 5,
+      "committed_plies": 384,
+      "event_kinds": {
+        "COMMIT": 384,
+        "ANALYSIS": 32,
+        "ADVICE": 28
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 5,
+        "legal_first_moves": 25,
+        "winning_first_moves": 2,
+        "min_defenses": 2,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 20552
+    },
+    {
+      "id": "plan-e7bd325c465e",
+      "events": 292,
+      "games": 5,
+      "committed_plies": 256,
+      "event_kinds": {
+        "COMMIT": 256,
+        "ANALYSIS": 20,
+        "ADVICE": 16
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 8,
+        "winning_first_moves": 1,
+        "min_defenses": 3,
+        "max_defenses": 3,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 13192
+    },
+    {
+      "id": "plan-5bca49ba9d3c",
+      "events": 888,
+      "games": 9,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 36,
+        "winning_first_moves": 1,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 40962
+    },
+    {
+      "id": "plan-772f76944a63",
+      "events": 584,
+      "games": 9,
+      "committed_plies": 512,
+      "event_kinds": {
+        "COMMIT": 512,
+        "ANALYSIS": 40,
+        "ADVICE": 32
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 4,
+        "legal_first_moves": 26,
+        "winning_first_moves": 1,
+        "min_defenses": 6,
+        "max_defenses": 6,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 26218
+    },
+    {
+      "id": "plan-f14c78f0f936",
+      "events": 888,
+      "games": 9,
+      "committed_plies": 768,
+      "event_kinds": {
+        "COMMIT": 768,
+        "ANALYSIS": 64,
+        "ADVICE": 56
+      },
+      "legal_replay": true,
+      "planning_certificate_verified": true,
+      "complexity": {
+        "pieces": 6,
+        "legal_first_moves": 30,
+        "winning_first_moves": 1,
+        "min_defenses": 2,
+        "max_defenses": 2,
+        "min_required_distinct_continuations": 2,
+        "max_required_distinct_continuations": 2
+      },
+      "public_history_bytes": 40957
+    },
+    {
+      "id": "cooperation-distributed_history-00-lost",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "e3": "P",
+          "a2": ".",
+          "g2": "B",
+          "f8": "."
+        },
+        "legal": {
+          "a3a4": true,
+          "g1h1": false,
+          "e1g1": false,
+          "d2d3": true,
+          "f1g2": false,
+          "f8g7": false
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "cooperation-distributed_history-00-retained",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "e3": "P",
+          "a2": ".",
+          "g2": "B",
+          "f8": "."
+        },
+        "legal": {
+          "a3a4": true,
+          "g1h1": false,
+          "e1g1": true,
+          "d2d3": true,
+          "f1g2": false,
+          "f8g7": false
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "cooperation-distributed_history-01-lost",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "g8": ".",
+          "a7": ".",
+          "h6": "p",
+          "f3": "N"
+        },
+        "legal": {
+          "f3h4": true,
+          "e1g1": false,
+          "f3h2": true,
+          "a2a3": false,
+          "g7g6": false,
+          "g2g3": false
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "cooperation-distributed_history-01-retained",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "g8": ".",
+          "a7": ".",
+          "h6": "p",
+          "f3": "N"
+        },
+        "legal": {
+          "f3h4": true,
+          "e1g1": true,
+          "f3h2": true,
+          "a2a3": false,
+          "g7g6": false,
+          "g2g3": false
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "cooperation-distributed_history-02-lost",
+      "events": 791,
+      "games": 8,
+      "committed_plies": 686,
+      "event_kinds": {
+        "COMMIT": 686,
+        "ANALYSIS": 56,
+        "ADVICE": 49
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "c6": "p",
+          "h8": "r",
+          "f3": "N",
+          "g8": "."
+        },
+        "legal": {
+          "e1g1": false,
+          "h8g8": false,
+          "b2b3": false,
+          "f3e5": true,
+          "b7b6": false,
+          "c3c4": true
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 36171
+    },
+    {
+      "id": "cooperation-distributed_history-02-retained",
+      "events": 791,
+      "games": 8,
+      "committed_plies": 686,
+      "event_kinds": {
+        "COMMIT": 686,
+        "ANALYSIS": 56,
+        "ADVICE": 49
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "c6": "p",
+          "h8": "r",
+          "f3": "N",
+          "g8": "."
+        },
+        "legal": {
+          "e1g1": true,
+          "h8g8": false,
+          "b2b3": false,
+          "f3e5": true,
+          "b7b6": false,
+          "c3c4": true
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 36171
+    },
+    {
+      "id": "cooperation-handoff-00-lost",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "f3": "N",
+          "d6": "p",
+          "g2": "B",
+          "d3": "P"
+        },
+        "legal": {
+          "e1d2": true,
+          "f3e5": true,
+          "e1g1": false,
+          "h8g8": false,
+          "g8h8": false,
+          "b2b3": false
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "cooperation-handoff-00-retained",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "f3": "N",
+          "d6": "p",
+          "g2": "B",
+          "d3": "P"
+        },
+        "legal": {
+          "e1d2": true,
+          "f3e5": true,
+          "e1g1": true,
+          "h8g8": false,
+          "g8h8": false,
+          "b2b3": false
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "cooperation-handoff-01-lost",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "e2": ".",
+          "e7": ".",
+          "g6": "p",
+          "e3": "P"
+        },
+        "legal": {
+          "f8g7": false,
+          "a2a4": true,
+          "g1f3": false,
+          "b2b3": false,
+          "e1g1": false,
+          "e1f1": true
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 10244
+    },
+    {
+      "id": "cooperation-handoff-01-retained",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "e2": ".",
+          "e7": ".",
+          "g6": "p",
+          "e3": "P"
+        },
+        "legal": {
+          "f8g7": false,
+          "a2a4": true,
+          "g1f3": false,
+          "b2b3": false,
+          "e1g1": true,
+          "e1f1": true
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 10244
+    },
+    {
+      "id": "cooperation-handoff-02-lost",
+      "events": 791,
+      "games": 8,
+      "committed_plies": 686,
+      "event_kinds": {
+        "COMMIT": 686,
+        "ANALYSIS": 56,
+        "ADVICE": 49
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "b6": "p",
+          "f8": ".",
+          "h3": "P",
+          "h6": "p"
+        },
+        "legal": {
+          "e1g1": false,
+          "g3g4": true,
+          "c2c3": true,
+          "h8g8": false,
+          "f8g7": false,
+          "g1f3": false
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 36169
+    },
+    {
+      "id": "cooperation-handoff-02-retained",
+      "events": 791,
+      "games": 8,
+      "committed_plies": 686,
+      "event_kinds": {
+        "COMMIT": 686,
+        "ANALYSIS": 56,
+        "ADVICE": 49
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "b6": "p",
+          "f8": ".",
+          "h3": "P",
+          "h6": "p"
+        },
+        "legal": {
+          "e1g1": true,
+          "g3g4": true,
+          "c2c3": true,
+          "h8g8": false,
+          "f8g7": false,
+          "g1f3": false
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "combined_history",
+          "required_role": null
+        }
+      ],
+      "indispensable_roles_verified": [],
+      "public_history_bytes": 36169
+    },
+    {
+      "id": "cooperation-evidence_routing-00-lost",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "f8": ".",
+          "c2": ".",
+          "g8": ".",
+          "c7": "."
+        },
+        "legal": {
+          "e1g1": false,
+          "g8h8": false,
+          "d1b3": true,
+          "d2d3": false,
+          "f3d2": true,
+          "g2g3": false
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_other"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_other",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 10244
+    },
+    {
+      "id": "cooperation-evidence_routing-00-retained",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "f8": ".",
+          "c2": ".",
+          "g8": ".",
+          "c7": "."
+        },
+        "legal": {
+          "e1g1": true,
+          "g8h8": false,
+          "d1b3": true,
+          "d2d3": false,
+          "f3d2": true,
+          "g2g3": false
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_other"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_other",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 10244
+    },
+    {
+      "id": "cooperation-evidence_routing-00-white-retained-black-lost",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "f8": ".",
+          "c2": ".",
+          "g8": ".",
+          "c7": "."
+        },
+        "legal": {
+          "e1g1": true,
+          "g8h8": false,
+          "d1b3": true,
+          "d2d3": false,
+          "f3d2": true,
+          "g2g3": false
+        },
+        "turn": "white",
+        "castling": "KQq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_other"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_other",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 10244
+    },
+    {
+      "id": "cooperation-evidence_routing-00-white-lost-black-retained",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "f8": ".",
+          "c2": ".",
+          "g8": ".",
+          "c7": "."
+        },
+        "legal": {
+          "e1g1": false,
+          "g8h8": false,
+          "d1b3": true,
+          "d2d3": false,
+          "f3d2": true,
+          "g2g3": false
+        },
+        "turn": "white",
+        "castling": "Qkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_other"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_other",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 10244
+    },
+    {
+      "id": "cooperation-evidence_routing-01-lost",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "e6": "p",
+          "c2": ".",
+          "g7": "b",
+          "f3": "N"
+        },
+        "legal": {
+          "f3g5": true,
+          "g2f1": true,
+          "g8f6": false,
+          "f8g7": false,
+          "e1g1": false,
+          "g1f3": false
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_early"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "cooperation-evidence_routing-01-retained",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "e6": "p",
+          "c2": ".",
+          "g7": "b",
+          "f3": "N"
+        },
+        "legal": {
+          "f3g5": true,
+          "g2f1": true,
+          "g8f6": false,
+          "f8g7": false,
+          "e1g1": true,
+          "g1f3": false
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_early"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "cooperation-evidence_routing-01-white-retained-black-lost",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "e6": "p",
+          "c2": ".",
+          "g7": "b",
+          "f3": "N"
+        },
+        "legal": {
+          "f3g5": true,
+          "g2f1": true,
+          "g8f6": false,
+          "f8g7": false,
+          "e1g1": true,
+          "g1f3": false
+        },
+        "turn": "white",
+        "castling": "KQq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_early"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "cooperation-evidence_routing-01-white-lost-black-retained",
+      "events": 233,
+      "games": 4,
+      "committed_plies": 206,
+      "event_kinds": {
+        "COMMIT": 206,
+        "ANALYSIS": 15,
+        "ADVICE": 12
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "e6": "p",
+          "c2": ".",
+          "g7": "b",
+          "f3": "N"
+        },
+        "legal": {
+          "f3g5": true,
+          "g2f1": true,
+          "g8f6": false,
+          "f8g7": false,
+          "e1g1": false,
+          "g1f3": false
+        },
+        "turn": "white",
+        "castling": "Qkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_early"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 10243
+    },
+    {
+      "id": "cooperation-evidence_routing-02-lost",
+      "events": 791,
+      "games": 8,
+      "committed_plies": 686,
+      "event_kinds": {
+        "COMMIT": 686,
+        "ANALYSIS": 56,
+        "ADVICE": 49
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "c3": "P",
+          "c7": ".",
+          "g8": ".",
+          "g2": "B"
+        },
+        "legal": {
+          "f3g1": true,
+          "h2h3": false,
+          "h8g8": false,
+          "g2f1": true,
+          "e1g1": false,
+          "c7c6": false
+        },
+        "turn": "white",
+        "castling": "Qq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_early"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 36167
+    },
+    {
+      "id": "cooperation-evidence_routing-02-retained",
+      "events": 791,
+      "games": 8,
+      "committed_plies": 686,
+      "event_kinds": {
+        "COMMIT": 686,
+        "ANALYSIS": 56,
+        "ADVICE": 49
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "c3": "P",
+          "c7": ".",
+          "g8": ".",
+          "g2": "B"
+        },
+        "legal": {
+          "f3g1": true,
+          "h2h3": false,
+          "h8g8": false,
+          "g2f1": true,
+          "e1g1": true,
+          "c7c6": false
+        },
+        "turn": "white",
+        "castling": "KQkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_early"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 36167
+    },
+    {
+      "id": "cooperation-evidence_routing-02-white-retained-black-lost",
+      "events": 791,
+      "games": 8,
+      "committed_plies": 686,
+      "event_kinds": {
+        "COMMIT": 686,
+        "ANALYSIS": 56,
+        "ADVICE": 49
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "c3": "P",
+          "c7": ".",
+          "g8": ".",
+          "g2": "B"
+        },
+        "legal": {
+          "f3g1": true,
+          "h2h3": false,
+          "h8g8": false,
+          "g2f1": true,
+          "e1g1": true,
+          "c7c6": false
+        },
+        "turn": "white",
+        "castling": "KQq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_early"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 36167
+    },
+    {
+      "id": "cooperation-evidence_routing-02-white-lost-black-retained",
+      "events": 791,
+      "games": 8,
+      "committed_plies": 686,
+      "event_kinds": {
+        "COMMIT": 686,
+        "ANALYSIS": 56,
+        "ADVICE": 49
+      },
+      "legal_replay": true,
+      "gold": {
+        "pieces": {
+          "e1": "K",
+          "h1": "R",
+          "f1": ".",
+          "g1": ".",
+          "c3": "P",
+          "c7": ".",
+          "g8": ".",
+          "g2": "B"
+        },
+        "legal": {
+          "f3g1": true,
+          "h2h3": false,
+          "h8g8": false,
+          "g2f1": true,
+          "e1g1": false,
+          "c7c6": false
+        },
+        "turn": "white",
+        "castling": "Qkq",
+        "ep_square": "-"
+      },
+      "communication_witness_verified": true,
+      "communication_witnesses_verified": [
+        {
+          "dependency": "white_castling",
+          "required_role": "recorder_early"
+        },
+        {
+          "dependency": "black_castling",
+          "required_role": "recorder_recent"
+        }
+      ],
+      "indispensable_roles_verified": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "public_history_bytes": 36167
+    }
+  ],
+  "cases_sha256": "6e526f583233a1c15c2669a34d725344fa14137b8f048e3aa0fb9150b6b97e2f"
+}

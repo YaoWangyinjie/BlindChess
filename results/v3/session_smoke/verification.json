@@ -1,0 +1,142 @@
+{
+  "date": "2026-11-25",
+  "scope": "persistent_session_real_model_smoke",
+  "instances": 5,
+  "predeclared_instances": 4,
+  "calls": 40,
+  "tokens": 41910,
+  "format_valid": 5,
+  "passed": 0,
+  "length_stops": 1,
+  "runtime_or_accounting_failures": 0,
+  "regression_tests": 49,
+  "regression_passed": 49,
+  "corpus_hash_verified": "fe24bdf9611e6a5376e82208d0217ec1a57f813a67270982ef06f42b5c3f850c",
+  "adapter_versions": {
+    "smolagents": "1.22.0",
+    "autogen-agentchat": "0.7.5",
+    "autogen-core": "0.7.5"
+  },
+  "checks": [
+    {
+      "case": "plan-l2-queen-king",
+      "condition": "full",
+      "agent": "reference",
+      "receiver": "autogen",
+      "extra_check": false,
+      "calls": 4,
+      "tokens": 2312,
+      "format_valid": true,
+      "passed": false,
+      "length_stops": 0,
+      "actor_calls": {
+        "primary": 4,
+        "receiver": 0
+      },
+      "lifecycle": {
+        "open": 2,
+        "observe": 2,
+        "act": 2,
+        "reset": 0,
+        "fork": 0,
+        "close": 2
+      }
+    },
+    {
+      "case": "plan-l2-queen-king",
+      "condition": "handoff",
+      "agent": "reference",
+      "receiver": "autogen",
+      "extra_check": true,
+      "calls": 4,
+      "tokens": 2312,
+      "format_valid": true,
+      "passed": false,
+      "length_stops": 0,
+      "actor_calls": {
+        "primary": 4,
+        "receiver": 0
+      },
+      "lifecycle": {
+        "open": 2,
+        "observe": 2,
+        "act": 2,
+        "reset": 0,
+        "fork": 0,
+        "close": 2
+      }
+    },
+    {
+      "case": "rook_return-L1-w0",
+      "condition": "handoff",
+      "agent": "reference",
+      "receiver": "autogen",
+      "extra_check": false,
+      "calls": 14,
+      "tokens": 12909,
+      "format_valid": true,
+      "passed": false,
+      "length_stops": 0,
+      "actor_calls": {
+        "primary": 10,
+        "receiver": 4
+      },
+      "lifecycle": {
+        "open": 2,
+        "observe": 7,
+        "act": 7,
+        "reset": 1,
+        "fork": 0,
+        "close": 2
+      }
+    },
+    {
+      "case": "rook_return-L1-w0",
+      "condition": "stream",
+      "agent": "reference",
+      "receiver": "autogen",
+      "extra_check": false,
+      "calls": 12,
+      "tokens": 13672,
+      "format_valid": true,
+      "passed": false,
+      "length_stops": 1,
+      "actor_calls": {
+        "primary": 12,
+        "receiver": 0
+      },
+      "lifecycle": {
+        "open": 2,
+        "observe": 6,
+        "act": 6,
+        "reset": 0,
+        "fork": 0,
+        "close": 2
+      }
+    },
+    {
+      "case": "rook_return-L1-w0",
+      "condition": "stream",
+      "agent": "smolagents",
+      "receiver": "smolagents",
+      "extra_check": false,
+      "calls": 6,
+      "tokens": 10705,
+      "format_valid": true,
+      "passed": false,
+      "length_stops": 0,
+      "actor_calls": {
+        "primary": 6,
+        "receiver": 0
+      },
+      "lifecycle": {
+        "open": 2,
+        "observe": 6,
+        "act": 6,
+        "reset": 0,
+        "fork": 0,
+        "close": 2
+      }
+    }
+  ]
+}

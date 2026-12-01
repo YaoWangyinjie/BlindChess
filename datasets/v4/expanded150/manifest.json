@@ -1,0 +1,16 @@
+{
+  "version": "expanded150-development-1",
+  "seed": 20261130,
+  "cases_sha256": "ca04302f349ec9b557d672b654850c8abff3fd0fabe972b7d3a61b57f7cc5cff",
+  "scope": "development",
+  "retained_cases": 49,
+  "added_cases": 101,
+  "difficulty": "structural, awaiting model calibration",
+  "independent_test_set": false,
+  "sources": {
+    "blindchess_v4/curriculum.py": "bd9ce4695d506157895b05498b5ba783abf91e349966f8a550c065f814b6b7d1",
+    "blindchess_v3/ladder.py": "aa2887456b622598b6f9346e544c7e65cf5b81262d343487c098fa41883c78c8",
+    "blindchess_v3/plans.py": "35d71ea15042c2b7d6a6b4cc4bb2b342ff751118403f5ffbb13e68042be59c7e",
+    "blindchess_v2/context_tasks.py": "bc1112bfd2af06edacabf68f5335295d20ca12778e7b319a9036ff2694c2d9a7"
+  }
+}

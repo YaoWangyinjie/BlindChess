@@ -1,0 +1,8 @@
+{
+  "episodes": 5,
+  "strict_passed": 4,
+  "external_responses": 37,
+  "candidate_contexts": 9,
+  "budget_comparable_to_local_runs": false,
+  "candidate_tools_audit": "candidate tool trace not independently exposed to controller"
+}

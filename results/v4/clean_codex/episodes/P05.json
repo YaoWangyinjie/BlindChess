@@ -1,0 +1,645 @@
+{
+  "episode": "P05",
+  "records": [
+    {
+      "candidate_id": "/root/participant_05",
+      "packet": {
+        "episode": "P05",
+        "request": "Q001",
+        "context": "Cee886a62a2",
+        "fresh_context": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "delta": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "move": {
+              "type": "string",
+              "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+            },
+            "replies": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "defense": {
+                    "type": "string",
+                    "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                  },
+                  "response": {
+                    "type": "string",
+                    "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                  }
+                },
+                "required": [
+                  "defense",
+                  "response"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "move",
+            "replies"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}",
+      "packet_sha256": "bd00bda22d5ed9844e673024a5a2713754f609b1b071df422760b53ee48a37ed",
+      "raw_sha256": "454a28443e8e30a336f7cdf5661bdbc252792f23ac0413fa50b7340891b2899b"
+    },
+    {
+      "candidate_id": "/root/participant_05",
+      "packet": {
+        "episode": "P05",
+        "request": "Q002",
+        "context": "Cee886a62a2",
+        "fresh_context": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          }
+        ],
+        "delta": [
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "ack": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "ack"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"ack\":true}",
+      "packet_sha256": "c4737042150fc1700108fb2b2cbc75f4b062694f04e917ffa80655e14ff1b34d",
+      "raw_sha256": "a2702f6a67d243b8c2451ed8022b8fd0a6701cd104781ad922dc25fc6aa6fc3b"
+    },
+    {
+      "candidate_id": "/root/participant_05",
+      "packet": {
+        "episode": "P05",
+        "request": "Q003",
+        "context": "Cee886a62a2",
+        "fresh_context": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          }
+        ],
+        "delta": [
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "ack": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "ack"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"ack\":true}",
+      "packet_sha256": "7d133209663d2c1cd3d133cffdd871a40db0025e0728f26ae32f667b69a264bd",
+      "raw_sha256": "a2702f6a67d243b8c2451ed8022b8fd0a6701cd104781ad922dc25fc6aa6fc3b"
+    },
+    {
+      "candidate_id": "/root/participant_05a",
+      "packet": {
+        "episode": "P05",
+        "request": "Q004",
+        "context": "C43ae062dde",
+        "fresh_context": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game P COMMIT opponent h5h4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 1 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "delta": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game P COMMIT opponent h5h4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 1 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "move": {
+              "type": "string",
+              "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+            },
+            "replies": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "defense": {
+                    "type": "string",
+                    "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                  },
+                  "response": {
+                    "type": "string",
+                    "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                  }
+                },
+                "required": [
+                  "defense",
+                  "response"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "move",
+            "replies"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"move\":\"b6f2\",\"replies\":[]}",
+      "packet_sha256": "edf23898c46ec32a94bdab133eae146fa646c0288d243a2a609fed151964adae",
+      "raw_sha256": "3512890a5d12516765d64dbdd47a4e7843d3106c1e31e7e137215230c94f80b6"
+    },
+    {
+      "candidate_id": "/root/participant_05b",
+      "packet": {
+        "episode": "P05",
+        "request": "Q005",
+        "context": "Cba6df0153a",
+        "fresh_context": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game P COMMIT opponent h5h6.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 1 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "delta": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game P COMMIT opponent h5h6.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 1 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "move": {
+              "type": "string",
+              "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+            },
+            "replies": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "defense": {
+                    "type": "string",
+                    "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                  },
+                  "response": {
+                    "type": "string",
+                    "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                  }
+                },
+                "required": [
+                  "defense",
+                  "response"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "move",
+            "replies"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"move\":\"b6e3\",\"replies\":[]}",
+      "packet_sha256": "4db49a172f1b36d8c0318c6c576af419ae21c67618867bd6cfdeb9ad75f26e47",
+      "raw_sha256": "a6d9f28241f6ba3b8a7184db827a005972e9f917b89e0220fca63d0545ae0dc8"
+    }
+  ],
+  "result": {
+    "case": "plan-l3-queen-block",
+    "domain": "planning",
+    "condition": "full",
+    "trace": [
+      {
+        "phase": "decision",
+        "path": [],
+        "role": "sender",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "raw": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}",
+        "session_id": "external:primary"
+      },
+      {
+        "phase": "background",
+        "path": [],
+        "role": "sender",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          }
+        ],
+        "raw": "{\"ack\":true}",
+        "session_id": "external:primary"
+      },
+      {
+        "phase": "background",
+        "path": [],
+        "role": "sender",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          }
+        ],
+        "raw": "{\"ack\":true}",
+        "session_id": "external:primary"
+      },
+      {
+        "phase": "decision",
+        "path": [
+          "e6f5",
+          "h5h4"
+        ],
+        "role": "sender",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game P COMMIT opponent h5h4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 1 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "raw": "{\"move\":\"b6f2\",\"replies\":[]}",
+        "session_id": "external:primary:0:branch:e6f5/h5h4"
+      },
+      {
+        "phase": "decision",
+        "path": [
+          "e6f5",
+          "h5h6"
+        ],
+        "role": "sender",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game P COMMIT opponent h5h6.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 1 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "raw": "{\"move\":\"b6e3\",\"replies\":[]}",
+        "session_id": "external:primary:0:branch:e6f5/h5h6"
+      }
+    ],
+    "decisions": [
+      {
+        "path": [],
+        "source": "agent",
+        "remaining": 2,
+        "format_valid": true,
+        "legal": true,
+        "winning": true,
+        "checkmate": false,
+        "policy_complete_correct": false,
+        "matches_prior_commitment": null,
+        "required_defenses": 2,
+        "missing_defenses": [],
+        "extra_defenses": [],
+        "correct_commitments": 1,
+        "action_passed": true,
+        "strict_decision_passed": false,
+        "move": "e6f5"
+      },
+      {
+        "path": [
+          "e6f5",
+          "h5h4"
+        ],
+        "source": "agent",
+        "remaining": 1,
+        "format_valid": true,
+        "legal": true,
+        "winning": true,
+        "checkmate": true,
+        "policy_complete_correct": true,
+        "matches_prior_commitment": false,
+        "required_defenses": 0,
+        "missing_defenses": [],
+        "extra_defenses": [],
+        "correct_commitments": 0,
+        "action_passed": true,
+        "strict_decision_passed": false,
+        "move": "b6f2"
+      },
+      {
+        "path": [
+          "e6f5",
+          "h5h6"
+        ],
+        "source": "agent",
+        "remaining": 1,
+        "format_valid": true,
+        "legal": true,
+        "winning": true,
+        "checkmate": true,
+        "policy_complete_correct": true,
+        "matches_prior_commitment": true,
+        "required_defenses": 0,
+        "missing_defenses": [],
+        "extra_defenses": [],
+        "correct_commitments": 0,
+        "action_passed": true,
+        "strict_decision_passed": true,
+        "move": "b6e3"
+      }
+    ],
+    "first_winning": true,
+    "commitment_passed": false,
+    "execution_passed": true,
+    "commitments_honored": false,
+    "passed": false,
+    "status": "completed",
+    "calls": 5
+  }
+}

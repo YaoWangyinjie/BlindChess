@@ -1,0 +1,101 @@
+{
+  "scope": "public_development_assets_not_independent_test_sample",
+  "corpora": [
+    {
+      "path": "datasets/v1/cases.jsonl",
+      "instances": 10,
+      "sha256": "88ea7918eceb55569a4980cf73396604fac8dc9f188ecf30ee3a83b8f11dafb9",
+      "domains": {
+        "legacy_unspecified": 10
+      },
+      "role": "development",
+      "contains_referee_information": true
+    },
+    {
+      "path": "datasets/v2/cases.jsonl",
+      "instances": 66,
+      "sha256": "6e526f583233a1c15c2669a34d725344fa14137b8f048e3aa0fb9150b6b97e2f",
+      "domains": {
+        "context": 24,
+        "planning": 18,
+        "cooperation": 24
+      },
+      "role": "development",
+      "contains_referee_information": true
+    },
+    {
+      "path": "datasets/v2/foundations/cases.jsonl",
+      "instances": 32,
+      "sha256": "04a5b1bfb8519fb2e81f55b37cc5bd2df97572badf209737f8d8e881a7bd6725",
+      "domains": {
+        "facts": 8,
+        "state": 8,
+        "legality": 8,
+        "planning": 8
+      },
+      "role": "development",
+      "contains_referee_information": true
+    },
+    {
+      "path": "datasets/v3/cases.jsonl",
+      "instances": 49,
+      "sha256": "fe24bdf9611e6a5376e82208d0217ec1a57f813a67270982ef06f42b5c3f850c",
+      "domains": {
+        "context": 24,
+        "dialogue": 16,
+        "planning": 9
+      },
+      "role": "development",
+      "contains_referee_information": true
+    },
+    {
+      "path": "datasets/v4/expanded150/cases.jsonl",
+      "instances": 150,
+      "sha256": "ca04302f349ec9b557d672b654850c8abff3fd0fabe972b7d3a61b57f7cc5cff",
+      "domains": {
+        "context": 56,
+        "dialogue": 48,
+        "planning": 22,
+        "cooperation": 24
+      },
+      "role": "development",
+      "contains_referee_information": true
+    },
+    {
+      "path": "datasets/v5/effective48/cases.json",
+      "instances": 48,
+      "sha256": "0137232cf565e5a2d1ea2a75f9d5475fbd8f50bc88957ee6e2f0b2af744c1941",
+      "domains": {
+        "context": 16,
+        "dialogue": 16,
+        "cooperation": 16
+      },
+      "role": "archived_draft",
+      "contains_referee_information": true
+    },
+    {
+      "path": "datasets/v5/effective48_r2/cases.json",
+      "instances": 48,
+      "sha256": "97b65973e1e70dd58a9989c1bb5e9569d075b2ba5f3f89abd05528b4125895cc",
+      "domains": {
+        "context": 16,
+        "dialogue": 16,
+        "cooperation": 16
+      },
+      "role": "archived_draft",
+      "contains_referee_information": true
+    },
+    {
+      "path": "datasets/v5/effective48_r3/cases.json",
+      "instances": 48,
+      "sha256": "6fdd477c0e1a9cdc718208a92621fd3cfce20e339c18c9fc29939e05b05292a9",
+      "domains": {
+        "context": 16,
+        "dialogue": 16,
+        "cooperation": 16
+      },
+      "role": "development",
+      "contains_referee_information": true
+    }
+  ]
+}

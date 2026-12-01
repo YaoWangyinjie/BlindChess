@@ -1,0 +1,27 @@
+{
+  "protocol": "blindchess-foundations-v1.0",
+  "cases": 32,
+  "by_domain": {
+    "facts": 8,
+    "state": 8,
+    "legality": 8,
+    "planning": 8
+  },
+  "cases_sha256": "04a5b1bfb8519fb2e81f55b37cc5bd2df97572badf209737f8d8e881a7bd6725",
+  "prompt_sha256": "9da547ba0d86a27df9fda492a7985b5571f3b526efd116f038a88ed708a97449",
+  "candidate_code_tools": false,
+  "modes": [
+    "compact_json",
+    "explicit_json",
+    "explicit_text"
+  ],
+  "budgets": {
+    "context_tokens": 8192,
+    "output_tokens": 512,
+    "max_calls": 1,
+    "total_tokens": 8192,
+    "note_bytes": 2048,
+    "note_retries": 0
+  },
+  "construct_date_client": "2026-11-25"
+}

@@ -1,0 +1,4042 @@
+{
+  "recorded_utc": "2026-11-30T17:49:29.842921+00:00",
+  "summary": {
+    "candidate_instances": 77,
+    "audited_instances": 77,
+    "recorded_tool_calls": 0,
+    "recorded_compaction_markers": 0,
+    "exact_response_matches": 77,
+    "all_spawned_without_parent_history": true,
+    "platform_token_totals": {
+      "input_tokens": 20176259,
+      "cached_input_tokens": 19461760,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 61812,
+      "reasoning_output_tokens": 47268,
+      "total_tokens": 20238071
+    },
+    "runtime_model_aliases": [
+      "gpt-6-astra"
+    ],
+    "runtime_reasoning_efforts": [
+      "xhigh"
+    ]
+  },
+  "participants": [
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h001",
+      "thread_id": "anon-9a8a434b8ccecd0b",
+      "call_id": "call_689f967cb27f4dab8a2185cc8c982c44",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h001",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-04-26-anon-9a8a434b8ccecd0b.jsonl",
+      "log_sha256": "40f1b4a90821a6882c405e1fb925eab9ae5a55e953711f43587a63b7fa8038af",
+      "received_responses": 8,
+      "runtime_outputs": 8,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 8,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 8
+      },
+      "tasks_started": 8,
+      "tasks_complete": 8,
+      "token_events": 8,
+      "unique_token_total_snapshots": 8,
+      "platform_total_token_usage": {
+        "input_tokens": 208451,
+        "cached_input_tokens": 193536,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 278,
+        "reasoning_output_tokens": 93,
+        "total_tokens": 208729
+      },
+      "largest_reported_request_input_tokens": 27176,
+      "largest_reported_request_output_tokens": 94,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h002",
+      "thread_id": "anon-366e492421d1dc4f",
+      "call_id": "call_6f36e642e6494027a59170a6e3c7c771",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h002",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-08-49-anon-366e492421d1dc4f.jsonl",
+      "log_sha256": "f5fd6aacb5f33a1e06a991bd1cce3b3f3bad93a709dde98e45e6b50efe5bd8cb",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25405,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 124,
+        "reasoning_output_tokens": 60,
+        "total_tokens": 25529
+      },
+      "largest_reported_request_input_tokens": 25405,
+      "largest_reported_request_output_tokens": 124,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h003",
+      "thread_id": "anon-bef5c5de6ce8da71",
+      "call_id": "call_0dccfe4032fb434587235591b187d417",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h003",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-09-33-anon-bef5c5de6ce8da71.jsonl",
+      "log_sha256": "4b66d2574b60d2f0b8d7c27c73bc7b427887837f44f333a2fb94dd98c88e1978",
+      "received_responses": 17,
+      "runtime_outputs": 17,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 17,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 17
+      },
+      "tasks_started": 17,
+      "tasks_complete": 17,
+      "token_events": 17,
+      "unique_token_total_snapshots": 17,
+      "platform_total_token_usage": {
+        "input_tokens": 461387,
+        "cached_input_tokens": 447360,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 435,
+        "reasoning_output_tokens": 104,
+        "total_tokens": 461822
+      },
+      "largest_reported_request_input_tokens": 29391,
+      "largest_reported_request_output_tokens": 118,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h004",
+      "thread_id": "anon-bc2238a85d6d9c84",
+      "call_id": "call_2731940efc214480b59dd1ef6812d65f",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h004",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-16-51-anon-bc2238a85d6d9c84.jsonl",
+      "log_sha256": "125614827cb6ec21e5ce2be55a4b37057fef2b05589f7b9ae6f28ed75e7a8006",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25405,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 122,
+        "reasoning_output_tokens": 58,
+        "total_tokens": 25527
+      },
+      "largest_reported_request_input_tokens": 25405,
+      "largest_reported_request_output_tokens": 122,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h005",
+      "thread_id": "anon-a7a635e2b53489bd",
+      "call_id": "call_67bdab2d8d684748aea7d13ee3cb6167",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h005",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-17-38-anon-a7a635e2b53489bd.jsonl",
+      "log_sha256": "4b97cbaff17d34b54b1b43f3d0dc473921ad035a8b73ae9358f2abc29f32dc9c",
+      "received_responses": 16,
+      "runtime_outputs": 16,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 17,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 16
+      },
+      "tasks_started": 17,
+      "tasks_complete": 16,
+      "token_events": 17,
+      "unique_token_total_snapshots": 16,
+      "platform_total_token_usage": {
+        "input_tokens": 434082,
+        "cached_input_tokens": 423168,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 290,
+        "reasoning_output_tokens": 23,
+        "total_tokens": 434372
+      },
+      "largest_reported_request_input_tokens": 28943,
+      "largest_reported_request_output_tokens": 41,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h006",
+      "thread_id": "anon-f16dcf1ec398154e",
+      "call_id": "call_aa1c3578cc0046e3b8c5cec0e0122e2e",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h006",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-53-43-anon-f16dcf1ec398154e.jsonl",
+      "log_sha256": "2595df06a25ed0dc1e3d4d66c5ddd919ca575ecc6716dd3f703eec065043f9e3",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25539,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 134,
+        "reasoning_output_tokens": 70,
+        "total_tokens": 25673
+      },
+      "largest_reported_request_input_tokens": 25539,
+      "largest_reported_request_output_tokens": 134,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h007",
+      "thread_id": "anon-c7ec5db5021cb678",
+      "call_id": "call_6786ff2470a342208aafcacf29caae3a",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h007",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-54-41-anon-c7ec5db5021cb678.jsonl",
+      "log_sha256": "c4ddb3970f33c394daade93a30db0d8d7b300bbfa26de63dd28ff8fab86922a6",
+      "received_responses": 172,
+      "runtime_outputs": 172,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 172,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 2,
+        "assistant": 172
+      },
+      "tasks_started": 172,
+      "tasks_complete": 172,
+      "token_events": 173,
+      "unique_token_total_snapshots": 172,
+      "platform_total_token_usage": {
+        "input_tokens": 7909972,
+        "cached_input_tokens": 7786496,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3182,
+        "reasoning_output_tokens": 219,
+        "total_tokens": 7913154
+      },
+      "largest_reported_request_input_tokens": 66548,
+      "largest_reported_request_output_tokens": 194,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h008",
+      "thread_id": "anon-7a795a8b38396d47",
+      "call_id": "call_12bd215b6f504605afded9eedfb3885a",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h008",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-20-39-anon-7a795a8b38396d47.jsonl",
+      "log_sha256": "12186197f67dd91c80e16aaf91735747562984b7c5e1f8ad365e3526688d2ea0",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25794,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 119,
+        "reasoning_output_tokens": 55,
+        "total_tokens": 25913
+      },
+      "largest_reported_request_input_tokens": 25794,
+      "largest_reported_request_output_tokens": 119,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h009_c1",
+      "thread_id": "anon-da8c0933f69e8539",
+      "call_id": "call_085339a53f1a42a3a5f64ee07c7c5184",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h009_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-21-26-anon-da8c0933f69e8539.jsonl",
+      "log_sha256": "a7ef5f6f2cdc92cabc996c7bee879a6c518fecc43a7e8355ba3c1525e5885579",
+      "received_responses": 7,
+      "runtime_outputs": 7,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 7,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 7
+      },
+      "tasks_started": 7,
+      "tasks_complete": 7,
+      "token_events": 7,
+      "unique_token_total_snapshots": 7,
+      "platform_total_token_usage": {
+        "input_tokens": 181219,
+        "cached_input_tokens": 174208,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 640,
+        "reasoning_output_tokens": 221,
+        "total_tokens": 181859
+      },
+      "largest_reported_request_input_tokens": 26603,
+      "largest_reported_request_output_tokens": 520,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h009_c2",
+      "thread_id": "anon-f13aa6380d465926",
+      "call_id": "call_f3a87f45b22441c797979ef940a94b6d",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h009_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-24-35-anon-f13aa6380d465926.jsonl",
+      "log_sha256": "4358b1a13ff82afb7a3f9ec8e26467e2669cf440a0ba774e12a4d769b31ec2ba",
+      "received_responses": 11,
+      "runtime_outputs": 11,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 11,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 11
+      },
+      "tasks_started": 11,
+      "tasks_complete": 11,
+      "token_events": 11,
+      "unique_token_total_snapshots": 11,
+      "platform_total_token_usage": {
+        "input_tokens": 292531,
+        "cached_input_tokens": 281216,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 293,
+        "reasoning_output_tokens": 60,
+        "total_tokens": 292824
+      },
+      "largest_reported_request_input_tokens": 28104,
+      "largest_reported_request_output_tokens": 87,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h010_c1",
+      "thread_id": "anon-86a4a069f278ed0d",
+      "call_id": "call_d1dcea98757e45cda110418418b59b1d",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h010_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-29-22-anon-86a4a069f278ed0d.jsonl",
+      "log_sha256": "13490182d7d4bdc6e6f0e9db251189822b1670c34d400019ef4d3d61e40bc5f8",
+      "received_responses": 7,
+      "runtime_outputs": 7,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 7,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 7
+      },
+      "tasks_started": 7,
+      "tasks_complete": 7,
+      "token_events": 7,
+      "unique_token_total_snapshots": 7,
+      "platform_total_token_usage": {
+        "input_tokens": 181213,
+        "cached_input_tokens": 176512,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 506,
+        "reasoning_output_tokens": 110,
+        "total_tokens": 181719
+      },
+      "largest_reported_request_input_tokens": 26602,
+      "largest_reported_request_output_tokens": 387,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h010_c2",
+      "thread_id": "anon-9cbd5d8dd911fc95",
+      "call_id": "call_c4db09bf6ea14e3bbd17624cd45e57ab",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h010_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-32-58-anon-9cbd5d8dd911fc95.jsonl",
+      "log_sha256": "cd32a1135b033876e7603c2b625acb1d75674dbf31b981f916814c2f699a49bd",
+      "received_responses": 11,
+      "runtime_outputs": 11,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 11,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 11
+      },
+      "tasks_started": 11,
+      "tasks_complete": 11,
+      "token_events": 11,
+      "unique_token_total_snapshots": 11,
+      "platform_total_token_usage": {
+        "input_tokens": 292440,
+        "cached_input_tokens": 280832,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 349,
+        "reasoning_output_tokens": 117,
+        "total_tokens": 292789
+      },
+      "largest_reported_request_input_tokens": 28106,
+      "largest_reported_request_output_tokens": 118,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c1",
+      "thread_id": "anon-025461eb78fc1889",
+      "call_id": "call_2ee5ed83fbfb43429816a8eb0c1a223a",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-05-20-anon-025461eb78fc1889.jsonl",
+      "log_sha256": "20fb3616e11d97956e27f9567533e7fbfe83e0d956a7e3ac9bdaa02f666229cf",
+      "received_responses": 65,
+      "runtime_outputs": 65,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 65,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 65
+      },
+      "tasks_started": 65,
+      "tasks_complete": 65,
+      "token_events": 65,
+      "unique_token_total_snapshots": 65,
+      "platform_total_token_usage": {
+        "input_tokens": 2241579,
+        "cached_input_tokens": 2182400,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6316,
+        "reasoning_output_tokens": 5676,
+        "total_tokens": 2247895
+      },
+      "largest_reported_request_input_tokens": 38222,
+      "largest_reported_request_output_tokens": 5740,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c10",
+      "thread_id": "anon-ef794bdf6613a851",
+      "call_id": "call_edbc31b9da6a4ceca77233595f95d0f9",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c10",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-47-06-anon-ef794bdf6613a851.jsonl",
+      "log_sha256": "0a108bdcbaea04c0c5847049710298bcecf970ce2ba86412247e84d21c1c4980",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27939,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 81,
+        "reasoning_output_tokens": 63,
+        "total_tokens": 28020
+      },
+      "largest_reported_request_input_tokens": 27939,
+      "largest_reported_request_output_tokens": 81,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c11",
+      "thread_id": "anon-6ffd78a53f99d6c4",
+      "call_id": "call_41185d28774f45a2868fa5406779ac14",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c11",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-48-48-anon-6ffd78a53f99d6c4.jsonl",
+      "log_sha256": "44e5719cb01080ba2571d842af6821f4a8cf4471742ae15c13523a1a99b23b26",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27939,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 78,
+        "reasoning_output_tokens": 60,
+        "total_tokens": 28017
+      },
+      "largest_reported_request_input_tokens": 27939,
+      "largest_reported_request_output_tokens": 78,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c2",
+      "thread_id": "anon-613bf6bf67a1f2e2",
+      "call_id": "call_ce2945ff5dc140d2825ea65a944f6815",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-33-07-anon-613bf6bf67a1f2e2.jsonl",
+      "log_sha256": "f1dc281454270d62cf12313b153b9506ff088df58781adc0af62e9c3dc79f223",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27623,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 343,
+        "reasoning_output_tokens": 309,
+        "total_tokens": 27966
+      },
+      "largest_reported_request_input_tokens": 27623,
+      "largest_reported_request_output_tokens": 343,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c3",
+      "thread_id": "anon-75a422ad96f2e331",
+      "call_id": "call_2e269b5e2ca542b88034487480be1711",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c3",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-34-58-anon-75a422ad96f2e331.jsonl",
+      "log_sha256": "cd3eaccc838bb3ac31d95095b11efa1102991996e8c32c184eb1dc9acccd4915",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27909,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 85,
+        "reasoning_output_tokens": 67,
+        "total_tokens": 27994
+      },
+      "largest_reported_request_input_tokens": 27909,
+      "largest_reported_request_output_tokens": 85,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c4",
+      "thread_id": "anon-2e87457fc8661329",
+      "call_id": "call_e769e3bd048f4a1893adf86e03aa94b8",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c4",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-36-37-anon-2e87457fc8661329.jsonl",
+      "log_sha256": "4deea5295c13ecbf8c43ce9636d9cc82f93ed6aba8e7b3c98571134203d06ec6",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27623,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 384,
+        "reasoning_output_tokens": 320,
+        "total_tokens": 28007
+      },
+      "largest_reported_request_input_tokens": 27623,
+      "largest_reported_request_output_tokens": 384,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c5",
+      "thread_id": "anon-ad3c5a77dbaa6f3b",
+      "call_id": "call_634aafbe560e43e687ef8a03a47a038f",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c5",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-38-32-anon-ad3c5a77dbaa6f3b.jsonl",
+      "log_sha256": "3d043fd8e65f8b7b5c9abcd1be17fadcbdf22a2b165ab51400bb1b4db31c0271",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27939,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 84,
+        "reasoning_output_tokens": 66,
+        "total_tokens": 28023
+      },
+      "largest_reported_request_input_tokens": 27939,
+      "largest_reported_request_output_tokens": 84,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c6",
+      "thread_id": "anon-628b5a562cfd747a",
+      "call_id": "call_a4800b1b52074560bb4920e5e823a770",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c6",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-40-16-anon-628b5a562cfd747a.jsonl",
+      "log_sha256": "091d7ca9ecf4af8d15c57056abec0cf039574d1289af452b27318d14ccd4d2bd",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27939,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 68,
+        "reasoning_output_tokens": 50,
+        "total_tokens": 28007
+      },
+      "largest_reported_request_input_tokens": 27939,
+      "largest_reported_request_output_tokens": 68,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c7",
+      "thread_id": "anon-f2cdda9f0a040e25",
+      "call_id": "call_0eb4dc5457074031ad69337df056ccbf",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c7",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-41-57-anon-f2cdda9f0a040e25.jsonl",
+      "log_sha256": "2cffe05f9426e5e14c60370d56ab6d26f0cfb6e4be088fc2d97530384bbee471",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27939,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 103,
+        "reasoning_output_tokens": 85,
+        "total_tokens": 28042
+      },
+      "largest_reported_request_input_tokens": 27939,
+      "largest_reported_request_output_tokens": 103,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c8",
+      "thread_id": "anon-ce871553473a7344",
+      "call_id": "call_9135dfd7004f434d9ba672dcc44367ab",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c8",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-43-32-anon-ce871553473a7344.jsonl",
+      "log_sha256": "3fcd72c82ce0cefad7b4c9326e631a7ecbc1cf55cef8ebc311e0cb695a5ed3b0",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27623,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 402,
+        "reasoning_output_tokens": 338,
+        "total_tokens": 28025
+      },
+      "largest_reported_request_input_tokens": 27623,
+      "largest_reported_request_output_tokens": 402,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_h018_c9",
+      "thread_id": "anon-e1722c0eb5e0e1c7",
+      "call_id": "call_5bc6f8cf7a9d464f85eeeb660a8640f0",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_h018_c9",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-45-26-anon-e1722c0eb5e0e1c7.jsonl",
+      "log_sha256": "22d690d45199fd9538c2647493a99a5db7bd46e807b8a67f5436f8da8bcd6d58",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27939,
+        "cached_input_tokens": 13440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 83,
+        "reasoning_output_tokens": 65,
+        "total_tokens": 28022
+      },
+      "largest_reported_request_input_tokens": 27939,
+      "largest_reported_request_output_tokens": 83,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/hard_relay_controller/candidate_r005",
+      "thread_id": "anon-da174158f9997c9e",
+      "call_id": "call_781082f67f4c42a2824a8c8465596f19",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "candidate_r005",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-38-51-anon-da174158f9997c9e.jsonl",
+      "log_sha256": "df5ed2bf12067da535d8c828565c3fd862aaec2569398584578c84248e277dca",
+      "received_responses": 57,
+      "runtime_outputs": 57,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 57,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 57
+      },
+      "tasks_started": 57,
+      "tasks_complete": 57,
+      "token_events": 57,
+      "unique_token_total_snapshots": 57,
+      "platform_total_token_usage": {
+        "input_tokens": 1834897,
+        "cached_input_tokens": 1794176,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1609,
+        "reasoning_output_tokens": 578,
+        "total_tokens": 1836506
+      },
+      "largest_reported_request_input_tokens": 39404,
+      "largest_reported_request_output_tokens": 167,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h011_c1",
+      "thread_id": "anon-f01cf640b1321593",
+      "call_id": "call_22f50c1f87014f20bb2ee67c8764c714",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h011_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-04-46-anon-f01cf640b1321593.jsonl",
+      "log_sha256": "faab5c5762f248a86f27a685631ae673549aec7db3fef896e4040cee231a748d",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25198,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 230,
+        "reasoning_output_tokens": 212,
+        "total_tokens": 25428
+      },
+      "largest_reported_request_input_tokens": 25198,
+      "largest_reported_request_output_tokens": 230,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h012_c1",
+      "thread_id": "anon-4fa9a180fa04ea51",
+      "call_id": "call_ff5b7fa9c22645b5bea6350663ece788",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h012_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-06-02-anon-4fa9a180fa04ea51.jsonl",
+      "log_sha256": "2241696d9c4d846e1a0ca04f0802ff8bad096e52efaa0fe089fa1bbc3060c9c6",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25347,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 135,
+        "reasoning_output_tokens": 117,
+        "total_tokens": 25482
+      },
+      "largest_reported_request_input_tokens": 25347,
+      "largest_reported_request_output_tokens": 135,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h013_c1",
+      "thread_id": "anon-7d56516d7bc58f5f",
+      "call_id": "call_c8123863f4b74395a7c992329b27ac89",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h013_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-07-17-anon-7d56516d7bc58f5f.jsonl",
+      "log_sha256": "2209f08833e7fce0cfc7e12009d4978f6406ae92ede6733829493d48170ac77e",
+      "received_responses": 5,
+      "runtime_outputs": 5,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 5,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 5
+      },
+      "tasks_started": 5,
+      "tasks_complete": 5,
+      "token_events": 5,
+      "unique_token_total_snapshots": 5,
+      "platform_total_token_usage": {
+        "input_tokens": 128478,
+        "cached_input_tokens": 112896,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 542,
+        "reasoning_output_tokens": 472,
+        "total_tokens": 129020
+      },
+      "largest_reported_request_input_tokens": 25983,
+      "largest_reported_request_output_tokens": 506,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h013_c2",
+      "thread_id": "anon-40db96120c104efa",
+      "call_id": "call_8086275cb9ea467fa28705c58b44411a",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h013_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-10-19-anon-40db96120c104efa.jsonl",
+      "log_sha256": "dadeb276bc0748f6b13f049e3b254202d59338ac82dd2ac46fafbf10aa6985dc",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25465,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1154,
+        "reasoning_output_tokens": 1136,
+        "total_tokens": 26619
+      },
+      "largest_reported_request_input_tokens": 25465,
+      "largest_reported_request_output_tokens": 1154,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h014_c1",
+      "thread_id": "anon-124bf5fcf94e3c4a",
+      "call_id": "call_023a98280ef44fc4bf43b6a7a43de684",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h014_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-11-51-anon-124bf5fcf94e3c4a.jsonl",
+      "log_sha256": "a4beaae8f45850909afbb92b652f9b74b3f874089a0a9c8be399318d7e694afe",
+      "received_responses": 5,
+      "runtime_outputs": 5,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 5,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 5
+      },
+      "tasks_started": 5,
+      "tasks_complete": 5,
+      "token_events": 5,
+      "unique_token_total_snapshots": 5,
+      "platform_total_token_usage": {
+        "input_tokens": 139208,
+        "cached_input_tokens": 135936,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 3151,
+        "reasoning_output_tokens": 3079,
+        "total_tokens": 142359
+      },
+      "largest_reported_request_input_tokens": 28653,
+      "largest_reported_request_output_tokens": 3104,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h014_c2",
+      "thread_id": "anon-9a845eaeecbd8136",
+      "call_id": "call_90893a7ad96941a6a591f2e9c2ee1bd9",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h014_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-16-28-anon-9a845eaeecbd8136.jsonl",
+      "log_sha256": "41d1e9631aeb4f26ea284bc60b9b40473354be734c2c24bab37de5900fa790bc",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25587,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 142,
+        "reasoning_output_tokens": 124,
+        "total_tokens": 25729
+      },
+      "largest_reported_request_input_tokens": 25587,
+      "largest_reported_request_output_tokens": 142,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h015_c1",
+      "thread_id": "anon-4485d49378954ef6",
+      "call_id": "call_ea710fb0a6334014809cfe293e557614",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h015_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-17-28-anon-4485d49378954ef6.jsonl",
+      "log_sha256": "c469fe563f0f720d5a79048a45a9aafdbc34b74948b6656eb8bb6707a4fd32d6",
+      "received_responses": 8,
+      "runtime_outputs": 8,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 8,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 8
+      },
+      "tasks_started": 8,
+      "tasks_complete": 8,
+      "token_events": 8,
+      "unique_token_total_snapshots": 8,
+      "platform_total_token_usage": {
+        "input_tokens": 250171,
+        "cached_input_tokens": 237056,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 6733,
+        "reasoning_output_tokens": 6606,
+        "total_tokens": 256904
+      },
+      "largest_reported_request_input_tokens": 32433,
+      "largest_reported_request_output_tokens": 6670,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h016_c1",
+      "thread_id": "anon-928013c5336ba3d2",
+      "call_id": "call_0113662d96b4430294139b6e392a0445",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h016_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-53-26-anon-928013c5336ba3d2.jsonl",
+      "log_sha256": "b074851bd057441c76b037d780b79b889595971f101cc99d56364f88f3f08dd8",
+      "received_responses": 25,
+      "runtime_outputs": 25,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 25,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 25
+      },
+      "tasks_started": 25,
+      "tasks_complete": 25,
+      "token_events": 25,
+      "unique_token_total_snapshots": 25,
+      "platform_total_token_usage": {
+        "input_tokens": 857859,
+        "cached_input_tokens": 836736,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 8566,
+        "reasoning_output_tokens": 8286,
+        "total_tokens": 866425
+      },
+      "largest_reported_request_input_tokens": 35776,
+      "largest_reported_request_output_tokens": 8350,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h016_c2",
+      "thread_id": "anon-a0b5b66087f248bf",
+      "call_id": "call_6fee7a4bfa0a45a799ee30ab12a0679d",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h016_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-11-37-anon-a0b5b66087f248bf.jsonl",
+      "log_sha256": "ea385229be5a7c78777e6a22e8ca7de5bf9e25d4b1d86cd29c20fa8caae5733a",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26289,
+        "cached_input_tokens": 13440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 216,
+        "reasoning_output_tokens": 198,
+        "total_tokens": 26505
+      },
+      "largest_reported_request_input_tokens": 26289,
+      "largest_reported_request_output_tokens": 216,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h016_c3",
+      "thread_id": "anon-df6b7759a0b7bd02",
+      "call_id": "call_c688db66dac8423db00b43b53f28ff79",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h016_c3",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-13-06-anon-df6b7759a0b7bd02.jsonl",
+      "log_sha256": "06c98b73a6b4167f4a96ecc0a434ef5a486a6da50f0610b023be9a72f5925ef0",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26289,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 179,
+        "reasoning_output_tokens": 161,
+        "total_tokens": 26468
+      },
+      "largest_reported_request_input_tokens": 26289,
+      "largest_reported_request_output_tokens": 179,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h016_c4",
+      "thread_id": "anon-bc53fd9c742047b2",
+      "call_id": "call_a258965fb04a4fa0a7f3f386396a4a48",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h016_c4",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-14-37-anon-bc53fd9c742047b2.jsonl",
+      "log_sha256": "388260b24bce34800c4ee1779fc98103a1d5b4007626d427e126e26c9c1d965a",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26289,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 103,
+        "reasoning_output_tokens": 85,
+        "total_tokens": 26392
+      },
+      "largest_reported_request_input_tokens": 26289,
+      "largest_reported_request_output_tokens": 103,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h017_c1",
+      "thread_id": "anon-b987290e84eb28cb",
+      "call_id": "call_da4b15f402724085a9957a0f3ea9a8fb",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h017_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-26-53-anon-b987290e84eb28cb.jsonl",
+      "log_sha256": "96b2c6dd4a2d55d4ced509b7b845b3df256d3ba68421e52976e7c547df4c79f0",
+      "received_responses": 65,
+      "runtime_outputs": 65,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 65,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 65
+      },
+      "tasks_started": 65,
+      "tasks_complete": 65,
+      "token_events": 65,
+      "unique_token_total_snapshots": 65,
+      "platform_total_token_usage": {
+        "input_tokens": 1908056,
+        "cached_input_tokens": 1880064,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1839,
+        "reasoning_output_tokens": 1214,
+        "total_tokens": 1909895
+      },
+      "largest_reported_request_input_tokens": 32382,
+      "largest_reported_request_output_tokens": 1263,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h017_c2",
+      "thread_id": "anon-1b40be668e4ab5e6",
+      "call_id": "call_0f34b9ba1b214e46adab934e3c74be7b",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h017_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-57-05-anon-1b40be668e4ab5e6.jsonl",
+      "log_sha256": "5b9e8bfa0dccce662c654206c69f7793c09e2ea3eecaa9cf9f0b958a7642bcfb",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27462,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 270,
+        "reasoning_output_tokens": 236,
+        "total_tokens": 27732
+      },
+      "largest_reported_request_input_tokens": 27462,
+      "largest_reported_request_output_tokens": 270,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h017_c3",
+      "thread_id": "anon-eeefadc2ffd7533a",
+      "call_id": "call_e72278b229494596a514b278e34539df",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h017_c3",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-58-56-anon-eeefadc2ffd7533a.jsonl",
+      "log_sha256": "237b37fc76e46bcf8044f3b9e3e98deb7a8b6b87955a178e90c66ae4f5c63e95",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27685,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_output_tokens": 114,
+        "total_tokens": 27817
+      },
+      "largest_reported_request_input_tokens": 27685,
+      "largest_reported_request_output_tokens": 132,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h017_c4",
+      "thread_id": "anon-d31dce30bd19f7ea",
+      "call_id": "call_b5a88f257f3844868cf2b7e36c5d9682",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h017_c4",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-00-40-anon-d31dce30bd19f7ea.jsonl",
+      "log_sha256": "5a1143ecb91aa418417deccfb1d82ea6166b716cf27ccc2f5b246255e2cd9d2d",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27462,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1584,
+        "reasoning_output_tokens": 1520,
+        "total_tokens": 29046
+      },
+      "largest_reported_request_input_tokens": 27462,
+      "largest_reported_request_output_tokens": 1584,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h017_c5",
+      "thread_id": "anon-eb74c46112dcc7b7",
+      "call_id": "call_b3545dbcc0b747dc8708388bd32c74ef",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h017_c5",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-03-29-anon-eb74c46112dcc7b7.jsonl",
+      "log_sha256": "005fcc831fdf483704d8ca36bf5ac4aa29f9d81e33bfbc55061e34b25d12029d",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27715,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 195,
+        "reasoning_output_tokens": 177,
+        "total_tokens": 27910
+      },
+      "largest_reported_request_input_tokens": 27715,
+      "largest_reported_request_output_tokens": 195,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h017_c6",
+      "thread_id": "anon-224601f486696b3c",
+      "call_id": "call_30570f5a35e6459dbb7034ac0c58b31b",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h017_c6",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-05-17-anon-224601f486696b3c.jsonl",
+      "log_sha256": "7fbe6abcf8008d92b758cee0727abaf75ab5c8052f5e070443a34f833dca0bd2",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27715,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 112,
+        "reasoning_output_tokens": 94,
+        "total_tokens": 27827
+      },
+      "largest_reported_request_input_tokens": 27715,
+      "largest_reported_request_output_tokens": 112,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h017_c7",
+      "thread_id": "anon-88c87060ee72fc1a",
+      "call_id": "call_daadfc55b71a405c947fad88f04867ff",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h017_c7",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-07-04-anon-88c87060ee72fc1a.jsonl",
+      "log_sha256": "54ec0e9e2a054c2b659b8522ae16438d17055e290f1c1bc8076710b522798fec",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27715,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 110,
+        "reasoning_output_tokens": 92,
+        "total_tokens": 27825
+      },
+      "largest_reported_request_input_tokens": 27715,
+      "largest_reported_request_output_tokens": 110,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h017_c8",
+      "thread_id": "anon-1fa4b10639e8cd75",
+      "call_id": "call_b0aa001920aa44139361f68d350a51c5",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h017_c8",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-08-41-anon-1fa4b10639e8cd75.jsonl",
+      "log_sha256": "dbe9c2bd221ac3fd6ad22b51ceb4919f3a9cb11f509573fdbfc33033cf45ffbd",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27462,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 390,
+        "reasoning_output_tokens": 372,
+        "total_tokens": 27852
+      },
+      "largest_reported_request_input_tokens": 27462,
+      "largest_reported_request_output_tokens": 390,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h019_c1",
+      "thread_id": "anon-bcb85cb3922ab76c",
+      "call_id": "call_502ea0b7e5bc47b39f2d73e96482ee4c",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h019_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-19-21-anon-bcb85cb3922ab76c.jsonl",
+      "log_sha256": "9e13745d68f78598746ac644cf3d94db3a25c98a36d486173e55fae8b97de274",
+      "received_responses": 4,
+      "runtime_outputs": 4,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 4,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 4
+      },
+      "tasks_started": 4,
+      "tasks_complete": 4,
+      "token_events": 4,
+      "unique_token_total_snapshots": 4,
+      "platform_total_token_usage": {
+        "input_tokens": 105703,
+        "cached_input_tokens": 78848,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 618,
+        "reasoning_output_tokens": 298,
+        "total_tokens": 106321
+      },
+      "largest_reported_request_input_tokens": 27686,
+      "largest_reported_request_output_tokens": 206,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h019_c2",
+      "thread_id": "anon-6340b83ac16a350e",
+      "call_id": "call_8e3607c2581c4f6694a86a1117c9f2f7",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h019_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-24-53-anon-6340b83ac16a350e.jsonl",
+      "log_sha256": "609a9775c4b3e6937335cd7526ec6e564b7d8066223781abf8834c363a0b6fbf",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25088,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 687,
+        "reasoning_output_tokens": 500,
+        "total_tokens": 25775
+      },
+      "largest_reported_request_input_tokens": 25088,
+      "largest_reported_request_output_tokens": 687,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h019_c3",
+      "thread_id": "anon-b043bf9674a8b028",
+      "call_id": "call_ca3cf3c42b284387bd48471558f2ce7d",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h019_c3",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-29-17-anon-b043bf9674a8b028.jsonl",
+      "log_sha256": "40b7c04906ba08fb4729c8e339acae6f00378794321036dbc0afbb7011d2906f",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25112,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 267,
+        "reasoning_output_tokens": 120,
+        "total_tokens": 25379
+      },
+      "largest_reported_request_input_tokens": 25112,
+      "largest_reported_request_output_tokens": 267,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h020_c1",
+      "thread_id": "anon-ae3ee338bcec3863",
+      "call_id": "call_1ba2d300a4a145c796f03980be8bbffe",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h020_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-32-00-anon-ae3ee338bcec3863.jsonl",
+      "log_sha256": "74520a7e23020a32cc1f0e3ed5ae5cf4cbda68f6c9c9d3cb9e510f07aafc9fcb",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26479,
+        "cached_input_tokens": 13440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 261,
+        "reasoning_output_tokens": 153,
+        "total_tokens": 26740
+      },
+      "largest_reported_request_input_tokens": 26479,
+      "largest_reported_request_output_tokens": 261,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h021_c1",
+      "thread_id": "anon-dcf3c0e619afaf5f",
+      "call_id": "call_76f81950e0144adc8bea995734030997",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h021_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-32-52-anon-dcf3c0e619afaf5f.jsonl",
+      "log_sha256": "d29f4c1d49b3c44fa3ae8c1e79f5a20ebe3c7232658bcf0e1b72ee477db224fb",
+      "received_responses": 4,
+      "runtime_outputs": 4,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 4,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 4
+      },
+      "tasks_started": 4,
+      "tasks_complete": 4,
+      "token_events": 4,
+      "unique_token_total_snapshots": 4,
+      "platform_total_token_usage": {
+        "input_tokens": 105230,
+        "cached_input_tokens": 100352,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 482,
+        "reasoning_output_tokens": 175,
+        "total_tokens": 105712
+      },
+      "largest_reported_request_input_tokens": 27427,
+      "largest_reported_request_output_tokens": 217,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h021_c2",
+      "thread_id": "anon-9ac0f5777b2a4d93",
+      "call_id": "call_739a1f47706b44f3bdb648948d7cba71",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h021_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-33-28-anon-9ac0f5777b2a4d93.jsonl",
+      "log_sha256": "228c8a781f4b63225a3932054a098b2f6fa615e3ea34b5c8cb1ab96db75f024d",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25084,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 949,
+        "reasoning_output_tokens": 793,
+        "total_tokens": 26033
+      },
+      "largest_reported_request_input_tokens": 25084,
+      "largest_reported_request_output_tokens": 949,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h021_c3",
+      "thread_id": "anon-4de1faad18b99606",
+      "call_id": "call_228ddd59c9194d52b9187394f13e679f",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h021_c3",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-35-13-anon-4de1faad18b99606.jsonl",
+      "log_sha256": "e07d42017b582c5752d1735282b1aabdea7bb417e8728b78eb96ca375c690d46",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25101,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 396,
+        "reasoning_output_tokens": 230,
+        "total_tokens": 25497
+      },
+      "largest_reported_request_input_tokens": 25101,
+      "largest_reported_request_output_tokens": 396,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h022_c1",
+      "thread_id": "anon-9406517fb9b5579e",
+      "call_id": "call_fc61f2bb83c946988e2f4882666f862b",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h022_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-38-10-anon-9406517fb9b5579e.jsonl",
+      "log_sha256": "ef4b484ed68a62551833a87eecb0420ef5197c25296267f713f720dc345eb70a",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 27877,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 293,
+        "reasoning_output_tokens": 185,
+        "total_tokens": 28170
+      },
+      "largest_reported_request_input_tokens": 27877,
+      "largest_reported_request_output_tokens": 293,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h023_c1",
+      "thread_id": "anon-5a03b87e4c34d8b8",
+      "call_id": "call_92f74fc26fa44f33b334d966f9cd41ab",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h023_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-39-05-anon-5a03b87e4c34d8b8.jsonl",
+      "log_sha256": "5ccf5c92f5bc507bccad2be3abd503bef7524887faa7c2d801d84b062045a9dc",
+      "received_responses": 4,
+      "runtime_outputs": 4,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 4,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 4
+      },
+      "tasks_started": 4,
+      "tasks_complete": 4,
+      "token_events": 4,
+      "unique_token_total_snapshots": 4,
+      "platform_total_token_usage": {
+        "input_tokens": 106212,
+        "cached_input_tokens": 94848,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 652,
+        "reasoning_output_tokens": 298,
+        "total_tokens": 106864
+      },
+      "largest_reported_request_input_tokens": 27848,
+      "largest_reported_request_output_tokens": 205,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h023_c2",
+      "thread_id": "anon-9d6e6e92104ba3b5",
+      "call_id": "call_b618d0381ac34cfb8ee088434c249827",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h023_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-39-49-anon-9d6e6e92104ba3b5.jsonl",
+      "log_sha256": "be91e0338846a99945a29ee30692645f5a33b3816c10f6702f2db478bab02d1a",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25109,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1810,
+        "reasoning_output_tokens": 1552,
+        "total_tokens": 26919
+      },
+      "largest_reported_request_input_tokens": 25109,
+      "largest_reported_request_output_tokens": 1810,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h023_c3",
+      "thread_id": "anon-4b4f01540d5ded55",
+      "call_id": "call_43ce8619e874432094b034e993e12cdb",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h023_c3",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-42-08-anon-4b4f01540d5ded55.jsonl",
+      "log_sha256": "16c4113803c3d2d4863fa05549a506a6d1668d6cd67f8534c2c403cf58ca0b81",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25125,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 280,
+        "reasoning_output_tokens": 142,
+        "total_tokens": 25405
+      },
+      "largest_reported_request_input_tokens": 25125,
+      "largest_reported_request_output_tokens": 280,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h024_c1",
+      "thread_id": "anon-88403c867a6ef903",
+      "call_id": "call_a3e7275765bc4e64a3eb925dd82ff5f0",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h024_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-46-15-anon-88403c867a6ef903.jsonl",
+      "log_sha256": "84076913c5c04d16950003ca668e7e98491acf2bd342b8a992fe9fc50924cdf2",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 30691,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 389,
+        "reasoning_output_tokens": 281,
+        "total_tokens": 31080
+      },
+      "largest_reported_request_input_tokens": 30691,
+      "largest_reported_request_output_tokens": 389,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h025_c1",
+      "thread_id": "anon-003672e4c9a24a3c",
+      "call_id": "call_f3913e937a324e8c93ba72bf87ce1888",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h025_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-47-31-anon-003672e4c9a24a3c.jsonl",
+      "log_sha256": "a16c400ee79926a03b3d82f4b329a5af4fb3fabc4b1c8783061354bc6d948212",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26275,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 284,
+        "reasoning_output_tokens": 174,
+        "total_tokens": 26559
+      },
+      "largest_reported_request_input_tokens": 26275,
+      "largest_reported_request_output_tokens": 284,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h026_c1",
+      "thread_id": "anon-b5e951a7ea3874eb",
+      "call_id": "call_3dc5bd98e301434fbccf58e4603f87f7",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h026_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-49-05-anon-b5e951a7ea3874eb.jsonl",
+      "log_sha256": "22bb4f81d7313c57ac5798a50b323e472f484f0b070cb21dde76b0f077dab5a4",
+      "received_responses": 4,
+      "runtime_outputs": 4,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 4,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 4
+      },
+      "tasks_started": 4,
+      "tasks_complete": 4,
+      "token_events": 4,
+      "unique_token_total_snapshots": 4,
+      "platform_total_token_usage": {
+        "input_tokens": 106449,
+        "cached_input_tokens": 101376,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 576,
+        "reasoning_output_tokens": 238,
+        "total_tokens": 107025
+      },
+      "largest_reported_request_input_tokens": 27897,
+      "largest_reported_request_output_tokens": 178,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h026_c2",
+      "thread_id": "anon-8403a741e4641f28",
+      "call_id": "call_33feb84cc9d8466bbc4ff031a20a9876",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h026_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-49-50-anon-8403a741e4641f28.jsonl",
+      "log_sha256": "0d167d8fbc8c9997f1d4114be339cb84676e8973e873155c03b270983de1b4b0",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25101,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1778,
+        "reasoning_output_tokens": 1384,
+        "total_tokens": 26879
+      },
+      "largest_reported_request_input_tokens": 25101,
+      "largest_reported_request_output_tokens": 1778,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h026_c3",
+      "thread_id": "anon-ab781f1aca539ea5",
+      "call_id": "call_50a525f4d0a94397b2b60e38fdc9101e",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h026_c3",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-52-19-anon-ab781f1aca539ea5.jsonl",
+      "log_sha256": "9e381adc43e2687da92c676e71dc7b014bfeea18031c76d35f451758ca386651",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25104,
+        "cached_input_tokens": 13440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 401,
+        "reasoning_output_tokens": 267,
+        "total_tokens": 25505
+      },
+      "largest_reported_request_input_tokens": 25104,
+      "largest_reported_request_output_tokens": 401,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h027_c1",
+      "thread_id": "anon-b80ed12e762a5d7c",
+      "call_id": "call_20ce04b4d7734a989f0cd793731e707d",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h027_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-58-17-anon-b80ed12e762a5d7c.jsonl",
+      "log_sha256": "1c8c7bcc587d19c1a38fbbaa0f6c248b771a8870f5f1cbda5be58a95054a50f7",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 5,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 30706,
+        "cached_input_tokens": 13440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 445,
+        "reasoning_output_tokens": 335,
+        "total_tokens": 31151
+      },
+      "largest_reported_request_input_tokens": 30706,
+      "largest_reported_request_output_tokens": 445,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h028_c1",
+      "thread_id": "anon-c81d414f160c3b52",
+      "call_id": "call_a7c8c466ecb042f59b1c00f2058b99f1",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h028_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T23-59-53-anon-c81d414f160c3b52.jsonl",
+      "log_sha256": "eed16ada3df1937fb3af7daacb24f82c4198de2fa7d0081bb53d9296ba7bc490",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26275,
+        "cached_input_tokens": 26112,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 339,
+        "reasoning_output_tokens": 229,
+        "total_tokens": 26614
+      },
+      "largest_reported_request_input_tokens": 26275,
+      "largest_reported_request_output_tokens": 339,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h029_c1",
+      "thread_id": "anon-96fc729862ed69ae",
+      "call_id": "call_dbcc2887c7344d59baceaa4a655811c3",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h029_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-03-08-anon-96fc729862ed69ae.jsonl",
+      "log_sha256": "6c1b98240a478d906545745c1824904ac3056aea0d6085adde56656cfb7189a7",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25512,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 172,
+        "reasoning_output_tokens": 72,
+        "total_tokens": 25684
+      },
+      "largest_reported_request_input_tokens": 25512,
+      "largest_reported_request_output_tokens": 172,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h029_c2",
+      "thread_id": "anon-743b11832c0d772f",
+      "call_id": "call_c099025c12794b3cb659d5542c7578ba",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h029_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-05-35-anon-743b11832c0d772f.jsonl",
+      "log_sha256": "90c77e0bce382017823c3c9cdba13cbabff2b3d8f21303302f59c26079cfe53d",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25082,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 245,
+        "reasoning_output_tokens": 122,
+        "total_tokens": 25327
+      },
+      "largest_reported_request_input_tokens": 25082,
+      "largest_reported_request_output_tokens": 245,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h029_c3",
+      "thread_id": "anon-627228f411970f9d",
+      "call_id": "call_475781a76bad4f06a126c107524b7ce9",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h029_c3",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-06-58-anon-627228f411970f9d.jsonl",
+      "log_sha256": "cba05c9838d7327519121ce716d047c77bb6a18338dd5f0af3810fb5c029fbaa",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25116,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 263,
+        "reasoning_output_tokens": 96,
+        "total_tokens": 25379
+      },
+      "largest_reported_request_input_tokens": 25116,
+      "largest_reported_request_output_tokens": 263,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h029_retry_c1",
+      "thread_id": "anon-97b88887615aa8eb",
+      "call_id": "call_f0472df752ce45359f5705803d855708",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h029_retry_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-04-26-anon-97b88887615aa8eb.jsonl",
+      "log_sha256": "c671ba94d9565965ec477491159f71183b39f8be07be1d05b7154b9ba2bdcd0d",
+      "received_responses": 4,
+      "runtime_outputs": 4,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 4,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 4
+      },
+      "tasks_started": 4,
+      "tasks_complete": 4,
+      "token_events": 4,
+      "unique_token_total_snapshots": 4,
+      "platform_total_token_usage": {
+        "input_tokens": 105706,
+        "cached_input_tokens": 100864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 650,
+        "reasoning_output_tokens": 329,
+        "total_tokens": 106356
+      },
+      "largest_reported_request_input_tokens": 27571,
+      "largest_reported_request_output_tokens": 283,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h030_c1",
+      "thread_id": "anon-6fb70b960eb4e1ff",
+      "call_id": "call_9379f3dfb7e144b487a9c1a4fec8878b",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h030_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-11-43-anon-6fb70b960eb4e1ff.jsonl",
+      "log_sha256": "f70720dd8ce15989dc8c8f16b30807c75648e8554ee520f8ed4fd6a31935757e",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 30691,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 360,
+        "reasoning_output_tokens": 251,
+        "total_tokens": 31051
+      },
+      "largest_reported_request_input_tokens": 30691,
+      "largest_reported_request_output_tokens": 360,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h031_c1",
+      "thread_id": "anon-fd58ad4ee98c3058",
+      "call_id": "call_6ca1f74f6f9e4519bdde00012a3135da",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h031_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-13-02-anon-fd58ad4ee98c3058.jsonl",
+      "log_sha256": "305c0ff9d0fcc7215a1697c4fdb7d8ed7bda012f4c3c751dc724c345a84390f1",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26275,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 276,
+        "reasoning_output_tokens": 166,
+        "total_tokens": 26551
+      },
+      "largest_reported_request_input_tokens": 26275,
+      "largest_reported_request_output_tokens": 276,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h032_c1",
+      "thread_id": "anon-a51d56c91823d465",
+      "call_id": "call_02983708400d434db0e69c92ccd358cf",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h032_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-14-16-anon-a51d56c91823d465.jsonl",
+      "log_sha256": "d8fc735a621d1c1e16d8a4c08af5fdaa1ac2d464e342ea6be59ed06465cbcfc3",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25497,
+        "cached_input_tokens": 13440,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 132,
+        "reasoning_output_tokens": 60,
+        "total_tokens": 25629
+      },
+      "largest_reported_request_input_tokens": 25497,
+      "largest_reported_request_output_tokens": 132,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h032_c2",
+      "thread_id": "anon-ea5260e279064ad5",
+      "call_id": "call_5d1a9fb750fb40a89221d70478069890",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h032_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-17-57-anon-ea5260e279064ad5.jsonl",
+      "log_sha256": "79dfe0757b7b2b1b7d366fbdf8fd6d26796c0356ddbf3e92b07efba5edaae245",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25085,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 640,
+        "reasoning_output_tokens": 430,
+        "total_tokens": 25725
+      },
+      "largest_reported_request_input_tokens": 25085,
+      "largest_reported_request_output_tokens": 640,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h032_c3",
+      "thread_id": "anon-77f18e8f9319c432",
+      "call_id": "call_29a79ba945504a639df07a41ceeaefe0",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h032_c3",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-19-48-anon-77f18e8f9319c432.jsonl",
+      "log_sha256": "d4e175b9fbdc46e15ae2ec4f5a1e66bb2679413e7e76dd23cbb673d6ebf20c4f",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 25128,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 281,
+        "reasoning_output_tokens": 118,
+        "total_tokens": 25409
+      },
+      "largest_reported_request_input_tokens": 25128,
+      "largest_reported_request_output_tokens": 281,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h032_retry_c1",
+      "thread_id": "anon-3639ed19079919dc",
+      "call_id": "call_fd733dd171354cecb70d38d72936dd98",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h032_retry_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-16-53-anon-3639ed19079919dc.jsonl",
+      "log_sha256": "8ae79e24bb24950e66fa63a4635ec4fe762ed9cd4e5e58eaf98adfeeb63f46e6",
+      "received_responses": 4,
+      "runtime_outputs": 4,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 4,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 4
+      },
+      "tasks_started": 4,
+      "tasks_complete": 4,
+      "token_events": 4,
+      "unique_token_total_snapshots": 4,
+      "platform_total_token_usage": {
+        "input_tokens": 105719,
+        "cached_input_tokens": 100736,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 572,
+        "reasoning_output_tokens": 238,
+        "total_tokens": 106291
+      },
+      "largest_reported_request_input_tokens": 27573,
+      "largest_reported_request_output_tokens": 284,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h033_c1",
+      "thread_id": "anon-3b96a09e3fec8292",
+      "call_id": "call_d23ab6bbf43a4cb69ac1432da580c097",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h033_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-24-13-anon-3b96a09e3fec8292.jsonl",
+      "log_sha256": "09176dea141dcc6530c715fc44922c619151b649bf16b33e8cca3bc57420900a",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 30691,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 336,
+        "reasoning_output_tokens": 227,
+        "total_tokens": 31027
+      },
+      "largest_reported_request_input_tokens": 30691,
+      "largest_reported_request_output_tokens": 336,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_h034_c1",
+      "thread_id": "anon-d686c0d4ba52f8f7",
+      "call_id": "call_9d2a5bb2184c42d2b92dd2cb11a86403",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_h034_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T00-25-42-anon-d686c0d4ba52f8f7.jsonl",
+      "log_sha256": "8a645053a39db7efff0c036eb022589797f80b1efcb103d1c3a019b23871cfcc",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26275,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 325,
+        "reasoning_output_tokens": 215,
+        "total_tokens": 26600
+      },
+      "largest_reported_request_input_tokens": 26275,
+      "largest_reported_request_output_tokens": 325,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_r015_c1",
+      "thread_id": "anon-b4bdfb0887871c74",
+      "call_id": "call_95e5df9cdfa443b4a9a5db9c1c0cdbb9",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_r015_c1",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-09-41-anon-b4bdfb0887871c74.jsonl",
+      "log_sha256": "db5c59ee5dacd8bb4f8019c49f030c444ade52e73d48e64300bea52ff6dc3045",
+      "received_responses": 25,
+      "runtime_outputs": 25,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 25,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 25
+      },
+      "tasks_started": 25,
+      "tasks_complete": 25,
+      "token_events": 25,
+      "unique_token_total_snapshots": 25,
+      "platform_total_token_usage": {
+        "input_tokens": 752506,
+        "cached_input_tokens": 735616,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 4244,
+        "reasoning_output_tokens": 3964,
+        "total_tokens": 756750
+      },
+      "largest_reported_request_input_tokens": 31389,
+      "largest_reported_request_output_tokens": 4028,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_r015_c2",
+      "thread_id": "anon-e15ace8a63a97d3d",
+      "call_id": "call_4b303982ea0b4d2a8fb5c1e29eadaa7e",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_r015_c2",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-21-18-anon-e15ace8a63a97d3d.jsonl",
+      "log_sha256": "777184a55403f28f3f9ee75c19bcb9d5ea95782e5f4bbc78fac35659c6681c5f",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26159,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 187,
+        "reasoning_output_tokens": 169,
+        "total_tokens": 26346
+      },
+      "largest_reported_request_input_tokens": 26159,
+      "largest_reported_request_output_tokens": 187,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_r015_c3",
+      "thread_id": "anon-4f33b4dc7caf5aaf",
+      "call_id": "call_8b4fc3e6d4df48ac974260f9e7da3a8e",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_r015_c3",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-22-27-anon-4f33b4dc7caf5aaf.jsonl",
+      "log_sha256": "a943f4dffd23d5e43e39933a053e7b5f9d19f61c9ec905fee44f9c9a5bc609e1",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26159,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 178,
+        "reasoning_output_tokens": 160,
+        "total_tokens": 26337
+      },
+      "largest_reported_request_input_tokens": 26159,
+      "largest_reported_request_output_tokens": 178,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    },
+    {
+      "candidate_id": "/root/participant_r015_c4",
+      "thread_id": "anon-da90890880da1067",
+      "call_id": "call_d5bbb1d88b7d49aab786321df369a085",
+      "runtime_model": "gpt-6-astra",
+      "runtime_reasoning_effort": "xhigh",
+      "spawn_options": {
+        "task_name": "participant_r015_c4",
+        "fork_turns": "none",
+        "model": null,
+        "reasoning_effort": null
+      },
+      "status": "audited",
+      "log_path": "<LOCAL_USER>\\.codex\\sessions\\2026\\12\\01\\rollout-2026-12-01T01-23-33-anon-da90890880da1067.jsonl",
+      "log_sha256": "1c61cd45d613063c17a116b2cdcfde2223fa1431bfccb78a5bb8a6e749a5a223",
+      "received_responses": 1,
+      "runtime_outputs": 1,
+      "raw_outputs_exactly_match_received": true,
+      "received_is_runtime_output_prefix": true,
+      "tool_calls": [],
+      "incoming_agent_messages": 1,
+      "message_role_counts": {
+        "developer": 4,
+        "user": 1,
+        "assistant": 1
+      },
+      "tasks_started": 1,
+      "tasks_complete": 1,
+      "token_events": 1,
+      "unique_token_total_snapshots": 1,
+      "platform_total_token_usage": {
+        "input_tokens": 26159,
+        "cached_input_tokens": 22912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 153,
+        "reasoning_output_tokens": 135,
+        "total_tokens": 26312
+      },
+      "largest_reported_request_input_tokens": 26159,
+      "largest_reported_request_output_tokens": 153,
+      "recorded_compaction_markers": {},
+      "total_matches_sum_of_reported_last_usage": true,
+      "last_usage_includes_reasoning": [
+        "True"
+      ],
+      "reported_context_windows": [
+        258400
+      ],
+      "settings_metadata": [
+        {}
+      ]
+    }
+  ],
+  "scope": "Received responses in canonical, interrupted and erroneous-delivery journals; snapshots may include active partial episodes.",
+  "limits": [
+    "Encrypted incoming payloads were not decoded; exact delivered input remains unverified.",
+    "No OS-level revocation of participant tools; this is an audit of recorded runtime tool calls.",
+    "Model names are runtime aliases, not immutable provider snapshots.",
+    "Platform token telemetry includes Codex system/tool context and caching; it is not a matched local-run budget.",
+    "Token totals cover participant instances only; controller/development/analysis model usage is excluded, so this is not the whole interactive-run cost.",
+    "Reasoning output tokens are a subset of output tokens where the telemetry marks them included; do not double count.",
+    "Currency charges and provider-enforced output limits remain unknown."
+  ],
+  "script_sha256": "cde0096e7cf22e87ae6518538f8353b5a1e36f6601ee5979e901ffbffcd3c083"
+}

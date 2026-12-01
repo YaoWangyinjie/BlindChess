@@ -1,0 +1,15 @@
+{
+  "purpose": "Prepared only; no inference authorized in 2026-12-01 revision",
+  "jobs": [
+    {"episode": "V501", "case": "v5-context-L4-w0", "condition": "stream"},
+    {"episode": "V502", "case": "v5-dialogue-L4-w0", "condition": "handoff"},
+    {"episode": "V503", "case": "v5-cooperation-L4-w0", "condition": "autonomous"}
+  ],
+  "backend": {
+    "model": null,
+    "effort": null,
+    "max_requests": 2048,
+    "max_total_tokens": null,
+    "timeout_seconds": 300
+  }
+}

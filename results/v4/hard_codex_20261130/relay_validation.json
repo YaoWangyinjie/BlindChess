@@ -1,0 +1,22 @@
+{
+  "kind": "offline_pre_inference_relay_validation",
+  "date": "2026-11-30",
+  "command": "blindchess_pilot/.venv/Scripts/python.exe -X utf8 -m unittest blindchess_v4.test_challenge_relay -v",
+  "exit_code": 0,
+  "tests_run": 5,
+  "elapsed_seconds": 3.353,
+  "result": "OK",
+  "real_model_generations": 0,
+  "original_output_location": "collaboration tool log /root/hard_relay_controller functions.exec, exec_command chunk 7ab54e",
+  "tests": [
+    "test_delivery_mismatch_and_context_reuse_are_rejected",
+    "test_frozen_spec_sources_and_raw_hashes_are_checked",
+    "test_full_episodes_summary_branch_and_worker_isolation",
+    "test_invalid_routing_is_recorded_without_fixing_raw_answer",
+    "test_public_packets_withhold_spec_metadata_and_future_events"
+  ],
+  "tested_source_sha256": {
+    "blindchess_v4/challenge_relay.py": "e0c991a914c3fff8b7e90186dccb716d97822b137b82b37c53d5c38bea2aea87"
+  },
+  "limitations": "Privileged scripted fixtures verify controller mechanics only. This summary transcribes the original test result; raw console output remains in the collaboration log."
+}

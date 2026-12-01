@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-29",
+  "scope": "offline_framework_and_corpus_preparation",
+  "model_generations": 0,
+  "tests": {
+    "command": "python -X utf8 -m unittest discover -s blindchess_v4 -t . -q",
+    "run": 33,
+    "passed": 33,
+    "exit_code": 0,
+    "elapsed_seconds": 5.804,
+    "backend": "privileged_scripted_fixture",
+    "execution": "approved_outside_sandbox_for_Windows_asyncio_socketpair"
+  },
+  "dry_run_job_counts": {
+    "final_foundations_dry_run.json": 32,
+    "orchestration_dry_run.json": 16,
+    "final_arena_dry_run.json": 9
+  },
+  "artifact_sha256": {
+    "arena_dry_run.json": "1ff701d85ab6132b2660b6d9b295f1a8ef4bd24c5bf83d2c3532a58f42aac29c",
+    "corpus_audit.json": "00d0e9aea81a4b2764da5de7c8a52cd989ffd81fe21c78cadf43d60d1507ff81",
+    "final_arena_dry_run.json": "eac2d67590279456adbc9aa287c122b9bbf80ed243ef963d25774c92ef205f97",
+    "final_foundations_dry_run.json": "e4d58889e57ab51a6c010c9289488f2b7890ba5326dadb34585b2d954053e393",
+    "foundations_dry_run.json": "73fc01f464a798c87cedb069f4afb536b6fc67da11416c7a18d8fc9b9fca5cb1",
+    "orchestration_dry_run.json": "4a887dcaff7e604991e89b753f4aaf657fa1fbf69b3e40026967c5824570584a"
+  },
+  "sources": {
+    "blindchess_pilot/local_runtime.py": "3ab7e5977e475a9e0d7409175ca191f2611449c0e1de7f66c8f946a6b61ce9ec",
+    "blindchess_pilot/model.py": "1256350c710b6dc5f25c9384efd3fe05c96c3baf0b9987bda1583f18e0d06380",
+    "blindchess_v2/__init__.py": "9b35374b5c34133b2aad4bdf228b2ba9cd9c1cb7d5603dbbc4c2b8c38aa5eea9",
+    "blindchess_v2/adapters.py": "cc34e5547b66d6822d013c7d4516cb0a4b8afcf0cbc7879867e43ccb02b54069",
+    "blindchess_v2/budget.py": "af91f0ba6fe860f245422dc0529b2844fd9230cf6ed3630e113eda1d94bb69bc",
+    "blindchess_v2/core.py": "6bdacbcdaea2da4a17d81bb8e6ca5cee9d03ad4e333b3de689293b9f6acc2f35",
+    "blindchess_v2/foundations.py": "c2b83eff5d06cd0ce76b04f8e31e2438cc85e8e5e27b7123f21162d85da98aff",
+    "blindchess_v2/foundations_cases.py": "30b0c5d0e5a96b78a8f9a45c996b442e3e6088d79ce9729cda06b3250e226c57",
+    "blindchess_v3/__init__.py": "cd77ef6800fe2ee6501b37d891cc3fc9eb227dddaf8b6c5bc6e09e4d2b3a6553",
+    "blindchess_v3/calibrate.py": "994602f0c0ce75854c7773875972787864a2bfddb1eeab5896fc1419e63ee46a",
+    "blindchess_v3/contract.py": "c8129ab6932ea2a2d727301615bf416ca0b46c3cdbd30a3670d4eacc430af692",
+    "blindchess_v3/dialogue.py": "15d9c39f63eca8d89d6e1fd2cc6fe7c6ad67e126d1a6174361cf837ab263b519",
+    "blindchess_v3/ladder.py": "aa2887456b622598b6f9346e544c7e65cf5b81262d343487c098fa41883c78c8",
+    "blindchess_v3/plans.py": "35d71ea15042c2b7d6a6b4cc4bb2b342ff751118403f5ffbb13e68042be59c7e",
+    "blindchess_v3/run.py": "ce499740f2c58c0e02c8f058ab4f9832a1d1b3a2d749f5c6b1a92f5ae586af11",
+    "blindchess_v3/session_agents.py": "7bd0fc9dd77fdafcb93585e9c0abe57a36a7bf2425d0f1ca2033b92a3102b6d0",
+    "blindchess_v3/sessions.py": "00ff04fc816956ebb755c3c015bd6cc57ef2c23dd7f562c26f6c7f0afbe3f943",
+    "blindchess_v4/__init__.py": "56a555ed9f658357a5a4aeeff443b930491a95fd12d10424ad95c8db917c5f76",
+    "blindchess_v4/arena.py": "2f3b13ce75dee90b628ce38de843512919d375c73b887dc2017e95b0fe66e4a2",
+    "blindchess_v4/dialogue.py": "85b04ca6e6f57e2e86358521cfdf8704e395ca7b3adcd1def4239288f1cbcf4d",
+    "blindchess_v4/orchestration.py": "cd16db656b1a3ceb492ed488af7e2a868ede65f766d247762419a3d773bbd2e6",
+    "blindchess_v4/plans.py": "939b5707e3f3ec1a0e73e0e20435c3cc4c66bc5868e8633549459deb82a8ab15",
+    "blindchess_v4/protocol.py": "35a24c84147b2a3baac0ed36366f2c886b4c521f91e03f823a0d4f6e833ead90",
+    "blindchess_v4/run.py": "8ed20429bfdd045cab2d2bb77cfe18cdbaf18b5bc8b1240916e329c7d7bcb0c9",
+    "blindchess_v4/runtime.py": "25ff7d3d10fc2bc82a49160a23bab2617abeabbb5a67764fac0fc52d86626ba8"
+  },
+  "research_conclusions_validated": false
+}

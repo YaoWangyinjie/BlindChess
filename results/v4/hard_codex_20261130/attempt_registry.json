@@ -1,0 +1,31 @@
+{
+  "recorded_utc": "2026-11-30T14:52:46.927838+00:00",
+  "reason": "Active participant sessions unavailable; no responses fabricated and no replacement reused under a continuous context ID.",
+  "replacements": [
+    {
+      "logical_episode": "H005",
+      "original_run": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_20261130",
+      "original_episode": "H005",
+      "original_received_responses": 16,
+      "pending_sent_request": "Q017",
+      "original_context": "C3bbf639e99",
+      "replacement_run": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_recovery_20261130",
+      "replacement_episode": "R005",
+      "classification": "infrastructure_interruption_not_model_failure",
+      "original_scoring": "incomplete excluded from completed-episode denominator; keep observed probes and all received response costs"
+    },
+    {
+      "logical_episode": "H015",
+      "original_run": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_20261130",
+      "original_episode": "H015",
+      "original_received_responses": 7,
+      "pending_sent_request": "Q008",
+      "original_context": "C06512f5a20",
+      "replacement_run": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_recovery_20261130",
+      "replacement_episode": "R015",
+      "classification": "infrastructure_interruption_not_model_failure",
+      "original_scoring": "incomplete excluded from completed-episode denominator; keep observed probes and all received response costs"
+    }
+  ],
+  "analysis_policy": "Use preselected replacement attempt once complete; retain every original partial attempt and its observations/cost. No retry based on content scores."
+}

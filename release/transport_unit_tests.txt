@@ -1,0 +1,25 @@
+test_actual_receiver_mismatch_and_no_retry (blindchess_v5.test_revision.TransportTests.test_actual_receiver_mismatch_and_no_retry) ... ok
+test_budget_stops_before_next_call (blindchess_v5.test_revision.TransportTests.test_budget_stops_before_next_call) ... ok
+test_continuity_and_new_context (blindchess_v5.test_revision.TransportTests.test_continuity_and_new_context) ... ok
+test_exact_unicode_and_durable_receipt (blindchess_v5.test_revision.TransportTests.test_exact_unicode_and_durable_receipt) ... ok
+test_final_turn_missing_usage_is_quarantined (blindchess_v5.test_revision.TransportTests.test_final_turn_missing_usage_is_quarantined) ... ok
+test_idempotent_after_receipt (blindchess_v5.test_revision.TransportTests.test_idempotent_after_receipt) ... ok
+test_missing_initial_context_rejected (blindchess_v5.test_revision.TransportTests.test_missing_initial_context_rejected) ... ok
+test_private_packet_field_rejected (blindchess_v5.test_revision.TransportTests.test_private_packet_field_rejected) ... ok
+test_request_budget_stops_before_send (blindchess_v5.test_revision.TransportTests.test_request_budget_stops_before_send) ... ok
+test_reused_session_rejected (blindchess_v5.test_revision.TransportTests.test_reused_session_rejected) ... ok
+test_same_key_changed_text_rejected (blindchess_v5.test_revision.TransportTests.test_same_key_changed_text_rejected) ... ok
+test_tools_quarantined (blindchess_v5.test_revision.TransportTests.test_tools_quarantined) ... ok
+test_unresolved_attempt_blocks_other_episode (blindchess_v5.test_revision.TransportTests.test_unresolved_attempt_blocks_other_episode) ... ok
+test_conflicting_terminal_and_stream_receipts_rejected (blindchess_v5.test_revision.BackendTests.test_conflicting_terminal_and_stream_receipts_rejected) ... ok
+test_direct_serialization_and_disabled_environment (blindchess_v5.test_revision.BackendTests.test_direct_serialization_and_disabled_environment) ... ok
+test_injected_instructions_rejected_before_turn (blindchess_v5.test_revision.BackendTests.test_injected_instructions_rejected_before_turn) ... ok
+test_paginated_terminal_summary_keeps_actual_user_echo (blindchess_v5.test_revision.BackendTests.test_paginated_terminal_summary_keeps_actual_user_echo) ... ok
+test_resume_only_explicit_session (blindchess_v5.test_revision.BackendTests.test_resume_only_explicit_session) ... ok
+test_server_retry_and_compaction_fail_closed (blindchess_v5.test_revision.BackendTests.test_server_retry_and_compaction_fail_closed) ... ok
+test_tool_item_rejected (blindchess_v5.test_revision.BackendTests.test_tool_item_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.168s
+
+OK

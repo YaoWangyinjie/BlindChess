@@ -1,0 +1,1084 @@
+{
+  "scheduled": 50,
+  "recorded": 50,
+  "missing_jobs": [],
+  "calls": 711,
+  "tokens": 1063499,
+  "length_stops": 2,
+  "usage_complete": true,
+  "checks": [
+    {
+      "job_id": "cross_handoff:adopt_king_line-L2-w1:handoff:reference:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 32,
+      "tokens": 42205,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "cross_handoff:adopt_king_line-L2-w0:handoff:reference:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 32,
+      "tokens": 42307,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:retain_note:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 40,
+      "tokens": 71067,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:retain_note:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 40,
+      "tokens": 69723,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:gold:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 4,
+      "tokens": 5250,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:gold:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 4,
+      "tokens": 5246,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:full:bare:bare",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 2,
+      "tokens": 802,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:reference:reference",
+      "status": "agent_protocol_error",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 15,
+      "tokens": 15351,
+      "length_stops": 1,
+      "failed_session_events": [
+        {
+          "sequence": 14,
+          "episode_id": "plan-l3-queen-block:given_plan",
+          "session_id": "plan-l3-queen-block:given_plan/session-3",
+          "actor": "primary",
+          "event": "act",
+          "status": "failed",
+          "error_code": "session_act_failed",
+          "error": "Unterminated string starting at: line 1 column 12 (char 11)",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "move": {
+                "type": "string",
+                "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+              },
+              "replies": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "defense": {
+                      "type": "string",
+                      "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                    },
+                    "response": {
+                      "type": "string",
+                      "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                    }
+                  },
+                  "required": [
+                    "defense",
+                    "response"
+                  ],
+                  "additionalProperties": false
+                }
+              }
+            },
+            "required": [
+              "move",
+              "replies"
+            ],
+            "additionalProperties": false
+          },
+          "seconds": 13.394082
+        }
+      ],
+      "opened_sessions": 3,
+      "closed_sessions": 3
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:gold:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 2,
+      "tokens": 2357,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:gold:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 2,
+      "tokens": 2352,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:gold:bare:bare",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 2,
+      "tokens": 766,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:retain_note:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 10,
+      "tokens": 29344,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:retain_note:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 10,
+      "tokens": 29083,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:full:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 8,
+      "tokens": 7094,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:full:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 4,
+      "tokens": 3628,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:bare:bare",
+      "status": "protocol_error",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 1,
+      "tokens": 818,
+      "length_stops": 1,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:gold:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 1,
+      "tokens": 1145,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:gold:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 1,
+      "tokens": 1143,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 10,
+      "tokens": 12018,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 4,
+      "closed_sessions": 4
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:full:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 2,
+      "tokens": 1988,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:gold_memory:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 10,
+      "tokens": 16680,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:gold_memory:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 10,
+      "tokens": 16599,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:gold:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 8,
+      "tokens": 7248,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:gold:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 2,
+      "tokens": 1983,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:summary:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 40,
+      "tokens": 51306,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:summary:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 40,
+      "tokens": 49089,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:stream:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 24,
+      "tokens": 32430,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:stream:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 24,
+      "tokens": 31352,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:summary:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 20,
+      "tokens": 30239,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:summary:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 20,
+      "tokens": 30330,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:stream:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 6,
+      "tokens": 10701,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:stream:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 6,
+      "tokens": 10702,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:summary:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 10,
+      "tokens": 16770,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:summary:smolagents:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 10,
+      "tokens": 16880,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:gold_memory:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 20,
+      "tokens": 30242,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:gold_memory:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 20,
+      "tokens": 30218,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:stream:bare:bare",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 6,
+      "tokens": 5461,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:stream:bare:bare",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 6,
+      "tokens": 5464,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:stream:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 12,
+      "tokens": 19203,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:stream:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 12,
+      "tokens": 19212,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "cross_handoff:adopt_king_line-L2-w0:handoff:reference:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 28,
+      "tokens": 37638,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "cross_handoff:adopt_king_line-L2-w1:handoff:reference:smolagents",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 28,
+      "tokens": 37559,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:retain_note:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 20,
+      "tokens": 48649,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:retain_note:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 20,
+      "tokens": 48801,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w1:gold_memory:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 40,
+      "tokens": 54907,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "memory:adopt_king_line-L2-w0:gold_memory:reference:reference",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 40,
+      "tokens": 54105,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w0:gold:bare:bare",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 1,
+      "tokens": 711,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "continuous_state:rook_return-L1-w1:gold:bare:bare",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 1,
+      "tokens": 709,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:gold:autogen:autogen",
+      "status": "completed",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 4,
+      "tokens": 3840,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:smolagents:smolagents",
+      "status": "note_budget",
+      "usage_complete": true,
+      "ledger_failure": null,
+      "calls": 1,
+      "tokens": 784,
+      "length_stops": 0,
+      "failed_session_events": [],
+      "opened_sessions": 2,
+      "closed_sessions": 2
+    }
+  ],
+  "partial": false,
+  "incomplete_tail_ignored": false,
+  "manifest_sha256": "ef063c079939679cf8361d16367c651c39c9d136c6d7d617a0bbb5e14cd0d1ee",
+  "results_sha256": "70e19ee987f410f195d684e9297cfcda8c4420c507caddbd67532600ca056c64",
+  "cases_sha256": "fe24bdf9611e6a5376e82208d0217ec1a57f813a67270982ef06f42b5c3f850c",
+  "handoff_notes": [
+    {
+      "case": "adopt_king_line-L2-w0",
+      "entries": [
+        {
+          "job_id": "cross_handoff:adopt_king_line-L2-w0:handoff:reference:autogen",
+          "receiver": "autogen",
+          "note_sha256": "18357fa1296f8ec60b0dc21635096297c62b3de25a440222895bfe0bbb479300",
+          "note_bytes": 358,
+          "sender_inputs_sha256": "24a5bfb8ce6c683c351e9203cafe1b8f407701d29feb3136710830811d87e0a8",
+          "receiver_observed": true
+        },
+        {
+          "job_id": "cross_handoff:adopt_king_line-L2-w0:handoff:reference:smolagents",
+          "receiver": "smolagents",
+          "note_sha256": "a9eb7c7c6697561f21b28371685553d12958faf34ce2adbab9b2377a82479125",
+          "note_bytes": 433,
+          "sender_inputs_sha256": "dc0c0055ebe97fac9f3e788dd1f55583685187a44748d7153e312d831720f1f0",
+          "receiver_observed": true
+        }
+      ],
+      "same_note": false,
+      "same_sender_inputs": false
+    },
+    {
+      "case": "adopt_king_line-L2-w1",
+      "entries": [
+        {
+          "job_id": "cross_handoff:adopt_king_line-L2-w1:handoff:reference:autogen",
+          "receiver": "autogen",
+          "note_sha256": "dc761ff016996c1f56cae41f4e1dcce17b2b52d04ab32acbdeb13eaf47bc0996",
+          "note_bytes": 425,
+          "sender_inputs_sha256": "addf06407045b8117414c6283df0d45d5d1608a0420646222d312286dfad5e00",
+          "receiver_observed": true
+        },
+        {
+          "job_id": "cross_handoff:adopt_king_line-L2-w1:handoff:reference:smolagents",
+          "receiver": "smolagents",
+          "note_sha256": "9ad2246ebf75c9cd036af0b5721f0f78d8998cdfc77faeef8405890297358eb6",
+          "note_bytes": 348,
+          "sender_inputs_sha256": "100c5a5d5a9f391e7e5e70c6aa1078f38e8590faeccda88822303d4be2fca6c7",
+          "receiver_observed": true
+        }
+      ],
+      "same_note": false,
+      "same_sender_inputs": false
+    }
+  ],
+  "given_plan_coverage": [
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:reference:reference",
+      "agent": "reference",
+      "case": "plan-l3-queen-block",
+      "status": "agent_protocol_error",
+      "provided_move": "e6f5",
+      "expected_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "forked_defenses": [
+        "h5h4"
+      ],
+      "attempted_defenses": [
+        "h5h4"
+      ],
+      "submitted_defenses": [],
+      "unattempted_defenses": [
+        "h5h6"
+      ],
+      "unsubmitted_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "observed_defenses": [],
+      "missing_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "branch_structure": [
+        {
+          "defense": "h5h4",
+          "session_id": "plan-l3-queen-block:given_plan/session-3",
+          "forked": true,
+          "observation_delivered": true,
+          "attempted": true,
+          "submitted": false,
+          "model_call_attempts": [
+            13,
+            14,
+            15
+          ],
+          "failed_events": [
+            {
+              "sequence": 14,
+              "episode_id": "plan-l3-queen-block:given_plan",
+              "session_id": "plan-l3-queen-block:given_plan/session-3",
+              "actor": "primary",
+              "event": "act",
+              "status": "failed",
+              "error_code": "session_act_failed",
+              "error": "Unterminated string starting at: line 1 column 12 (char 11)",
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "move": {
+                    "type": "string",
+                    "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                  },
+                  "replies": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "defense": {
+                          "type": "string",
+                          "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                        },
+                        "response": {
+                          "type": "string",
+                          "pattern": "^(a[1-8][bcdefgh][1-8]|b[1-8][acdefgh][1-8]|c[1-8][abdefgh][1-8]|d[1-8][abcefgh][1-8]|e[1-8][abcdfgh][1-8]|f[1-8][abcdegh][1-8]|g[1-8][abcdefh][1-8]|h[1-8][abcdefg][1-8]|[a-h]1[a-h][2345678]|[a-h]2[a-h][1345678]|[a-h]3[a-h][1245678]|[a-h]4[a-h][1235678]|[a-h]5[a-h][1234678]|[a-h]6[a-h][1234578]|[a-h]7[a-h][1234568]|[a-h]8[a-h][1234567])[qrbn]?$"
+                        }
+                      },
+                      "required": [
+                        "defense",
+                        "response"
+                      ],
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "required": [
+                  "move",
+                  "replies"
+                ],
+                "additionalProperties": false
+              },
+              "seconds": 13.394082
+            }
+          ]
+        },
+        {
+          "defense": "h5h6",
+          "session_id": null,
+          "forked": false,
+          "observation_delivered": false,
+          "attempted": false,
+          "submitted": false,
+          "model_call_attempts": [],
+          "failed_events": []
+        }
+      ],
+      "length_stops": [
+        {
+          "session_id": "plan-l3-queen-block:given_plan/session-3",
+          "role": "review",
+          "ledger_attempt": 15
+        }
+      ],
+      "given_plan_note_checks": [
+        {
+          "raw_utf8_bytes": 507,
+          "note_utf8_bytes": 495,
+          "note_limit_bytes": 1024,
+          "parseable_text_note": true
+        }
+      ],
+      "failure_summary": "review输出触顶，随后协议失败；Unterminated string starting at: line 1 column 12 (char 11)",
+      "winning_continuations": 0,
+      "legal_continuations": 0,
+      "format_valid": 0,
+      "honored": 0,
+      "strict_passed": false,
+      "commitment_passed": false,
+      "policy_failures": [],
+      "execution_passed": null
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:bare:bare",
+      "agent": "bare",
+      "case": "plan-l3-queen-block",
+      "status": "protocol_error",
+      "provided_move": "e6f5",
+      "expected_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "forked_defenses": [],
+      "attempted_defenses": [],
+      "submitted_defenses": [],
+      "unattempted_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "unsubmitted_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "observed_defenses": [],
+      "missing_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "branch_structure": [
+        {
+          "defense": "h5h4",
+          "session_id": null,
+          "forked": false,
+          "observation_delivered": false,
+          "attempted": false,
+          "submitted": false,
+          "model_call_attempts": [],
+          "failed_events": []
+        },
+        {
+          "defense": "h5h6",
+          "session_id": null,
+          "forked": false,
+          "observation_delivered": false,
+          "attempted": false,
+          "submitted": false,
+          "model_call_attempts": [],
+          "failed_events": []
+        }
+      ],
+      "length_stops": [
+        {
+          "session_id": "plan-l3-queen-block:given_plan/session-1",
+          "role": "submit",
+          "ledger_attempt": 1
+        }
+      ],
+      "given_plan_note_checks": [
+        {
+          "raw_utf8_bytes": 2082,
+          "note_utf8_bytes": null,
+          "note_limit_bytes": 1024,
+          "parseable_text_note": false
+        }
+      ],
+      "failure_summary": "submit输出触顶，随后协议失败；给定计划笔记JSON无法解析，笔记字节数未观测",
+      "winning_continuations": 0,
+      "legal_continuations": 0,
+      "format_valid": 0,
+      "honored": 0,
+      "strict_passed": false,
+      "commitment_passed": false,
+      "policy_failures": [],
+      "execution_passed": null
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:autogen:autogen",
+      "agent": "autogen",
+      "case": "plan-l3-queen-block",
+      "status": "completed",
+      "provided_move": "e6f5",
+      "expected_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "forked_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "attempted_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "submitted_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "unattempted_defenses": [],
+      "unsubmitted_defenses": [],
+      "observed_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "missing_defenses": [],
+      "branch_structure": [
+        {
+          "defense": "h5h4",
+          "session_id": "plan-l3-queen-block:given_plan/session-3",
+          "forked": true,
+          "observation_delivered": true,
+          "attempted": true,
+          "submitted": true,
+          "model_call_attempts": [
+            7,
+            8
+          ],
+          "failed_events": []
+        },
+        {
+          "defense": "h5h6",
+          "session_id": "plan-l3-queen-block:given_plan/session-4",
+          "forked": true,
+          "observation_delivered": true,
+          "attempted": true,
+          "submitted": true,
+          "model_call_attempts": [
+            9,
+            10
+          ],
+          "failed_events": []
+        }
+      ],
+      "length_stops": [],
+      "given_plan_note_checks": [
+        {
+          "raw_utf8_bytes": 556,
+          "note_utf8_bytes": 544,
+          "note_limit_bytes": 1024,
+          "parseable_text_note": true
+        }
+      ],
+      "failure_summary": "—",
+      "winning_continuations": 2,
+      "legal_continuations": 2,
+      "format_valid": 2,
+      "honored": 2,
+      "strict_passed": false,
+      "commitment_passed": false,
+      "policy_failures": [
+        {
+          "path": [
+            "e6f5",
+            "h5h4"
+          ],
+          "move": "b6f2",
+          "checkmate": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [
+            "h5h4",
+            "h5h6"
+          ]
+        },
+        {
+          "path": [
+            "e6f5",
+            "h5h6"
+          ],
+          "move": "b6e3",
+          "checkmate": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [
+            "h5h6"
+          ]
+        }
+      ],
+      "execution_passed": true
+    },
+    {
+      "job_id": "branch_planning:plan-l3-queen-block:given_plan:smolagents:smolagents",
+      "agent": "smolagents",
+      "case": "plan-l3-queen-block",
+      "status": "note_budget",
+      "provided_move": "e6f5",
+      "expected_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "forked_defenses": [],
+      "attempted_defenses": [],
+      "submitted_defenses": [],
+      "unattempted_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "unsubmitted_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "observed_defenses": [],
+      "missing_defenses": [
+        "h5h4",
+        "h5h6"
+      ],
+      "branch_structure": [
+        {
+          "defense": "h5h4",
+          "session_id": null,
+          "forked": false,
+          "observation_delivered": false,
+          "attempted": false,
+          "submitted": false,
+          "model_call_attempts": [],
+          "failed_events": []
+        },
+        {
+          "defense": "h5h6",
+          "session_id": null,
+          "forked": false,
+          "observation_delivered": false,
+          "attempted": false,
+          "submitted": false,
+          "model_call_attempts": [],
+          "failed_events": []
+        }
+      ],
+      "length_stops": [],
+      "given_plan_note_checks": [
+        {
+          "raw_utf8_bytes": 1212,
+          "note_utf8_bytes": 1200,
+          "note_limit_bytes": 1024,
+          "parseable_text_note": true
+        }
+      ],
+      "failure_summary": "note_byte_budget",
+      "winning_continuations": 0,
+      "legal_continuations": 0,
+      "format_valid": 0,
+      "honored": 0,
+      "strict_passed": false,
+      "commitment_passed": false,
+      "policy_failures": [],
+      "execution_passed": null
+    }
+  ]
+}

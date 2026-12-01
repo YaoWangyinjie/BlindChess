@@ -1,0 +1,501 @@
+{
+  "systems": [
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": false,
+      "episodes": 10,
+      "calls": 20,
+      "prompt_tokens": 4308,
+      "completion_tokens": 477,
+      "strict": 0,
+      "raw_nonempty_json_object": 0,
+      "fenced": 10,
+      "unfenced_probe": 2,
+      "complete_pairs": 3,
+      "both_correct": 0
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "reference",
+      "condition": "full",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "episodes": 10,
+      "calls": 40,
+      "prompt_tokens": 10723,
+      "completion_tokens": 1755,
+      "strict": 0,
+      "raw_nonempty_json_object": 0,
+      "fenced": 9,
+      "unfenced_probe": 0,
+      "complete_pairs": 3,
+      "both_correct": 0
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "smolagents",
+      "condition": "full",
+      "prefix_agent": "smolagents",
+      "json_calibration": false,
+      "episodes": 10,
+      "calls": 60,
+      "prompt_tokens": 35409,
+      "completion_tokens": 5425,
+      "strict": 0,
+      "raw_nonempty_json_object": 1,
+      "fenced": 0,
+      "unfenced_probe": 0,
+      "complete_pairs": 3,
+      "both_correct": 0
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "full",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "episodes": 10,
+      "calls": 40,
+      "prompt_tokens": 13180,
+      "completion_tokens": 2383,
+      "strict": 0,
+      "raw_nonempty_json_object": 0,
+      "fenced": 8,
+      "unfenced_probe": 1,
+      "complete_pairs": 3,
+      "both_correct": 0
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "summary",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "episodes": 6,
+      "calls": 36,
+      "prompt_tokens": 10494,
+      "completion_tokens": 1991,
+      "strict": 0,
+      "raw_nonempty_json_object": 0,
+      "fenced": 5,
+      "unfenced_probe": 0,
+      "complete_pairs": 3,
+      "both_correct": 0
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "handoff",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "episodes": 6,
+      "calls": 36,
+      "prompt_tokens": 8613,
+      "completion_tokens": 1132,
+      "strict": 0,
+      "raw_nonempty_json_object": 0,
+      "fenced": 6,
+      "unfenced_probe": 0,
+      "complete_pairs": 3,
+      "both_correct": 0
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": true,
+      "episodes": 10,
+      "calls": 20,
+      "prompt_tokens": 4268,
+      "completion_tokens": 437,
+      "strict": 2,
+      "raw_nonempty_json_object": 10,
+      "fenced": 0,
+      "unfenced_probe": 2,
+      "complete_pairs": 3,
+      "both_correct": 0
+    }
+  ],
+  "families": [
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": false,
+      "family": "castling",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": false,
+      "family": "en-passant",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": false,
+      "family": "branch",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": false,
+      "family": "two-games",
+      "strict": 0,
+      "scored": 1
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": false,
+      "family": "advice",
+      "strict": 0,
+      "scored": 1
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": false,
+      "family": "planning",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "reference",
+      "condition": "full",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "family": "castling",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "reference",
+      "condition": "full",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "family": "en-passant",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "reference",
+      "condition": "full",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "family": "branch",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "reference",
+      "condition": "full",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "family": "two-games",
+      "strict": 0,
+      "scored": 1
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "reference",
+      "condition": "full",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "family": "advice",
+      "strict": 0,
+      "scored": 1
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "reference",
+      "condition": "full",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "family": "planning",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "smolagents",
+      "condition": "full",
+      "prefix_agent": "smolagents",
+      "json_calibration": false,
+      "family": "castling",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "smolagents",
+      "condition": "full",
+      "prefix_agent": "smolagents",
+      "json_calibration": false,
+      "family": "en-passant",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "smolagents",
+      "condition": "full",
+      "prefix_agent": "smolagents",
+      "json_calibration": false,
+      "family": "branch",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "smolagents",
+      "condition": "full",
+      "prefix_agent": "smolagents",
+      "json_calibration": false,
+      "family": "two-games",
+      "strict": 0,
+      "scored": 1
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "smolagents",
+      "condition": "full",
+      "prefix_agent": "smolagents",
+      "json_calibration": false,
+      "family": "advice",
+      "strict": 0,
+      "scored": 1
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "smolagents",
+      "condition": "full",
+      "prefix_agent": "smolagents",
+      "json_calibration": false,
+      "family": "planning",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "full",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "family": "castling",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "full",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "family": "en-passant",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "full",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "family": "branch",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "full",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "family": "two-games",
+      "strict": 0,
+      "scored": 1
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "full",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "family": "advice",
+      "strict": 0,
+      "scored": 1
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "full",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "family": "planning",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "summary",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "family": "castling",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "summary",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "family": "en-passant",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "summary",
+      "prefix_agent": "autogen",
+      "json_calibration": false,
+      "family": "branch",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "handoff",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "family": "castling",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "handoff",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "family": "en-passant",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "autogen",
+      "condition": "handoff",
+      "prefix_agent": "reference",
+      "json_calibration": false,
+      "family": "branch",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": true,
+      "family": "castling",
+      "strict": 1,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": true,
+      "family": "en-passant",
+      "strict": 1,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": true,
+      "family": "branch",
+      "strict": 0,
+      "scored": 2
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": true,
+      "family": "two-games",
+      "strict": 0,
+      "scored": 1
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": true,
+      "family": "advice",
+      "strict": 0,
+      "scored": 1
+    },
+    {
+      "model": "qwen2.5-0.5b-q4",
+      "agent": "bare",
+      "condition": "full",
+      "prefix_agent": "bare",
+      "json_calibration": true,
+      "family": "planning",
+      "strict": 0,
+      "scored": 2
+    }
+  ],
+  "matches": [
+    {
+      "white": "bare",
+      "black": "bare",
+      "moves": [],
+      "status": "forfeit",
+      "loser": "white"
+    },
+    {
+      "white": "reference",
+      "black": "autogen",
+      "moves": [],
+      "status": "forfeit",
+      "loser": "white"
+    }
+  ]
+}

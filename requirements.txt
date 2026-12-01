@@ -1,0 +1,4 @@
+chess==1.11.2
+smolagents==1.22.0
+autogen-agentchat==0.7.5
+autogen-core==0.7.5

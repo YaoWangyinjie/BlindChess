@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-02",
+  "scope": "publication_and_non_chess_fake_server_regressions",
+  "static_checks": {
+    "scope": "static_publication_check_no_models_no_episodes",
+    "counts": {
+      "markdown_files": 65,
+      "json_files": 154,
+      "local_links": 243,
+      "python_files": 116
+    },
+    "expected_corpus_counts": {
+      "v1/cases.jsonl": 10,
+      "v2/cases.jsonl": 66,
+      "v2/foundations/cases.jsonl": 32,
+      "v3/cases.jsonl": 49,
+      "v4/expanded150/cases.jsonl": 150,
+      "v5/effective48_r3/cases.json": 48
+    },
+    "errors": [],
+    "model_generations": 0,
+    "passed": true
+  },
+  "transport_backend_tests": {
+    "tests": 20,
+    "passed": 20,
+    "real_server": false,
+    "output": "release/transport_unit_tests.txt"
+  },
+  "help_entrypoints": [
+    "blindchess_pilot.run",
+    "blindchess_v4.run",
+    "blindchess_v5.cli"
+  ],
+  "environment": {
+    "python": "3.13.0",
+    "packages": {
+      "chess": "1.11.2",
+      "smolagents": "1.22.0",
+      "autogen-agentchat": "0.7.5",
+      "autogen-core": "0.7.5"
+    }
+  },
+  "privacy_scan": {
+    "credential_patterns": 0,
+    "local_user_paths": 0,
+    "research_workspace_paths": 0,
+    "scope": "pattern_scan_and_curated_selection_not_a_proof_of_all_possible_sensitive_content"
+  },
+  "source_corpora_preserved": true,
+  "candidate_generations": 0,
+  "chess_model_tests": 0,
+  "chess_TaskTests_run": false,
+  "fresh_install_tested": false,
+  "limitations": [
+    "Existing developer environment used; fresh dependency installation not executed",
+    "Historical raw account RPC/session journals intentionally excluded",
+    "No new chess capability or empirical difficulty experiment"
+  ]
+}

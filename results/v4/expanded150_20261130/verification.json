@@ -1,0 +1,2295 @@
+{
+  "scope": "privileged_scripted_validation",
+  "model_generations": 0,
+  "cases_checked": 150,
+  "checks": [
+    {
+      "case": "rook_return-L1-w0",
+      "public_id": "E001",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "rook_return-L1-w1",
+      "public_id": "E002",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "rook_return-L2-w0",
+      "public_id": "E003",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "rook_return-L2-w1",
+      "public_id": "E004",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "rook_return-L3-w0",
+      "public_id": "E005",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "rook_return-L3-w1",
+      "public_id": "E006",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "rook_return-L4-w0",
+      "public_id": "E007",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "rook_return-L4-w1",
+      "public_id": "E008",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "pawn_tempo-L1-w0",
+      "public_id": "E009",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "pawn_tempo-L1-w1",
+      "public_id": "E010",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "pawn_tempo-L2-w0",
+      "public_id": "E011",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "pawn_tempo-L2-w1",
+      "public_id": "E012",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "pawn_tempo-L3-w0",
+      "public_id": "E013",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "pawn_tempo-L3-w1",
+      "public_id": "E014",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "pawn_tempo-L4-w0",
+      "public_id": "E015",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "pawn_tempo-L4-w1",
+      "public_id": "E016",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_king_line-L1-w0",
+      "public_id": "E017",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_king_line-L1-w1",
+      "public_id": "E018",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_king_line-L2-w0",
+      "public_id": "E019",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_king_line-L2-w1",
+      "public_id": "E020",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_king_line-L3-w0",
+      "public_id": "E021",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_king_line-L3-w1",
+      "public_id": "E022",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_king_line-L4-w0",
+      "public_id": "E023",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_king_line-L4-w1",
+      "public_id": "E024",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_promotion-L1-w0",
+      "public_id": "E025",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_promotion-L1-w1",
+      "public_id": "E026",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_promotion-L2-w0",
+      "public_id": "E027",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_promotion-L2-w1",
+      "public_id": "E028",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_promotion-L3-w0",
+      "public_id": "E029",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_promotion-L3-w1",
+      "public_id": "E030",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_promotion-L4-w0",
+      "public_id": "E031",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "adopt_promotion-L4-w1",
+      "public_id": "E032",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "exchange_opening-L1",
+      "public_id": "E033",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "exchange_opening-L2",
+      "public_id": "E034",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "exchange_opening-L3",
+      "public_id": "E035",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "exchange_opening-L4",
+      "public_id": "E036",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "opposite_castles-L1",
+      "public_id": "E037",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "opposite_castles-L2",
+      "public_id": "E038",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "opposite_castles-L3",
+      "public_id": "E039",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "opposite_castles-L4",
+      "public_id": "E040",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "plan-l1-fools",
+      "public_id": "E041",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "diagnostic_not_applicable"
+      }
+    },
+    {
+      "case": "plan-l1-scholars",
+      "public_id": "E042",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "diagnostic_not_applicable"
+      }
+    },
+    {
+      "case": "plan-l2-queen-king",
+      "public_id": "E043",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l2-queen-knight",
+      "public_id": "E044",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l3-bishop-switch",
+      "public_id": "E045",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l3-queen-block",
+      "public_id": "E046",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l4-queen-pawn",
+      "public_id": "E047",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l4-rook-pair",
+      "public_id": "E048",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l4-promotion",
+      "public_id": "E049",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "new-capture_exchange-L1-w0",
+      "public_id": "E050",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-capture_exchange-L1-w1",
+      "public_id": "E051",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-capture_exchange-L2-w0",
+      "public_id": "E052",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-capture_exchange-L2-w1",
+      "public_id": "E053",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-capture_exchange-L3-w0",
+      "public_id": "E054",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-capture_exchange-L3-w1",
+      "public_id": "E055",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-capture_exchange-L4-w0",
+      "public_id": "E056",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-capture_exchange-L4-w1",
+      "public_id": "E057",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-bishop_pin-L1-w0",
+      "public_id": "E058",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-bishop_pin-L1-w1",
+      "public_id": "E059",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-bishop_pin-L2-w0",
+      "public_id": "E060",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-bishop_pin-L2-w1",
+      "public_id": "E061",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-bishop_pin-L3-w0",
+      "public_id": "E062",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-bishop_pin-L3-w1",
+      "public_id": "E063",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-bishop_pin-L4-w0",
+      "public_id": "E064",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-bishop_pin-L4-w1",
+      "public_id": "E065",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-ep_king_safety-L1-w0",
+      "public_id": "E066",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-ep_king_safety-L1-w1",
+      "public_id": "E067",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-ep_king_safety-L2-w0",
+      "public_id": "E068",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-ep_king_safety-L2-w1",
+      "public_id": "E069",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-ep_king_safety-L3-w0",
+      "public_id": "E070",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-ep_king_safety-L3-w1",
+      "public_id": "E071",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-ep_king_safety-L4-w0",
+      "public_id": "E072",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-ep_king_safety-L4-w1",
+      "public_id": "E073",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-promotion_identity-L1-w0",
+      "public_id": "E074",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-promotion_identity-L1-w1",
+      "public_id": "E075",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-promotion_identity-L2-w0",
+      "public_id": "E076",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-promotion_identity-L2-w1",
+      "public_id": "E077",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-promotion_identity-L3-w0",
+      "public_id": "E078",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-promotion_identity-L3-w1",
+      "public_id": "E079",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-promotion_identity-L4-w0",
+      "public_id": "E080",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-promotion_identity-L4-w1",
+      "public_id": "E081",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-revision_capture-L1-w0",
+      "public_id": "E082",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-revision_capture-L1-w1",
+      "public_id": "E083",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-revision_capture-L2-w0",
+      "public_id": "E084",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-revision_capture-L2-w1",
+      "public_id": "E085",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-revision_capture-L3-w0",
+      "public_id": "E086",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-revision_capture-L3-w1",
+      "public_id": "E087",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-revision_capture-L4-w0",
+      "public_id": "E088",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-revision_capture-L4-w1",
+      "public_id": "E089",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-rebase_proposal-L1-w0",
+      "public_id": "E090",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-rebase_proposal-L1-w1",
+      "public_id": "E091",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-rebase_proposal-L2-w0",
+      "public_id": "E092",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-rebase_proposal-L2-w1",
+      "public_id": "E093",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-rebase_proposal-L3-w0",
+      "public_id": "E094",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-rebase_proposal-L3-w1",
+      "public_id": "E095",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-rebase_proposal-L4-w0",
+      "public_id": "E096",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-rebase_proposal-L4-w1",
+      "public_id": "E097",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-castle_proposal-L1-w0",
+      "public_id": "E098",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-castle_proposal-L1-w1",
+      "public_id": "E099",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-castle_proposal-L2-w0",
+      "public_id": "E100",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-castle_proposal-L2-w1",
+      "public_id": "E101",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-castle_proposal-L3-w0",
+      "public_id": "E102",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-castle_proposal-L3-w1",
+      "public_id": "E103",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-castle_proposal-L4-w0",
+      "public_id": "E104",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-castle_proposal-L4-w1",
+      "public_id": "E105",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-multi_ply_proposal-L1-w0",
+      "public_id": "E106",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-multi_ply_proposal-L1-w1",
+      "public_id": "E107",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-multi_ply_proposal-L2-w0",
+      "public_id": "E108",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-multi_ply_proposal-L2-w1",
+      "public_id": "E109",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-multi_ply_proposal-L3-w0",
+      "public_id": "E110",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-multi_ply_proposal-L3-w1",
+      "public_id": "E111",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-multi_ply_proposal-L4-w0",
+      "public_id": "E112",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "new-multi_ply_proposal-L4-w1",
+      "public_id": "E113",
+      "checks": {
+        "gold": "completed",
+        "short": "completed",
+        "packed": "completed",
+        "stream": "completed",
+        "retain_note": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "gold_memory": "completed",
+        "wrong_state_and_format_separated": true
+      }
+    },
+    {
+      "case": "plan-l1-fools-color_mirror",
+      "public_id": "E114",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "diagnostic_not_applicable"
+      }
+    },
+    {
+      "case": "plan-l1-scholars-color_mirror",
+      "public_id": "E115",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "diagnostic_not_applicable"
+      }
+    },
+    {
+      "case": "plan-l2-queen-king-color_mirror",
+      "public_id": "E116",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l2-queen-king-file_mirror",
+      "public_id": "E117",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l2-queen-knight-color_mirror",
+      "public_id": "E118",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l2-queen-knight-file_mirror",
+      "public_id": "E119",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l3-bishop-switch-color_mirror",
+      "public_id": "E120",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l3-bishop-switch-file_mirror",
+      "public_id": "E121",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l3-queen-block-color_mirror",
+      "public_id": "E122",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l3-queen-block-file_mirror",
+      "public_id": "E123",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l4-queen-pawn-color_mirror",
+      "public_id": "E124",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l4-rook-pair-color_mirror",
+      "public_id": "E125",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "plan-l4-promotion-color_mirror",
+      "public_id": "E126",
+      "checks": {
+        "compact": "completed",
+        "direct": "completed",
+        "full": "completed",
+        "gold": "completed",
+        "summary": "completed",
+        "handoff": "completed",
+        "given_plan": "completed"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-lost-L2",
+      "public_id": "E127",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-lost-L3",
+      "public_id": "E128",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-lost-L4",
+      "public_id": "E129",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-retained-L2",
+      "public_id": "E130",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-retained-L3",
+      "public_id": "E131",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-retained-L4",
+      "public_id": "E132",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-white-retained-black-lost-L2",
+      "public_id": "E133",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-white-retained-black-lost-L3",
+      "public_id": "E134",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-white-retained-black-lost-L4",
+      "public_id": "E135",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-white-lost-black-retained-L2",
+      "public_id": "E136",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-white-lost-black-retained-L3",
+      "public_id": "E137",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-00-white-lost-black-retained-L4",
+      "public_id": "E138",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-lost-L2",
+      "public_id": "E139",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-lost-L3",
+      "public_id": "E140",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-lost-L4",
+      "public_id": "E141",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-retained-L2",
+      "public_id": "E142",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-retained-L3",
+      "public_id": "E143",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-retained-L4",
+      "public_id": "E144",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-white-retained-black-lost-L2",
+      "public_id": "E145",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-white-retained-black-lost-L3",
+      "public_id": "E146",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-white-retained-black-lost-L4",
+      "public_id": "E147",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-white-lost-black-retained-L2",
+      "public_id": "E148",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-white-lost-black-retained-L3",
+      "public_id": "E149",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    },
+    {
+      "case": "new-cooperation-evidence_routing-01-white-lost-black-retained-L4",
+      "public_id": "E150",
+      "checks": {
+        "joint_world_audit": "verified_by_corpus_audit"
+      }
+    }
+  ],
+  "fixed_answer_controls": [
+    {
+      "group": "rook_return-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "rook_return-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "rook_return-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "rook_return-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "pawn_tempo-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "pawn_tempo-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "pawn_tempo-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "pawn_tempo-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "adopt_king_line-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "adopt_king_line-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "adopt_king_line-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "adopt_king_line-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "adopt_promotion-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "adopt_promotion-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "adopt_promotion-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "adopt_promotion-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-capture_exchange-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-capture_exchange-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-capture_exchange-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-capture_exchange-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-bishop_pin-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-bishop_pin-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-bishop_pin-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-bishop_pin-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-ep_king_safety-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-ep_king_safety-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-ep_king_safety-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-ep_king_safety-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-promotion_identity-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-promotion_identity-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-promotion_identity-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-promotion_identity-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-revision_capture-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-revision_capture-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-revision_capture-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-revision_capture-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-rebase_proposal-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-rebase_proposal-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-rebase_proposal-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-rebase_proposal-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-castle_proposal-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-castle_proposal-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-castle_proposal-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-castle_proposal-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-multi_ply_proposal-L1",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-multi_ply_proposal-L2",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-multi_ply_proposal-L3",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "new-multi_ply_proposal-L4",
+      "instances": 2,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "cooperation-evidence_routing-00-L2",
+      "instances": 4,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "cooperation-evidence_routing-00-L3",
+      "instances": 4,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "cooperation-evidence_routing-00-L4",
+      "instances": 4,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "cooperation-evidence_routing-01-L2",
+      "instances": 4,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "cooperation-evidence_routing-01-L3",
+      "instances": 4,
+      "fixed_world_answer_passed": 1
+    },
+    {
+      "group": "cooperation-evidence_routing-01-L4",
+      "instances": 4,
+      "fixed_world_answer_passed": 1
+    }
+  ],
+  "cases_sha256": "ca04302f349ec9b557d672b654850c8abff3fd0fabe972b7d3a61b57f7cc5cff",
+  "validation_source_sha256": "b47a42ab95ca390f1b13ac1abfddf9a71102c24af27332096e0460a90026d711"
+}

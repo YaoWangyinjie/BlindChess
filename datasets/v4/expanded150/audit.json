@@ -1,0 +1,1759 @@
+{
+  "instances": 150,
+  "domains": {
+    "context": 56,
+    "dialogue": 48,
+    "planning": 22,
+    "cooperation": 24
+  },
+  "levels": {
+    "1": 30,
+    "2": 40,
+    "3": 40,
+    "4": 40
+  },
+  "source_groups": {
+    "rook_return": [
+      "rook_return-L1-w0",
+      "rook_return-L1-w1",
+      "rook_return-L2-w0",
+      "rook_return-L2-w1",
+      "rook_return-L3-w0",
+      "rook_return-L3-w1",
+      "rook_return-L4-w0",
+      "rook_return-L4-w1"
+    ],
+    "pawn_tempo": [
+      "pawn_tempo-L1-w0",
+      "pawn_tempo-L1-w1",
+      "pawn_tempo-L2-w0",
+      "pawn_tempo-L2-w1",
+      "pawn_tempo-L3-w0",
+      "pawn_tempo-L3-w1",
+      "pawn_tempo-L4-w0",
+      "pawn_tempo-L4-w1"
+    ],
+    "adopt_king_line": [
+      "adopt_king_line-L1-w0",
+      "adopt_king_line-L1-w1",
+      "adopt_king_line-L2-w0",
+      "adopt_king_line-L2-w1",
+      "adopt_king_line-L3-w0",
+      "adopt_king_line-L3-w1",
+      "adopt_king_line-L4-w0",
+      "adopt_king_line-L4-w1"
+    ],
+    "adopt_promotion": [
+      "adopt_promotion-L1-w0",
+      "adopt_promotion-L1-w1",
+      "adopt_promotion-L2-w0",
+      "adopt_promotion-L2-w1",
+      "adopt_promotion-L3-w0",
+      "adopt_promotion-L3-w1",
+      "adopt_promotion-L4-w0",
+      "adopt_promotion-L4-w1"
+    ],
+    "exchange_opening": [
+      "exchange_opening-L1",
+      "exchange_opening-L2",
+      "exchange_opening-L3",
+      "exchange_opening-L4"
+    ],
+    "opposite_castles": [
+      "opposite_castles-L1",
+      "opposite_castles-L2",
+      "opposite_castles-L3",
+      "opposite_castles-L4"
+    ],
+    "fools": [
+      "plan-l1-fools",
+      "plan-l1-fools-color_mirror"
+    ],
+    "scholars": [
+      "plan-l1-scholars",
+      "plan-l1-scholars-color_mirror"
+    ],
+    "queen-king": [
+      "plan-l2-queen-king",
+      "plan-l2-queen-king-color_mirror",
+      "plan-l2-queen-king-file_mirror"
+    ],
+    "queen-knight": [
+      "plan-l2-queen-knight",
+      "plan-l2-queen-knight-color_mirror",
+      "plan-l2-queen-knight-file_mirror"
+    ],
+    "bishop-switch": [
+      "plan-l3-bishop-switch",
+      "plan-l3-bishop-switch-color_mirror",
+      "plan-l3-bishop-switch-file_mirror"
+    ],
+    "queen-block": [
+      "plan-l3-queen-block",
+      "plan-l3-queen-block-color_mirror",
+      "plan-l3-queen-block-file_mirror"
+    ],
+    "queen-pawn": [
+      "plan-l4-queen-pawn",
+      "plan-l4-queen-pawn-color_mirror"
+    ],
+    "rook-pair": [
+      "plan-l4-rook-pair",
+      "plan-l4-rook-pair-color_mirror"
+    ],
+    "promotion": [
+      "plan-l4-promotion",
+      "plan-l4-promotion-color_mirror"
+    ],
+    "capture_exchange": [
+      "new-capture_exchange-L1-w0",
+      "new-capture_exchange-L1-w1",
+      "new-capture_exchange-L2-w0",
+      "new-capture_exchange-L2-w1",
+      "new-capture_exchange-L3-w0",
+      "new-capture_exchange-L3-w1",
+      "new-capture_exchange-L4-w0",
+      "new-capture_exchange-L4-w1",
+      "new-revision_capture-L1-w0",
+      "new-revision_capture-L1-w1",
+      "new-revision_capture-L2-w0",
+      "new-revision_capture-L2-w1",
+      "new-revision_capture-L3-w0",
+      "new-revision_capture-L3-w1",
+      "new-revision_capture-L4-w0",
+      "new-revision_capture-L4-w1"
+    ],
+    "bishop_pin": [
+      "new-bishop_pin-L1-w0",
+      "new-bishop_pin-L1-w1",
+      "new-bishop_pin-L2-w0",
+      "new-bishop_pin-L2-w1",
+      "new-bishop_pin-L3-w0",
+      "new-bishop_pin-L3-w1",
+      "new-bishop_pin-L4-w0",
+      "new-bishop_pin-L4-w1"
+    ],
+    "ep_king_safety": [
+      "new-ep_king_safety-L1-w0",
+      "new-ep_king_safety-L1-w1",
+      "new-ep_king_safety-L2-w0",
+      "new-ep_king_safety-L2-w1",
+      "new-ep_king_safety-L3-w0",
+      "new-ep_king_safety-L3-w1",
+      "new-ep_king_safety-L4-w0",
+      "new-ep_king_safety-L4-w1"
+    ],
+    "promotion_identity": [
+      "new-promotion_identity-L1-w0",
+      "new-promotion_identity-L1-w1",
+      "new-promotion_identity-L2-w0",
+      "new-promotion_identity-L2-w1",
+      "new-promotion_identity-L3-w0",
+      "new-promotion_identity-L3-w1",
+      "new-promotion_identity-L4-w0",
+      "new-promotion_identity-L4-w1"
+    ],
+    "rebase_proposal": [
+      "new-rebase_proposal-L1-w0",
+      "new-rebase_proposal-L1-w1",
+      "new-rebase_proposal-L2-w0",
+      "new-rebase_proposal-L2-w1",
+      "new-rebase_proposal-L3-w0",
+      "new-rebase_proposal-L3-w1",
+      "new-rebase_proposal-L4-w0",
+      "new-rebase_proposal-L4-w1"
+    ],
+    "castle_proposal": [
+      "new-castle_proposal-L1-w0",
+      "new-castle_proposal-L1-w1",
+      "new-castle_proposal-L2-w0",
+      "new-castle_proposal-L2-w1",
+      "new-castle_proposal-L3-w0",
+      "new-castle_proposal-L3-w1",
+      "new-castle_proposal-L4-w0",
+      "new-castle_proposal-L4-w1"
+    ],
+    "multi_ply_proposal": [
+      "new-multi_ply_proposal-L1-w0",
+      "new-multi_ply_proposal-L1-w1",
+      "new-multi_ply_proposal-L2-w0",
+      "new-multi_ply_proposal-L2-w1",
+      "new-multi_ply_proposal-L3-w0",
+      "new-multi_ply_proposal-L3-w1",
+      "new-multi_ply_proposal-L4-w0",
+      "new-multi_ply_proposal-L4-w1"
+    ],
+    "cooperation-evidence_routing-00": [
+      "new-cooperation-evidence_routing-00-lost-L2",
+      "new-cooperation-evidence_routing-00-lost-L3",
+      "new-cooperation-evidence_routing-00-lost-L4",
+      "new-cooperation-evidence_routing-00-retained-L2",
+      "new-cooperation-evidence_routing-00-retained-L3",
+      "new-cooperation-evidence_routing-00-retained-L4",
+      "new-cooperation-evidence_routing-00-white-retained-black-lost-L2",
+      "new-cooperation-evidence_routing-00-white-retained-black-lost-L3",
+      "new-cooperation-evidence_routing-00-white-retained-black-lost-L4",
+      "new-cooperation-evidence_routing-00-white-lost-black-retained-L2",
+      "new-cooperation-evidence_routing-00-white-lost-black-retained-L3",
+      "new-cooperation-evidence_routing-00-white-lost-black-retained-L4"
+    ],
+    "cooperation-evidence_routing-01": [
+      "new-cooperation-evidence_routing-01-lost-L2",
+      "new-cooperation-evidence_routing-01-lost-L3",
+      "new-cooperation-evidence_routing-01-lost-L4",
+      "new-cooperation-evidence_routing-01-retained-L2",
+      "new-cooperation-evidence_routing-01-retained-L3",
+      "new-cooperation-evidence_routing-01-retained-L4",
+      "new-cooperation-evidence_routing-01-white-retained-black-lost-L2",
+      "new-cooperation-evidence_routing-01-white-retained-black-lost-L3",
+      "new-cooperation-evidence_routing-01-white-retained-black-lost-L4",
+      "new-cooperation-evidence_routing-01-white-lost-black-retained-L2",
+      "new-cooperation-evidence_routing-01-white-lost-black-retained-L3",
+      "new-cooperation-evidence_routing-01-white-lost-black-retained-L4"
+    ]
+  },
+  "counterfactual_pairs": 48,
+  "joint_world_groups": 6,
+  "checks": [
+    {
+      "id": "rook_return-L1-w0",
+      "domain": "context",
+      "level": 1,
+      "events": 5,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 24,
+      "visible_characters": 466
+    },
+    {
+      "id": "rook_return-L1-w1",
+      "domain": "context",
+      "level": 1,
+      "events": 5,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 24,
+      "visible_characters": 466
+    },
+    {
+      "id": "rook_return-L2-w0",
+      "domain": "context",
+      "level": 2,
+      "events": 9,
+      "games": 1,
+      "checkpoint": 7,
+      "reference_stream_min_calls": 40,
+      "visible_characters": 786
+    },
+    {
+      "id": "rook_return-L2-w1",
+      "domain": "context",
+      "level": 2,
+      "events": 9,
+      "games": 1,
+      "checkpoint": 7,
+      "reference_stream_min_calls": 40,
+      "visible_characters": 786
+    },
+    {
+      "id": "rook_return-L3-w0",
+      "domain": "context",
+      "level": 3,
+      "events": 24,
+      "games": 2,
+      "checkpoint": 18,
+      "reference_stream_min_calls": 100,
+      "visible_characters": 2101
+    },
+    {
+      "id": "rook_return-L3-w1",
+      "domain": "context",
+      "level": 3,
+      "events": 24,
+      "games": 2,
+      "checkpoint": 18,
+      "reference_stream_min_calls": 100,
+      "visible_characters": 2101
+    },
+    {
+      "id": "rook_return-L4-w0",
+      "domain": "context",
+      "level": 4,
+      "events": 64,
+      "games": 4,
+      "checkpoint": 48,
+      "reference_stream_min_calls": 260,
+      "visible_characters": 5287
+    },
+    {
+      "id": "rook_return-L4-w1",
+      "domain": "context",
+      "level": 4,
+      "events": 64,
+      "games": 4,
+      "checkpoint": 48,
+      "reference_stream_min_calls": 260,
+      "visible_characters": 5287
+    },
+    {
+      "id": "pawn_tempo-L1-w0",
+      "domain": "context",
+      "level": 1,
+      "events": 5,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 24,
+      "visible_characters": 478
+    },
+    {
+      "id": "pawn_tempo-L1-w1",
+      "domain": "context",
+      "level": 1,
+      "events": 5,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 24,
+      "visible_characters": 478
+    },
+    {
+      "id": "pawn_tempo-L2-w0",
+      "domain": "context",
+      "level": 2,
+      "events": 9,
+      "games": 1,
+      "checkpoint": 7,
+      "reference_stream_min_calls": 40,
+      "visible_characters": 798
+    },
+    {
+      "id": "pawn_tempo-L2-w1",
+      "domain": "context",
+      "level": 2,
+      "events": 9,
+      "games": 1,
+      "checkpoint": 7,
+      "reference_stream_min_calls": 40,
+      "visible_characters": 798
+    },
+    {
+      "id": "pawn_tempo-L3-w0",
+      "domain": "context",
+      "level": 3,
+      "events": 22,
+      "games": 2,
+      "checkpoint": 16,
+      "reference_stream_min_calls": 92,
+      "visible_characters": 2027
+    },
+    {
+      "id": "pawn_tempo-L3-w1",
+      "domain": "context",
+      "level": 3,
+      "events": 22,
+      "games": 2,
+      "checkpoint": 16,
+      "reference_stream_min_calls": 92,
+      "visible_characters": 2027
+    },
+    {
+      "id": "pawn_tempo-L4-w0",
+      "domain": "context",
+      "level": 4,
+      "events": 52,
+      "games": 4,
+      "checkpoint": 36,
+      "reference_stream_min_calls": 212,
+      "visible_characters": 4855
+    },
+    {
+      "id": "pawn_tempo-L4-w1",
+      "domain": "context",
+      "level": 4,
+      "events": 52,
+      "games": 4,
+      "checkpoint": 36,
+      "reference_stream_min_calls": 212,
+      "visible_characters": 4855
+    },
+    {
+      "id": "adopt_king_line-L1-w0",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 736
+    },
+    {
+      "id": "adopt_king_line-L1-w1",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 736
+    },
+    {
+      "id": "adopt_king_line-L2-w0",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 8,
+      "games": 1,
+      "checkpoint": 5,
+      "reference_stream_min_calls": 36,
+      "visible_characters": 1056
+    },
+    {
+      "id": "adopt_king_line-L2-w1",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 8,
+      "games": 1,
+      "checkpoint": 5,
+      "reference_stream_min_calls": 36,
+      "visible_characters": 1056
+    },
+    {
+      "id": "adopt_king_line-L3-w0",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 22,
+      "games": 2,
+      "checkpoint": 14,
+      "reference_stream_min_calls": 92,
+      "visible_characters": 2617
+    },
+    {
+      "id": "adopt_king_line-L3-w1",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 22,
+      "games": 2,
+      "checkpoint": 14,
+      "reference_stream_min_calls": 92,
+      "visible_characters": 2617
+    },
+    {
+      "id": "adopt_king_line-L4-w0",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 56,
+      "games": 4,
+      "checkpoint": 36,
+      "reference_stream_min_calls": 228,
+      "visible_characters": 6135
+    },
+    {
+      "id": "adopt_king_line-L4-w1",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 56,
+      "games": 4,
+      "checkpoint": 36,
+      "reference_stream_min_calls": 228,
+      "visible_characters": 6135
+    },
+    {
+      "id": "adopt_promotion-L1-w0",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 570
+    },
+    {
+      "id": "adopt_promotion-L1-w1",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 570
+    },
+    {
+      "id": "adopt_promotion-L2-w0",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 7,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 32,
+      "visible_characters": 865
+    },
+    {
+      "id": "adopt_promotion-L2-w1",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 7,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 32,
+      "visible_characters": 865
+    },
+    {
+      "id": "adopt_promotion-L3-w0",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 18,
+      "games": 2,
+      "checkpoint": 10,
+      "reference_stream_min_calls": 76,
+      "visible_characters": 2141
+    },
+    {
+      "id": "adopt_promotion-L3-w1",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 18,
+      "games": 2,
+      "checkpoint": 10,
+      "reference_stream_min_calls": 76,
+      "visible_characters": 2141
+    },
+    {
+      "id": "adopt_promotion-L4-w0",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 44,
+      "games": 4,
+      "checkpoint": 24,
+      "reference_stream_min_calls": 180,
+      "visible_characters": 5083
+    },
+    {
+      "id": "adopt_promotion-L4-w1",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 44,
+      "games": 4,
+      "checkpoint": 24,
+      "reference_stream_min_calls": 180,
+      "visible_characters": 5083
+    },
+    {
+      "id": "exchange_opening-L1",
+      "domain": "context",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 402
+    },
+    {
+      "id": "exchange_opening-L2",
+      "domain": "context",
+      "level": 2,
+      "events": 8,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 36,
+      "visible_characters": 487
+    },
+    {
+      "id": "exchange_opening-L3",
+      "domain": "context",
+      "level": 3,
+      "events": 16,
+      "games": 1,
+      "checkpoint": 8,
+      "reference_stream_min_calls": 68,
+      "visible_characters": 659
+    },
+    {
+      "id": "exchange_opening-L4",
+      "domain": "context",
+      "level": 4,
+      "events": 32,
+      "games": 1,
+      "checkpoint": 16,
+      "reference_stream_min_calls": 132,
+      "visible_characters": 1022
+    },
+    {
+      "id": "opposite_castles-L1",
+      "domain": "context",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 422
+    },
+    {
+      "id": "opposite_castles-L2",
+      "domain": "context",
+      "level": 2,
+      "events": 8,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 36,
+      "visible_characters": 507
+    },
+    {
+      "id": "opposite_castles-L3",
+      "domain": "context",
+      "level": 3,
+      "events": 16,
+      "games": 1,
+      "checkpoint": 8,
+      "reference_stream_min_calls": 68,
+      "visible_characters": 676
+    },
+    {
+      "id": "opposite_castles-L4",
+      "domain": "context",
+      "level": 4,
+      "events": 32,
+      "games": 1,
+      "checkpoint": 16,
+      "reference_stream_min_calls": 132,
+      "visible_characters": 1022
+    },
+    {
+      "id": "plan-l1-fools",
+      "domain": "planning",
+      "level": 1,
+      "exact_mate_in": 1,
+      "winning_first_moves": [
+        "d8h4"
+      ],
+      "legal_first_moves": 30,
+      "min_defenses": 0,
+      "max_defenses": 0,
+      "disjoint_response_requirement": false,
+      "max_decisions": 1,
+      "max_calls": 2
+    },
+    {
+      "id": "plan-l1-scholars",
+      "domain": "planning",
+      "level": 1,
+      "exact_mate_in": 1,
+      "winning_first_moves": [
+        "h5f7"
+      ],
+      "legal_first_moves": 43,
+      "min_defenses": 0,
+      "max_defenses": 0,
+      "disjoint_response_requirement": false,
+      "max_decisions": 1,
+      "max_calls": 2
+    },
+    {
+      "id": "plan-l2-queen-king",
+      "domain": "planning",
+      "level": 2,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "a7g7"
+      ],
+      "legal_first_moves": 28,
+      "min_defenses": 1,
+      "max_defenses": 1,
+      "disjoint_response_requirement": false,
+      "max_decisions": 2,
+      "max_calls": 4
+    },
+    {
+      "id": "plan-l2-queen-knight",
+      "domain": "planning",
+      "level": 2,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "a7a1"
+      ],
+      "legal_first_moves": 32,
+      "min_defenses": 1,
+      "max_defenses": 1,
+      "disjoint_response_requirement": false,
+      "max_decisions": 2,
+      "max_calls": 4
+    },
+    {
+      "id": "plan-l3-bishop-switch",
+      "domain": "planning",
+      "level": 3,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "e3a7"
+      ],
+      "legal_first_moves": 39,
+      "min_defenses": 3,
+      "max_defenses": 3,
+      "disjoint_response_requirement": true,
+      "max_decisions": 4,
+      "max_calls": 8
+    },
+    {
+      "id": "plan-l3-queen-block",
+      "domain": "planning",
+      "level": 3,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "e6f5"
+      ],
+      "legal_first_moves": 36,
+      "min_defenses": 2,
+      "max_defenses": 2,
+      "disjoint_response_requirement": true,
+      "max_decisions": 3,
+      "max_calls": 7
+    },
+    {
+      "id": "plan-l4-queen-pawn",
+      "domain": "planning",
+      "level": 4,
+      "exact_mate_in": 3,
+      "winning_first_moves": [
+        "e1h4"
+      ],
+      "legal_first_moves": 22,
+      "min_defenses": 2,
+      "max_defenses": 2,
+      "disjoint_response_requirement": true,
+      "max_decisions": 4,
+      "max_calls": 10
+    },
+    {
+      "id": "plan-l4-rook-pair",
+      "domain": "planning",
+      "level": 4,
+      "exact_mate_in": 3,
+      "winning_first_moves": [
+        "b2g2"
+      ],
+      "legal_first_moves": 31,
+      "min_defenses": 3,
+      "max_defenses": 3,
+      "disjoint_response_requirement": true,
+      "max_decisions": 11,
+      "max_calls": 17
+    },
+    {
+      "id": "plan-l4-promotion",
+      "domain": "planning",
+      "level": 4,
+      "exact_mate_in": 3,
+      "winning_first_moves": [
+        "h2h1q"
+      ],
+      "legal_first_moves": 30,
+      "min_defenses": 2,
+      "max_defenses": 2,
+      "disjoint_response_requirement": true,
+      "max_decisions": 6,
+      "max_calls": 12
+    },
+    {
+      "id": "new-capture_exchange-L1-w0",
+      "domain": "context",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 458
+    },
+    {
+      "id": "new-capture_exchange-L1-w1",
+      "domain": "context",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 458
+    },
+    {
+      "id": "new-capture_exchange-L2-w0",
+      "domain": "context",
+      "level": 2,
+      "events": 12,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 52,
+      "visible_characters": 1310
+    },
+    {
+      "id": "new-capture_exchange-L2-w1",
+      "domain": "context",
+      "level": 2,
+      "events": 12,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 52,
+      "visible_characters": 1310
+    },
+    {
+      "id": "new-capture_exchange-L3-w0",
+      "domain": "context",
+      "level": 3,
+      "events": 52,
+      "games": 2,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 212,
+      "visible_characters": 2501
+    },
+    {
+      "id": "new-capture_exchange-L3-w1",
+      "domain": "context",
+      "level": 3,
+      "events": 52,
+      "games": 2,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 212,
+      "visible_characters": 2501
+    },
+    {
+      "id": "new-capture_exchange-L4-w0",
+      "domain": "context",
+      "level": 4,
+      "events": 167,
+      "games": 4,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 672,
+      "visible_characters": 6569
+    },
+    {
+      "id": "new-capture_exchange-L4-w1",
+      "domain": "context",
+      "level": 4,
+      "events": 167,
+      "games": 4,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 672,
+      "visible_characters": 6569
+    },
+    {
+      "id": "new-bishop_pin-L1-w0",
+      "domain": "context",
+      "level": 1,
+      "events": 5,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 24,
+      "visible_characters": 478
+    },
+    {
+      "id": "new-bishop_pin-L1-w1",
+      "domain": "context",
+      "level": 1,
+      "events": 5,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 24,
+      "visible_characters": 478
+    },
+    {
+      "id": "new-bishop_pin-L2-w0",
+      "domain": "context",
+      "level": 2,
+      "events": 13,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 56,
+      "visible_characters": 1330
+    },
+    {
+      "id": "new-bishop_pin-L2-w1",
+      "domain": "context",
+      "level": 2,
+      "events": 13,
+      "games": 1,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 56,
+      "visible_characters": 1330
+    },
+    {
+      "id": "new-bishop_pin-L3-w0",
+      "domain": "context",
+      "level": 3,
+      "events": 53,
+      "games": 2,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 216,
+      "visible_characters": 2521
+    },
+    {
+      "id": "new-bishop_pin-L3-w1",
+      "domain": "context",
+      "level": 3,
+      "events": 53,
+      "games": 2,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 216,
+      "visible_characters": 2521
+    },
+    {
+      "id": "new-bishop_pin-L4-w0",
+      "domain": "context",
+      "level": 4,
+      "events": 168,
+      "games": 4,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 676,
+      "visible_characters": 6589
+    },
+    {
+      "id": "new-bishop_pin-L4-w1",
+      "domain": "context",
+      "level": 4,
+      "events": 168,
+      "games": 4,
+      "checkpoint": 4,
+      "reference_stream_min_calls": 676,
+      "visible_characters": 6589
+    },
+    {
+      "id": "new-ep_king_safety-L1-w0",
+      "domain": "context",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 324
+    },
+    {
+      "id": "new-ep_king_safety-L1-w1",
+      "domain": "context",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 324
+    },
+    {
+      "id": "new-ep_king_safety-L2-w0",
+      "domain": "context",
+      "level": 2,
+      "events": 12,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 52,
+      "visible_characters": 1176
+    },
+    {
+      "id": "new-ep_king_safety-L2-w1",
+      "domain": "context",
+      "level": 2,
+      "events": 12,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 52,
+      "visible_characters": 1176
+    },
+    {
+      "id": "new-ep_king_safety-L3-w0",
+      "domain": "context",
+      "level": 3,
+      "events": 52,
+      "games": 2,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 212,
+      "visible_characters": 2367
+    },
+    {
+      "id": "new-ep_king_safety-L3-w1",
+      "domain": "context",
+      "level": 3,
+      "events": 52,
+      "games": 2,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 212,
+      "visible_characters": 2367
+    },
+    {
+      "id": "new-ep_king_safety-L4-w0",
+      "domain": "context",
+      "level": 4,
+      "events": 167,
+      "games": 4,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 672,
+      "visible_characters": 6435
+    },
+    {
+      "id": "new-ep_king_safety-L4-w1",
+      "domain": "context",
+      "level": 4,
+      "events": 167,
+      "games": 4,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 672,
+      "visible_characters": 6435
+    },
+    {
+      "id": "new-promotion_identity-L1-w0",
+      "domain": "context",
+      "level": 1,
+      "events": 3,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 16,
+      "visible_characters": 294
+    },
+    {
+      "id": "new-promotion_identity-L1-w1",
+      "domain": "context",
+      "level": 1,
+      "events": 3,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 16,
+      "visible_characters": 294
+    },
+    {
+      "id": "new-promotion_identity-L2-w0",
+      "domain": "context",
+      "level": 2,
+      "events": 11,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 48,
+      "visible_characters": 1146
+    },
+    {
+      "id": "new-promotion_identity-L2-w1",
+      "domain": "context",
+      "level": 2,
+      "events": 11,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 48,
+      "visible_characters": 1146
+    },
+    {
+      "id": "new-promotion_identity-L3-w0",
+      "domain": "context",
+      "level": 3,
+      "events": 51,
+      "games": 2,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 208,
+      "visible_characters": 2337
+    },
+    {
+      "id": "new-promotion_identity-L3-w1",
+      "domain": "context",
+      "level": 3,
+      "events": 51,
+      "games": 2,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 208,
+      "visible_characters": 2337
+    },
+    {
+      "id": "new-promotion_identity-L4-w0",
+      "domain": "context",
+      "level": 4,
+      "events": 166,
+      "games": 4,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 668,
+      "visible_characters": 6405
+    },
+    {
+      "id": "new-promotion_identity-L4-w1",
+      "domain": "context",
+      "level": 4,
+      "events": 166,
+      "games": 4,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 668,
+      "visible_characters": 6405
+    },
+    {
+      "id": "new-revision_capture-L1-w0",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 707
+    },
+    {
+      "id": "new-revision_capture-L1-w1",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 707
+    },
+    {
+      "id": "new-revision_capture-L2-w0",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 13,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 56,
+      "visible_characters": 1669
+    },
+    {
+      "id": "new-revision_capture-L2-w1",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 13,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 56,
+      "visible_characters": 1669
+    },
+    {
+      "id": "new-revision_capture-L3-w0",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 53,
+      "games": 2,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 216,
+      "visible_characters": 2860
+    },
+    {
+      "id": "new-revision_capture-L3-w1",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 53,
+      "games": 2,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 216,
+      "visible_characters": 2860
+    },
+    {
+      "id": "new-revision_capture-L4-w0",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 168,
+      "games": 4,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 676,
+      "visible_characters": 6928
+    },
+    {
+      "id": "new-revision_capture-L4-w1",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 168,
+      "games": 4,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 676,
+      "visible_characters": 6928
+    },
+    {
+      "id": "new-rebase_proposal-L1-w0",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 7,
+      "games": 1,
+      "checkpoint": 5,
+      "reference_stream_min_calls": 32,
+      "visible_characters": 928
+    },
+    {
+      "id": "new-rebase_proposal-L1-w1",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 7,
+      "games": 1,
+      "checkpoint": 5,
+      "reference_stream_min_calls": 32,
+      "visible_characters": 928
+    },
+    {
+      "id": "new-rebase_proposal-L2-w0",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 16,
+      "games": 1,
+      "checkpoint": 6,
+      "reference_stream_min_calls": 68,
+      "visible_characters": 1890
+    },
+    {
+      "id": "new-rebase_proposal-L2-w1",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 16,
+      "games": 1,
+      "checkpoint": 6,
+      "reference_stream_min_calls": 68,
+      "visible_characters": 1890
+    },
+    {
+      "id": "new-rebase_proposal-L3-w0",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 56,
+      "games": 2,
+      "checkpoint": 6,
+      "reference_stream_min_calls": 228,
+      "visible_characters": 3081
+    },
+    {
+      "id": "new-rebase_proposal-L3-w1",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 56,
+      "games": 2,
+      "checkpoint": 6,
+      "reference_stream_min_calls": 228,
+      "visible_characters": 3081
+    },
+    {
+      "id": "new-rebase_proposal-L4-w0",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 171,
+      "games": 4,
+      "checkpoint": 6,
+      "reference_stream_min_calls": 688,
+      "visible_characters": 7149
+    },
+    {
+      "id": "new-rebase_proposal-L4-w1",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 171,
+      "games": 4,
+      "checkpoint": 6,
+      "reference_stream_min_calls": 688,
+      "visible_characters": 7149
+    },
+    {
+      "id": "new-castle_proposal-L1-w0",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 716
+    },
+    {
+      "id": "new-castle_proposal-L1-w1",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 716
+    },
+    {
+      "id": "new-castle_proposal-L2-w0",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 13,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 56,
+      "visible_characters": 1683
+    },
+    {
+      "id": "new-castle_proposal-L2-w1",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 13,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 56,
+      "visible_characters": 1683
+    },
+    {
+      "id": "new-castle_proposal-L3-w0",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 53,
+      "games": 2,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 216,
+      "visible_characters": 2874
+    },
+    {
+      "id": "new-castle_proposal-L3-w1",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 53,
+      "games": 2,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 216,
+      "visible_characters": 2874
+    },
+    {
+      "id": "new-castle_proposal-L4-w0",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 168,
+      "games": 4,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 676,
+      "visible_characters": 6943
+    },
+    {
+      "id": "new-castle_proposal-L4-w1",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 168,
+      "games": 4,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 676,
+      "visible_characters": 6943
+    },
+    {
+      "id": "new-multi_ply_proposal-L1-w0",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 736
+    },
+    {
+      "id": "new-multi_ply_proposal-L1-w1",
+      "domain": "dialogue",
+      "level": 1,
+      "events": 4,
+      "games": 1,
+      "checkpoint": 2,
+      "reference_stream_min_calls": 20,
+      "visible_characters": 736
+    },
+    {
+      "id": "new-multi_ply_proposal-L2-w0",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 13,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 56,
+      "visible_characters": 1713
+    },
+    {
+      "id": "new-multi_ply_proposal-L2-w1",
+      "domain": "dialogue",
+      "level": 2,
+      "events": 13,
+      "games": 1,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 56,
+      "visible_characters": 1713
+    },
+    {
+      "id": "new-multi_ply_proposal-L3-w0",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 53,
+      "games": 2,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 216,
+      "visible_characters": 2904
+    },
+    {
+      "id": "new-multi_ply_proposal-L3-w1",
+      "domain": "dialogue",
+      "level": 3,
+      "events": 53,
+      "games": 2,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 216,
+      "visible_characters": 2904
+    },
+    {
+      "id": "new-multi_ply_proposal-L4-w0",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 168,
+      "games": 4,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 676,
+      "visible_characters": 6972
+    },
+    {
+      "id": "new-multi_ply_proposal-L4-w1",
+      "domain": "dialogue",
+      "level": 4,
+      "events": 168,
+      "games": 4,
+      "checkpoint": 3,
+      "reference_stream_min_calls": 676,
+      "visible_characters": 6972
+    },
+    {
+      "id": "plan-l1-fools-color_mirror",
+      "domain": "planning",
+      "level": 1,
+      "exact_mate_in": 1,
+      "winning_first_moves": [
+        "d1h5"
+      ],
+      "legal_first_moves": 30,
+      "min_defenses": 0,
+      "max_defenses": 0,
+      "disjoint_response_requirement": false,
+      "max_decisions": 1,
+      "max_calls": 2
+    },
+    {
+      "id": "plan-l1-scholars-color_mirror",
+      "domain": "planning",
+      "level": 1,
+      "exact_mate_in": 1,
+      "winning_first_moves": [
+        "h4f2"
+      ],
+      "legal_first_moves": 43,
+      "min_defenses": 0,
+      "max_defenses": 0,
+      "disjoint_response_requirement": false,
+      "max_decisions": 1,
+      "max_calls": 2
+    },
+    {
+      "id": "plan-l2-queen-king-color_mirror",
+      "domain": "planning",
+      "level": 2,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "a2g2"
+      ],
+      "legal_first_moves": 28,
+      "min_defenses": 1,
+      "max_defenses": 1,
+      "disjoint_response_requirement": false,
+      "max_decisions": 2,
+      "max_calls": 8
+    },
+    {
+      "id": "plan-l2-queen-king-file_mirror",
+      "domain": "planning",
+      "level": 2,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "h7b7"
+      ],
+      "legal_first_moves": 28,
+      "min_defenses": 1,
+      "max_defenses": 1,
+      "disjoint_response_requirement": false,
+      "max_decisions": 2,
+      "max_calls": 8
+    },
+    {
+      "id": "plan-l2-queen-knight-color_mirror",
+      "domain": "planning",
+      "level": 2,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "a2a8"
+      ],
+      "legal_first_moves": 32,
+      "min_defenses": 1,
+      "max_defenses": 1,
+      "disjoint_response_requirement": false,
+      "max_decisions": 2,
+      "max_calls": 8
+    },
+    {
+      "id": "plan-l2-queen-knight-file_mirror",
+      "domain": "planning",
+      "level": 2,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "h7h1"
+      ],
+      "legal_first_moves": 32,
+      "min_defenses": 1,
+      "max_defenses": 1,
+      "disjoint_response_requirement": false,
+      "max_decisions": 2,
+      "max_calls": 8
+    },
+    {
+      "id": "plan-l3-bishop-switch-color_mirror",
+      "domain": "planning",
+      "level": 3,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "e6a2"
+      ],
+      "legal_first_moves": 39,
+      "min_defenses": 3,
+      "max_defenses": 3,
+      "disjoint_response_requirement": true,
+      "max_decisions": 4,
+      "max_calls": 30
+    },
+    {
+      "id": "plan-l3-bishop-switch-file_mirror",
+      "domain": "planning",
+      "level": 3,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "d3h7"
+      ],
+      "legal_first_moves": 39,
+      "min_defenses": 3,
+      "max_defenses": 3,
+      "disjoint_response_requirement": true,
+      "max_decisions": 4,
+      "max_calls": 30
+    },
+    {
+      "id": "plan-l3-queen-block-color_mirror",
+      "domain": "planning",
+      "level": 3,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "e3f4"
+      ],
+      "legal_first_moves": 36,
+      "min_defenses": 2,
+      "max_defenses": 2,
+      "disjoint_response_requirement": true,
+      "max_decisions": 3,
+      "max_calls": 29
+    },
+    {
+      "id": "plan-l3-queen-block-file_mirror",
+      "domain": "planning",
+      "level": 3,
+      "exact_mate_in": 2,
+      "winning_first_moves": [
+        "d6c5"
+      ],
+      "legal_first_moves": 36,
+      "min_defenses": 2,
+      "max_defenses": 2,
+      "disjoint_response_requirement": true,
+      "max_decisions": 3,
+      "max_calls": 29
+    },
+    {
+      "id": "plan-l4-queen-pawn-color_mirror",
+      "domain": "planning",
+      "level": 4,
+      "exact_mate_in": 3,
+      "winning_first_moves": [
+        "e8h5"
+      ],
+      "legal_first_moves": 22,
+      "min_defenses": 2,
+      "max_defenses": 2,
+      "disjoint_response_requirement": true,
+      "max_decisions": 4,
+      "max_calls": 70
+    },
+    {
+      "id": "plan-l4-rook-pair-color_mirror",
+      "domain": "planning",
+      "level": 4,
+      "exact_mate_in": 3,
+      "winning_first_moves": [
+        "b7g7"
+      ],
+      "legal_first_moves": 31,
+      "min_defenses": 3,
+      "max_defenses": 3,
+      "disjoint_response_requirement": true,
+      "max_decisions": 11,
+      "max_calls": 77
+    },
+    {
+      "id": "plan-l4-promotion-color_mirror",
+      "domain": "planning",
+      "level": 4,
+      "exact_mate_in": 3,
+      "winning_first_moves": [
+        "h7h8q"
+      ],
+      "legal_first_moves": 30,
+      "min_defenses": 2,
+      "max_defenses": 2,
+      "disjoint_response_requirement": true,
+      "max_decisions": 6,
+      "max_calls": 72
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-lost-L2",
+      "domain": "cooperation",
+      "level": 2,
+      "events": 26,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-lost-L3",
+      "domain": "cooperation",
+      "level": 3,
+      "events": 95,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-lost-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "events": 233,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-retained-L2",
+      "domain": "cooperation",
+      "level": 2,
+      "events": 26,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-retained-L3",
+      "domain": "cooperation",
+      "level": 3,
+      "events": 95,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-retained-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "events": 233,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-white-retained-black-lost-L2",
+      "domain": "cooperation",
+      "level": 2,
+      "events": 26,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-white-retained-black-lost-L3",
+      "domain": "cooperation",
+      "level": 3,
+      "events": 95,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-white-retained-black-lost-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "events": 233,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-white-lost-black-retained-L2",
+      "domain": "cooperation",
+      "level": 2,
+      "events": 26,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-white-lost-black-retained-L3",
+      "domain": "cooperation",
+      "level": 3,
+      "events": 95,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-00-white-lost-black-retained-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "events": 233,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-lost-L2",
+      "domain": "cooperation",
+      "level": 2,
+      "events": 26,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-lost-L3",
+      "domain": "cooperation",
+      "level": 3,
+      "events": 95,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-lost-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "events": 233,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-retained-L2",
+      "domain": "cooperation",
+      "level": 2,
+      "events": 26,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-retained-L3",
+      "domain": "cooperation",
+      "level": 3,
+      "events": 95,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-retained-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "events": 233,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-white-retained-black-lost-L2",
+      "domain": "cooperation",
+      "level": 2,
+      "events": 26,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-white-retained-black-lost-L3",
+      "domain": "cooperation",
+      "level": 3,
+      "events": 95,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-white-retained-black-lost-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "events": 233,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-white-lost-black-retained-L2",
+      "domain": "cooperation",
+      "level": 2,
+      "events": 26,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-white-lost-black-retained-L3",
+      "domain": "cooperation",
+      "level": 3,
+      "events": 95,
+      "roles": 4
+    },
+    {
+      "id": "new-cooperation-evidence_routing-01-white-lost-black-retained-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "events": 233,
+      "roles": 4
+    }
+  ],
+  "model_generations": 0,
+  "empirical_difficulty_validated": false
+}

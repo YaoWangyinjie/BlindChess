@@ -1,0 +1,67 @@
+{
+  "scope": "non_chess_transport_only",
+  "successful_generations": 7,
+  "excluded_debug_generations": 1,
+  "total_generations": 8,
+  "chess_questions_sent": 0,
+  "successful_sessions": 3,
+  "successful_checks": 7,
+  "server_echoes_matched": 7,
+  "actual_replies_matched": 7,
+  "server_restarts": 1,
+  "explicit_thread_resumes": 1,
+  "instruction_sources_empty": true,
+  "all_generation_requests_disable_environments": true,
+  "restored_environment_cleared_before_generation": true,
+  "candidate_tool_calls": 0,
+  "success_batch_mcp_startups": 0,
+  "no_private_canary_in_handoff": true,
+  "fresh_session_received_no_prior_values": true,
+  "successful_usage": {
+    "inputTokens": 70262,
+    "cachedInputTokens": 19712,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 710,
+    "reasoningOutputTokens": 454,
+    "totalTokens": 70972
+  },
+  "excluded_usage": {
+    "inputTokens": 22107,
+    "cachedInputTokens": 0,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 119,
+    "reasoningOutputTokens": 85,
+    "totalTokens": 22226
+  },
+  "total_usage": {
+    "inputTokens": 92369,
+    "cachedInputTokens": 19712,
+    "cacheWriteInputTokens": 0,
+    "outputTokens": 829,
+    "reasoningOutputTokens": 539,
+    "totalTokens": 93198
+  },
+  "reasoning_tokens_are_subset_of_output": true,
+  "currency_cost": null,
+  "legacy_files_unchanged": 726,
+  "v5_corpora_unchanged": {
+    "effective48": true,
+    "effective48_r2": true,
+    "effective48_r3": true
+  },
+  "corpus_deletion_or_default_selection_changes": false,
+  "limitations": [
+    "One short synthetic smoke batch, not a chess or long-context capability experiment",
+    "No OS-hard-isolation proof; process-local capability flags and actual events audited",
+    "Resume initially restores a local environment; turn/start explicitly clears it before inference",
+    "Disabled host-skill discovery flags are experimental in installed Codex",
+    "The first attempt failed receipt parsing and remains excluded, with its full usage retained"
+  ],
+  "source_hashes": {
+    "blindchess_v5/codex_backend.py": "307178d2700a45b555b791cfba416942bc73871851f796d1dc0cb1c396a03e0a",
+    "blindchess_v5/transport.py": "075493caafe40ac4f197451da2943cb2f9655f1806babef830412449fe0906b1",
+    "scripts/calibrate_codex_transport.py": "f7bd3dbc3af9a386adc6d5a60edbf85f94090b4ba6002eb1a89ba02f82a4e9af",
+    "scripts/audit_transport_smoke.py": "9d038d2d691c0a75b6f12e24f16432fbd765e45f1c39694aa935052e03d2eac3",
+    "blindchess_v5/test_revision.py": "bee8cef6fcd6fb629984a4d3d3f0a56c48690141438ed4764205e691113b78f5"
+  }
+}

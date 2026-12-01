@@ -1,0 +1,124 @@
+{
+  "client_date": "2026-11-25",
+  "scope": "offline_validation_no_generations",
+  "passed": true,
+  "tests": {
+    "run": 63,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "output": "...............................................................\n----------------------------------------------------------------------\nRan 63 tests in 0.379s\n\nOK\n"
+  },
+  "original_artifacts": {
+    "blindchess_v2/data/cases.jsonl": {
+      "sha256": "6e526f583233a1c15c2669a34d725344fa14137b8f048e3aa0fb9150b6b97e2f",
+      "unchanged": true
+    },
+    "blindchess_pilot/tasks.py": {
+      "sha256": "cefedff98546172e5ee2069b32464602fb08992b4db44766110d8a524bb62383",
+      "unchanged": true
+    }
+  },
+  "foundation_manifest": {
+    "protocol": "blindchess-foundations-v1.0",
+    "cases": 32,
+    "by_domain": {
+      "facts": 8,
+      "state": 8,
+      "legality": 8,
+      "planning": 8
+    },
+    "cases_sha256": "04a5b1bfb8519fb2e81f55b37cc5bd2df97572badf209737f8d8e881a7bd6725",
+    "prompt_sha256": "9da547ba0d86a27df9fda492a7985b5571f3b526efd116f038a88ed708a97449",
+    "candidate_code_tools": false,
+    "modes": [
+      "compact_json",
+      "explicit_json",
+      "explicit_text"
+    ],
+    "budgets": {
+      "context_tokens": 8192,
+      "output_tokens": 512,
+      "max_calls": 1,
+      "total_tokens": 8192,
+      "note_bytes": 2048,
+      "note_retries": 0
+    },
+    "construct_date_client": "2026-11-25"
+  },
+  "models": {
+    "q3": {
+      "record_count": 96,
+      "raw_sha256": "732243387e6212c0c9283918d5c7bc73b1cc34d09ecbf5d9c46464df621f3a24",
+      "source_files_unchanged_since_run": true,
+      "frozen_protocol_unchanged": true,
+      "all_raw_answers_regraded": true,
+      "complete_matrix": true,
+      "totals": {
+        "cases": 96,
+        "passed": 20,
+        "format_valid": 38,
+        "content_correct": 20,
+        "fields_total": 312,
+        "fields_recovered": 171,
+        "fields_correct": 140,
+        "length_exhausted": 0,
+        "calls": 96,
+        "input_tokens": 39168,
+        "output_tokens": 2353,
+        "total_tokens": 41521,
+        "runtime_errors": 0,
+        "accounting_incomplete": 0,
+        "seconds": 50.4371,
+        "planning_outcomes": {
+          "invalid_uci": 15,
+          "no_identifiable_move": 8,
+          "legal_nonmate": 1
+        },
+        "error_tags": {
+          "format": 58,
+          "state_reading": 13,
+          "rule_judgment": 4,
+          "tactical_choice": 1
+        }
+      }
+    },
+    "q25": {
+      "record_count": 96,
+      "raw_sha256": "db716cc4e2f00d7749c8f36cd903c5a9ed0530ee6a9305373d7015fc8336211f",
+      "source_files_unchanged_since_run": true,
+      "frozen_protocol_unchanged": true,
+      "all_raw_answers_regraded": true,
+      "complete_matrix": true,
+      "totals": {
+        "cases": 96,
+        "passed": 21,
+        "format_valid": 58,
+        "content_correct": 21,
+        "fields_total": 312,
+        "fields_recovered": 246,
+        "fields_correct": 160,
+        "length_exhausted": 0,
+        "calls": 96,
+        "input_tokens": 39168,
+        "output_tokens": 2243,
+        "total_tokens": 41411,
+        "runtime_errors": 0,
+        "accounting_incomplete": 0,
+        "seconds": 69.6078,
+        "planning_outcomes": {
+          "illegal_move": 4,
+          "invalid_uci": 16,
+          "no_identifiable_move": 4
+        },
+        "error_tags": {
+          "format": 38,
+          "fact_mapping": 2,
+          "state_reading": 24,
+          "rule_judgment": 9,
+          "tactical_choice": 4
+        }
+      }
+    }
+  }
+}

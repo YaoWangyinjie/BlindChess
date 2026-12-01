@@ -1,0 +1,59 @@
+{
+  "version": 4,
+  "scope": "five_case_clean_codex_diagnostic",
+  "source_hashes": {
+    "blindchess_v2/budget.py": "af91f0ba6fe860f245422dc0529b2844fd9230cf6ed3630e113eda1d94bb69bc",
+    "blindchess_v2/core.py": "6bdacbcdaea2da4a17d81bb8e6ca5cee9d03ad4e333b3de689293b9f6acc2f35",
+    "blindchess_v3/contract.py": "c8129ab6932ea2a2d727301615bf416ca0b46c3cdbd30a3670d4eacc430af692",
+    "blindchess_v3/dialogue.py": "15d9c39f63eca8d89d6e1fd2cc6fe7c6ad67e126d1a6174361cf837ab263b519",
+    "blindchess_v3/ladder.py": "aa2887456b622598b6f9346e544c7e65cf5b81262d343487c098fa41883c78c8",
+    "blindchess_v3/plans.py": "35d71ea15042c2b7d6a6b4cc4bb2b342ff751118403f5ffbb13e68042be59c7e",
+    "blindchess_v3/run.py": "ce499740f2c58c0e02c8f058ab4f9832a1d1b3a2d749f5c6b1a92f5ae586af11",
+    "blindchess_v3/sessions.py": "00ff04fc816956ebb755c3c015bd6cc57ef2c23dd7f562c26f6c7f0afbe3f943",
+    "blindchess_v4/__init__.py": "56a555ed9f658357a5a4aeeff443b930491a95fd12d10424ad95c8db917c5f76",
+    "blindchess_v4/dialogue.py": "85b04ca6e6f57e2e86358521cfdf8704e395ca7b3adcd1def4239288f1cbcf4d",
+    "blindchess_v4/plans.py": "939b5707e3f3ec1a0e73e0e20435c3cc4c66bc5868e8633549459deb82a8ab15",
+    "blindchess_v4/protocol.py": "35a24c84147b2a3baac0ed36366f2c886b4c521f91e03f823a0d4f6e833ead90",
+    "blindchess_v4/relay.py": "fcada0e475d809063470b8eb9295dcec878737a0bc141b907685dbb48b9cb695"
+  },
+  "cases_sha256": "fe24bdf9611e6a5376e82208d0217ec1a57f813a67270982ef06f42b5c3f850c",
+  "jobs": [
+    {
+      "episode": "P01",
+      "case": "rook_return-L1-w0",
+      "condition": "stream"
+    },
+    {
+      "episode": "P02",
+      "case": "rook_return-L1-w1",
+      "condition": "stream"
+    },
+    {
+      "episode": "P03",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "summary"
+    },
+    {
+      "episode": "P04",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "summary"
+    },
+    {
+      "episode": "P05",
+      "case": "plan-l3-queen-block",
+      "condition": "full"
+    }
+  ],
+  "candidate_tools": [],
+  "fresh_episode_contexts": true,
+  "branch_isolation": "fresh_context_public_transcript_replay",
+  "private_reasoning_snapshot": false,
+  "local_model_generations": 0,
+  "candidate_generation_usage": "unavailable_from_collaboration_transport",
+  "candidate_output_limit": "no_provider_token_cap_control; response UTF-8 cap 16384 bytes",
+  "max_responses_per_episode": 192,
+  "max_response_bytes": 16384,
+  "tool_isolation": "instruction_only; no OS capability revocation",
+  "tool_audit": "candidate tool trace not independently exposed to controller",
+  "feedback": "no scores or expected answers until all five are finished"
+}

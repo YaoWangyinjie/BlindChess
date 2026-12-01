@@ -1,0 +1,174 @@
+{
+  "q3": {
+    "weights": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "raw_sha256": "a8f5260dfdd2e0de8792aa6a3cfb87080b1ade7f1b575515f9b01be46b943318",
+    "groups": {
+      "facts": {
+        "prompt_only": {
+          "items": 8,
+          "format": 8,
+          "passed": 8,
+          "length": 0,
+          "tokens": 3049
+        },
+        "formal": {
+          "items": 8,
+          "format": 8,
+          "passed": 8,
+          "length": 0,
+          "tokens": 3068
+        }
+      },
+      "state": {
+        "prompt_only": {
+          "items": 8,
+          "format": 8,
+          "passed": 0,
+          "length": 0,
+          "tokens": 5268
+        },
+        "formal": {
+          "items": 8,
+          "format": 8,
+          "passed": 0,
+          "length": 0,
+          "tokens": 5268
+        }
+      },
+      "legality": {
+        "prompt_only": {
+          "items": 8,
+          "format": 8,
+          "passed": 2,
+          "length": 0,
+          "tokens": 3095
+        },
+        "formal": {
+          "items": 8,
+          "format": 8,
+          "passed": 2,
+          "length": 0,
+          "tokens": 3095
+        }
+      },
+      "planning": {
+        "prompt_only": {
+          "items": 8,
+          "format": 1,
+          "passed": 0,
+          "length": 0,
+          "tokens": 2577
+        },
+        "formal": {
+          "items": 8,
+          "format": 8,
+          "passed": 0,
+          "length": 0,
+          "tokens": 2575
+        }
+      },
+      "all": {
+        "prompt_only": {
+          "items": 32,
+          "format": 25,
+          "passed": 10,
+          "length": 0,
+          "tokens": 13989
+        },
+        "formal": {
+          "items": 32,
+          "format": 32,
+          "passed": 10,
+          "length": 0,
+          "tokens": 14006
+        }
+      }
+    }
+  },
+  "q25": {
+    "weights": "Qwen2.5-7B-Instruct-Q4_K_M.gguf",
+    "raw_sha256": "ea23bb24d6e3cbc0a4f68b223e9fd9722026a8d3cff165e51addb746882d430e",
+    "groups": {
+      "facts": {
+        "prompt_only": {
+          "items": 8,
+          "format": 8,
+          "passed": 6,
+          "length": 0,
+          "tokens": 3068
+        },
+        "formal": {
+          "items": 8,
+          "format": 8,
+          "passed": 6,
+          "length": 0,
+          "tokens": 3068
+        }
+      },
+      "state": {
+        "prompt_only": {
+          "items": 8,
+          "format": 8,
+          "passed": 0,
+          "length": 0,
+          "tokens": 5264
+        },
+        "formal": {
+          "items": 8,
+          "format": 8,
+          "passed": 0,
+          "length": 0,
+          "tokens": 5264
+        }
+      },
+      "legality": {
+        "prompt_only": {
+          "items": 8,
+          "format": 5,
+          "passed": 1,
+          "length": 0,
+          "tokens": 3073
+        },
+        "formal": {
+          "items": 8,
+          "format": 8,
+          "passed": 1,
+          "length": 0,
+          "tokens": 3079
+        }
+      },
+      "planning": {
+        "prompt_only": {
+          "items": 8,
+          "format": 6,
+          "passed": 0,
+          "length": 0,
+          "tokens": 2574
+        },
+        "formal": {
+          "items": 8,
+          "format": 8,
+          "passed": 0,
+          "length": 0,
+          "tokens": 2573
+        }
+      },
+      "all": {
+        "prompt_only": {
+          "items": 32,
+          "format": 27,
+          "passed": 7,
+          "length": 0,
+          "tokens": 13979
+        },
+        "formal": {
+          "items": 32,
+          "format": 32,
+          "passed": 7,
+          "length": 0,
+          "tokens": 13984
+        }
+      }
+    }
+  }
+}

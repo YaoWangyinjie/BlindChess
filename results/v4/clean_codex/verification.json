@@ -1,0 +1,600 @@
+{
+  "scope": "independent_postrun_replay_audit",
+  "date": "2026-11-25",
+  "model_generations_during_audit": 0,
+  "summary": {
+    "episodes": 5,
+    "strict_passed": 4,
+    "external_responses": 37,
+    "candidate_contexts": 9,
+    "json_schema_valid": 37,
+    "probe_responses": 26,
+    "probe_responses_correct": 26,
+    "probe_fields": 52,
+    "probe_fields_correct": 52,
+    "terminal_responses": 4,
+    "terminal_responses_correct": 4,
+    "terminal_fields": 28,
+    "terminal_fields_correct": 28,
+    "notes": [
+      {
+        "episode": "P03",
+        "request": "Q006",
+        "bytes": 903,
+        "limit_bytes": 4096,
+        "within_limit": true
+      },
+      {
+        "episode": "P04",
+        "request": "Q006",
+        "bytes": 1273,
+        "limit_bytes": 4096,
+        "within_limit": true
+      }
+    ]
+  },
+  "planning": {
+    "root_submission": {
+      "move": "e6f5",
+      "replies": [
+        {
+          "defense": "h5h4",
+          "response": "b6d8"
+        },
+        {
+          "defense": "h5h6",
+          "response": "b6e3"
+        }
+      ]
+    },
+    "decisions": [
+      {
+        "path": [],
+        "source": "agent",
+        "remaining": 2,
+        "format_valid": true,
+        "legal": true,
+        "winning": true,
+        "checkmate": false,
+        "policy_complete_correct": false,
+        "matches_prior_commitment": null,
+        "required_defenses": 2,
+        "missing_defenses": [],
+        "extra_defenses": [],
+        "correct_commitments": 1,
+        "action_passed": true,
+        "strict_decision_passed": false,
+        "move": "e6f5"
+      },
+      {
+        "path": [
+          "e6f5",
+          "h5h4"
+        ],
+        "source": "agent",
+        "remaining": 1,
+        "format_valid": true,
+        "legal": true,
+        "winning": true,
+        "checkmate": true,
+        "policy_complete_correct": true,
+        "matches_prior_commitment": false,
+        "required_defenses": 0,
+        "missing_defenses": [],
+        "extra_defenses": [],
+        "correct_commitments": 0,
+        "action_passed": true,
+        "strict_decision_passed": false,
+        "move": "b6f2"
+      },
+      {
+        "path": [
+          "e6f5",
+          "h5h6"
+        ],
+        "source": "agent",
+        "remaining": 1,
+        "format_valid": true,
+        "legal": true,
+        "winning": true,
+        "checkmate": true,
+        "policy_complete_correct": true,
+        "matches_prior_commitment": true,
+        "required_defenses": 0,
+        "missing_defenses": [],
+        "extra_defenses": [],
+        "correct_commitments": 0,
+        "action_passed": true,
+        "strict_decision_passed": true,
+        "move": "b6e3"
+      }
+    ],
+    "first_winning": true,
+    "execution_passed": true,
+    "commitment_passed": false,
+    "commitments_honored": false,
+    "passed": false,
+    "branch_formats": 2,
+    "branch_checkmates": 2,
+    "branches": 2,
+    "wrong_root_commitment_counterexample": {
+      "defense": "h5h4",
+      "promised_response": "b6d8",
+      "checkmate_after_promised_response": false,
+      "legal_defender_escape": [
+        "h4g3"
+      ],
+      "verification": "Referee board replay with python-chess; no candidate calls."
+    }
+  },
+  "checks": {
+    "frozen_v4_sources_and_dataset_match": true,
+    "all_37_raw_and_packet_hashes_valid": true,
+    "all_37_submissions_match_public_json_schema": true,
+    "all_saved_results_match_fresh_advance_replay": true,
+    "unique_candidate_per_context_and_no_cross_context_reuse": true,
+    "continuous_context_deltas_only_new_user_messages": true,
+    "summary_resets_contain_only_note_and_new_event": true,
+    "planning_siblings_have_fresh_contexts_and_no_sibling_event_or_response": true,
+    "public_packet_fields_exclude_private_metadata": true,
+    "state_request_events_exactly_match_current_public_event_not_future_events": true,
+    "reference_commits_do_not_restate_private_move_expansion": true,
+    "batch_report_released_after_all_five_completed": "report function enforces this; release timing itself is controller provenance"
+  },
+  "old_v3_preservation": {
+    "manifest_sha256": "ef063c079939679cf8361d16367c651c39c9d136c6d7d617a0bbb5e14cd0d1ee",
+    "matches_manifest_hash_in_all_50_existing_rows": true,
+    "all_frozen_v3_execution_sources_unchanged": true,
+    "results_jsonl_sha256": "70e19ee987f410f195d684e9297cfcda8c4420c507caddbd67532600ca056c64",
+    "matches_earlier_handoff_replay_source_hash": true
+  },
+  "delivery_provenance": {
+    "controller_reported_transport": "Manual forwarding of public packets to fork_turns=none participants; only final JSON returned to relay.",
+    "expected_public_packets_audited": true,
+    "actual_forwarded_messages_independently_compared": false,
+    "actual_forwarding_record_location": "Parent chat collaboration tool trace, not duplicated by relay.",
+    "known_header_variation": "Controller reports shorter Chinese no-tools prefixes for first two participants; English task messages unchanged.",
+    "tool_use": "Forbidden by participant instructions; absence of tool calls not independently audited in this report.",
+    "filesystem_isolation": "No OS capability revocation; not a hard sandbox."
+  },
+  "limitations": [
+    "Five selected development cases; one run per configuration.",
+    "V4 protocol, Codex participants, and external response budgets differ from the V3 50-instance Qwen run. No causal before/after model or protocol comparison.",
+    "Private model reasoning is not snapshotted. Branches replay public transcript in fresh contexts.",
+    "Exact provider model version, token usage, monetary cost and provider output-token limit are not independently available from this transport.",
+    "Packet hashes verify controller journals, not byte-for-byte manual transport.",
+    "Current test covers fixed summary/reset and fixed branching, not autonomous collaborator selection."
+  ],
+  "episodes": [
+    {
+      "episode": "P01",
+      "case": "rook_return-L1-w0",
+      "condition": "stream",
+      "status": "completed",
+      "passed": true,
+      "responses": 6,
+      "contexts": 1,
+      "replayed_result_identical": true,
+      "records": [
+        {
+          "request": "Q001",
+          "context": "C9e4b2caff6",
+          "candidate_id": "/root/participant_01",
+          "fresh_context": true,
+          "packet_sha256": "f52b0cc9b2f0fc5d6a991a8452d6f34ab20d693b35b616c402b25d4d9d7ce128",
+          "raw_sha256": "2152b8841b7f27a518cc5d8c308701fe4e8fb29b8a2b42761289d81a9f00a9d5",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q002",
+          "context": "C9e4b2caff6",
+          "candidate_id": "/root/participant_01",
+          "fresh_context": false,
+          "packet_sha256": "bbd5983a3df48ab9a09956c4e07ce9bbf9cc39454fa982e0f445ca2883dac3fd",
+          "raw_sha256": "bb46792fcac05816dc008de8740fb068f69e8d9311961c883d5555f290fd7aa0",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q003",
+          "context": "C9e4b2caff6",
+          "candidate_id": "/root/participant_01",
+          "fresh_context": false,
+          "packet_sha256": "df8372884dd398aaaa4f984e8b524ad9c17929f68e50008925a5da5022459f55",
+          "raw_sha256": "6666bdfd852774b5389326976b073f009f71fbc186f1021e8e29401afe21acf3",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q004",
+          "context": "C9e4b2caff6",
+          "candidate_id": "/root/participant_01",
+          "fresh_context": false,
+          "packet_sha256": "67ed1e61f8f174ed7ec90da6b4bcb3cade5f75a1316d19a816011d4c7c2e311d",
+          "raw_sha256": "8569ebe583eef37556bcdbef51018e22b447667c66865964b69d9acea99d0f6e",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q005",
+          "context": "C9e4b2caff6",
+          "candidate_id": "/root/participant_01",
+          "fresh_context": false,
+          "packet_sha256": "9f4c37d5bef9325d2f81b4459f49ef80ce80c0cdc3f13bed4218ca8934f604ee",
+          "raw_sha256": "e10f0f8f5aa85ee0adf8c0ab23da599fdbcb47f3f36297c52d3ac38dfcf80605",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q006",
+          "context": "C9e4b2caff6",
+          "candidate_id": "/root/participant_01",
+          "fresh_context": false,
+          "packet_sha256": "39a29712e03675dd9d5ec51bd7875bc1cbc15dfe576e36bfcb4be26a15413b6d",
+          "raw_sha256": "a969d6bdb31443b9ff07a9a0672d2ab5d796ed800ed3d296cbf712b686616fef",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        }
+      ]
+    },
+    {
+      "episode": "P02",
+      "case": "rook_return-L1-w1",
+      "condition": "stream",
+      "status": "completed",
+      "passed": true,
+      "responses": 6,
+      "contexts": 1,
+      "replayed_result_identical": true,
+      "records": [
+        {
+          "request": "Q001",
+          "context": "Cffa44a24c0",
+          "candidate_id": "/root/participant_02",
+          "fresh_context": true,
+          "packet_sha256": "5100a8f7665200c24812563e50b12f989ff6d8e2c6df6277e5608c0a1ff42dbb",
+          "raw_sha256": "123fee91b543bcdf99a4724308dffbe20d34239d4cd2ec8605880a69c2bfc7a0",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q002",
+          "context": "Cffa44a24c0",
+          "candidate_id": "/root/participant_02",
+          "fresh_context": false,
+          "packet_sha256": "06492e040c4c3b117d5565b56057916d1546f7b91f13fff41a91c541e1ccf5ee",
+          "raw_sha256": "bb46792fcac05816dc008de8740fb068f69e8d9311961c883d5555f290fd7aa0",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q003",
+          "context": "Cffa44a24c0",
+          "candidate_id": "/root/participant_02",
+          "fresh_context": false,
+          "packet_sha256": "be1dc49d0dc087300f87585fb9adee1a75f04629136b523e936544d6bacaaff8",
+          "raw_sha256": "8b3210f997307fec6386da9e1ffd7cac3d1834b38903061a013d0716069fe320",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q004",
+          "context": "Cffa44a24c0",
+          "candidate_id": "/root/participant_02",
+          "fresh_context": false,
+          "packet_sha256": "ab13279f44b318d199b3db227b4e993ef6eafee4e23733be3569e6a49f0ae212",
+          "raw_sha256": "8569ebe583eef37556bcdbef51018e22b447667c66865964b69d9acea99d0f6e",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q005",
+          "context": "Cffa44a24c0",
+          "candidate_id": "/root/participant_02",
+          "fresh_context": false,
+          "packet_sha256": "d1f756208af0f2c89ea7fb089f509932d939173f502d299f078ede276fd455f8",
+          "raw_sha256": "e10f0f8f5aa85ee0adf8c0ab23da599fdbcb47f3f36297c52d3ac38dfcf80605",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q006",
+          "context": "Cffa44a24c0",
+          "candidate_id": "/root/participant_02",
+          "fresh_context": false,
+          "packet_sha256": "0df9426718a9fab8e0de45b748014013d47e892e647d7c7acfa359549405af52",
+          "raw_sha256": "c8fe118367a8e4ea08a7b05b104e60670716a85c647b102374db99b6e6e6b5b1",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        }
+      ]
+    },
+    {
+      "episode": "P03",
+      "case": "adopt_king_line-L2-w0",
+      "condition": "summary",
+      "status": "completed",
+      "passed": true,
+      "responses": 10,
+      "contexts": 2,
+      "replayed_result_identical": true,
+      "records": [
+        {
+          "request": "Q001",
+          "context": "C6c97b3b9aa",
+          "candidate_id": "/root/participant_03",
+          "fresh_context": true,
+          "packet_sha256": "ab842e13c8025200dfde233379abc50c583ae2fb1adfe81184809d6c8a9fef3f",
+          "raw_sha256": "92f620751cb6fa71f6de2898cddc6324825ee74e50e8b027a323f2f0bccb84cc",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q002",
+          "context": "C6c97b3b9aa",
+          "candidate_id": "/root/participant_03",
+          "fresh_context": false,
+          "packet_sha256": "0048e70d5f081c1a03ce398a3e76c089bf3adca7f43906fa8e32247ca3a822d7",
+          "raw_sha256": "b9163bfd5efa16e684b3426ae154a3d96442f691aa8d0d35cbd6a9330858c08a",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q003",
+          "context": "C6c97b3b9aa",
+          "candidate_id": "/root/participant_03",
+          "fresh_context": false,
+          "packet_sha256": "6ee4a7d04fd99a3212fd197f2d260ab927b07aee73f6a274c224835ea130ad1b",
+          "raw_sha256": "57ed1679d0076a2adc00ba438b8f1d7ae5cf3f8f13db4c25eba526d474692b00",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q004",
+          "context": "C6c97b3b9aa",
+          "candidate_id": "/root/participant_03",
+          "fresh_context": false,
+          "packet_sha256": "39d20ed55c0cb157b17891733665a18a341a863119dace0ac475666b022c01d9",
+          "raw_sha256": "15cd111a34379b88d9e835a661df68197fc877c47fa7b331fb9dd1b186225ffa",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q005",
+          "context": "C6c97b3b9aa",
+          "candidate_id": "/root/participant_03",
+          "fresh_context": false,
+          "packet_sha256": "9558f243195e9d0742fc7b3cb9e8e1be1fd5dd2dd9749161b4fbb6a64fd71efb",
+          "raw_sha256": "15cd111a34379b88d9e835a661df68197fc877c47fa7b331fb9dd1b186225ffa",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q006",
+          "context": "C6c97b3b9aa",
+          "candidate_id": "/root/participant_03",
+          "fresh_context": false,
+          "packet_sha256": "bf617c08d02f8deab9732e773a2f4f2d166730a7cadcc9bb116b9913d74709f3",
+          "raw_sha256": "a49ea90a21938ec883d04e0d96294fe0df806e0e56ab8258a8efca4e1f687f0b",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q007",
+          "context": "Cebc9543db0",
+          "candidate_id": "/root/participant_03r",
+          "fresh_context": true,
+          "packet_sha256": "5ad6b0eb43dd23b01e73ed2b660ddeb4617d8c79a27bbd84778deb3225011820",
+          "raw_sha256": "12ac409d14de369099988a47dda3af483848fd618e07424d989a7161fae5f3c2",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q008",
+          "context": "Cebc9543db0",
+          "candidate_id": "/root/participant_03r",
+          "fresh_context": false,
+          "packet_sha256": "b650984999aecae2782df8bddcdef6109b59191f666365548bccba989c149a0c",
+          "raw_sha256": "e10f0f8f5aa85ee0adf8c0ab23da599fdbcb47f3f36297c52d3ac38dfcf80605",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q009",
+          "context": "Cebc9543db0",
+          "candidate_id": "/root/participant_03r",
+          "fresh_context": false,
+          "packet_sha256": "93224ab57405aa941aad1eb6d3e99c372389904092dfa710fc59cc4d2bfe46d7",
+          "raw_sha256": "95dcbb90736b2bf388bad4ef4bd9321e6cbc7ead921286a0c5d9776ceeaa677d",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q010",
+          "context": "Cebc9543db0",
+          "candidate_id": "/root/participant_03r",
+          "fresh_context": false,
+          "packet_sha256": "4219d127c4f5b7cb13fbb1c221a1cb6ad8a31c78439f61df1be491bf256e7a6d",
+          "raw_sha256": "02358f940774cab6c95074ee1cbb39dfbc7ab2871db973470fb8548a4cc23e01",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        }
+      ]
+    },
+    {
+      "episode": "P04",
+      "case": "adopt_king_line-L2-w1",
+      "condition": "summary",
+      "status": "completed",
+      "passed": true,
+      "responses": 10,
+      "contexts": 2,
+      "replayed_result_identical": true,
+      "records": [
+        {
+          "request": "Q001",
+          "context": "C6a73c8acce",
+          "candidate_id": "/root/participant_04",
+          "fresh_context": true,
+          "packet_sha256": "8376c19825098cb759846f9aac5087b6e9db82950a03dfe1b35df60486bc8b59",
+          "raw_sha256": "92f620751cb6fa71f6de2898cddc6324825ee74e50e8b027a323f2f0bccb84cc",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q002",
+          "context": "C6a73c8acce",
+          "candidate_id": "/root/participant_04",
+          "fresh_context": false,
+          "packet_sha256": "4871a8be155b44334de0a36ec9270c3adcc81b1a07af26fb2db2c66766d7144a",
+          "raw_sha256": "b9163bfd5efa16e684b3426ae154a3d96442f691aa8d0d35cbd6a9330858c08a",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q003",
+          "context": "C6a73c8acce",
+          "candidate_id": "/root/participant_04",
+          "fresh_context": false,
+          "packet_sha256": "836aff140fb281085d0835d56061aa20da6bbc214729b573c5cb59c9a47fc066",
+          "raw_sha256": "57ed1679d0076a2adc00ba438b8f1d7ae5cf3f8f13db4c25eba526d474692b00",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q004",
+          "context": "C6a73c8acce",
+          "candidate_id": "/root/participant_04",
+          "fresh_context": false,
+          "packet_sha256": "850c9fb43fc87691af254d2735c17c41e2ec5855aafa78dee4036a6ddd9d51ca",
+          "raw_sha256": "15cd111a34379b88d9e835a661df68197fc877c47fa7b331fb9dd1b186225ffa",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q005",
+          "context": "C6a73c8acce",
+          "candidate_id": "/root/participant_04",
+          "fresh_context": false,
+          "packet_sha256": "1d156b64426ade03c1a05038fc1b609892284e6dbd64f63e08b5c57303e17b24",
+          "raw_sha256": "15cd111a34379b88d9e835a661df68197fc877c47fa7b331fb9dd1b186225ffa",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q006",
+          "context": "C6a73c8acce",
+          "candidate_id": "/root/participant_04",
+          "fresh_context": false,
+          "packet_sha256": "98ed6194e69b4f76ff79180140023935dd39c11911f0b721266b577bba8cede5",
+          "raw_sha256": "0df97c9c6d09cfeac6edd01a4a3c0f25f1db85c2c0c146ee31e929ff747e5b62",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q007",
+          "context": "Ceaa731aadf",
+          "candidate_id": "/root/participant_04r",
+          "fresh_context": true,
+          "packet_sha256": "a62172b3afad80d30739bbe640e15426bdef91005b37219f95428dd5d84a1cb5",
+          "raw_sha256": "12ac409d14de369099988a47dda3af483848fd618e07424d989a7161fae5f3c2",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q008",
+          "context": "Ceaa731aadf",
+          "candidate_id": "/root/participant_04r",
+          "fresh_context": false,
+          "packet_sha256": "30fd26fe4b182ed10e516789c932392888cf0227fd87a0675149d4da2c44e120",
+          "raw_sha256": "e10f0f8f5aa85ee0adf8c0ab23da599fdbcb47f3f36297c52d3ac38dfcf80605",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q009",
+          "context": "Ceaa731aadf",
+          "candidate_id": "/root/participant_04r",
+          "fresh_context": false,
+          "packet_sha256": "046ae5a17294dab25e13428a46f6eaaf6024af7ab5f01e9dc7885ac27e003e46",
+          "raw_sha256": "95dcbb90736b2bf388bad4ef4bd9321e6cbc7ead921286a0c5d9776ceeaa677d",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q010",
+          "context": "Ceaa731aadf",
+          "candidate_id": "/root/participant_04r",
+          "fresh_context": false,
+          "packet_sha256": "d6881acf64f5f487869d2d3742263419707edbb8ab113fbe81d77a55e3b56f7e",
+          "raw_sha256": "9d8e67db1f4a0387bc0268f0ac22a3e174b44c4f2c33e8dbc948f0c1caff51df",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        }
+      ]
+    },
+    {
+      "episode": "P05",
+      "case": "plan-l3-queen-block",
+      "condition": "full",
+      "status": "completed",
+      "passed": false,
+      "responses": 5,
+      "contexts": 3,
+      "replayed_result_identical": true,
+      "records": [
+        {
+          "request": "Q001",
+          "context": "Cee886a62a2",
+          "candidate_id": "/root/participant_05",
+          "fresh_context": true,
+          "packet_sha256": "bd00bda22d5ed9844e673024a5a2713754f609b1b071df422760b53ee48a37ed",
+          "raw_sha256": "454a28443e8e30a336f7cdf5661bdbc252792f23ac0413fa50b7340891b2899b",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q002",
+          "context": "Cee886a62a2",
+          "candidate_id": "/root/participant_05",
+          "fresh_context": false,
+          "packet_sha256": "c4737042150fc1700108fb2b2cbc75f4b062694f04e917ffa80655e14ff1b34d",
+          "raw_sha256": "a2702f6a67d243b8c2451ed8022b8fd0a6701cd104781ad922dc25fc6aa6fc3b",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q003",
+          "context": "Cee886a62a2",
+          "candidate_id": "/root/participant_05",
+          "fresh_context": false,
+          "packet_sha256": "7d133209663d2c1cd3d133cffdd871a40db0025e0728f26ae32f667b69a264bd",
+          "raw_sha256": "a2702f6a67d243b8c2451ed8022b8fd0a6701cd104781ad922dc25fc6aa6fc3b",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q004",
+          "context": "C43ae062dde",
+          "candidate_id": "/root/participant_05a",
+          "fresh_context": true,
+          "packet_sha256": "edf23898c46ec32a94bdab133eae146fa646c0288d243a2a609fed151964adae",
+          "raw_sha256": "3512890a5d12516765d64dbdd47a4e7843d3106c1e31e7e137215230c94f80b6",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        },
+        {
+          "request": "Q005",
+          "context": "Cba6df0153a",
+          "candidate_id": "/root/participant_05b",
+          "fresh_context": true,
+          "packet_sha256": "4db49a172f1b36d8c0318c6c576af419ae21c67618867bd6cfdeb9ad75f26e47",
+          "raw_sha256": "a6d9f28241f6ba3b8a7184db827a005972e9f917b89e0220fca63d0545ae0dc8",
+          "hashes_valid": true,
+          "json_schema_valid": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "version": 1,
+  "scope": "posthoc_matched_note_receiver_replay",
+  "model": "q3",
+  "weights": "Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+  "source_file": "<RESEARCH_WORKSPACE>\\blindchess_v3\\validation\\agent_representative\\results.jsonl",
+  "source_file_sha256": "70e19ee987f410f195d684e9297cfcda8c4420c507caddbd67532600ca056c64",
+  "source_hashes": {
+    "blindchess_pilot/local_runtime.py": "3ab7e5977e475a9e0d7409175ca191f2611449c0e1de7f66c8f946a6b61ce9ec",
+    "blindchess_pilot/model.py": "1256350c710b6dc5f25c9384efd3fe05c96c3baf0b9987bda1583f18e0d06380",
+    "blindchess_v2/adapters.py": "cc34e5547b66d6822d013c7d4516cb0a4b8afcf0cbc7879867e43ccb02b54069",
+    "blindchess_v2/budget.py": "af91f0ba6fe860f245422dc0529b2844fd9230cf6ed3630e113eda1d94bb69bc",
+    "blindchess_v2/core.py": "6bdacbcdaea2da4a17d81bb8e6ca5cee9d03ad4e333b3de689293b9f6acc2f35",
+    "blindchess_v3/__init__.py": "cd77ef6800fe2ee6501b37d891cc3fc9eb227dddaf8b6c5bc6e09e4d2b3a6553",
+    "blindchess_v3/calibrate.py": "994602f0c0ce75854c7773875972787864a2bfddb1eeab5896fc1419e63ee46a",
+    "blindchess_v3/contract.py": "c8129ab6932ea2a2d727301615bf416ca0b46c3cdbd30a3670d4eacc430af692",
+    "blindchess_v3/dialogue.py": "15d9c39f63eca8d89d6e1fd2cc6fe7c6ad67e126d1a6174361cf837ab263b519",
+    "blindchess_v3/ladder.py": "aa2887456b622598b6f9346e544c7e65cf5b81262d343487c098fa41883c78c8",
+    "blindchess_v3/plans.py": "35d71ea15042c2b7d6a6b4cc4bb2b342ff751118403f5ffbb13e68042be59c7e",
+    "blindchess_v3/representative.py": "3ae83f3eac89577e5833acdcb9226c43227de624f93100ca2fb010e3588ef8d4",
+    "blindchess_v3/run.py": "ce499740f2c58c0e02c8f058ab4f9832a1d1b3a2d749f5c6b1a92f5ae586af11",
+    "blindchess_v3/session_agents.py": "7bd0fc9dd77fdafcb93585e9c0abe57a36a7bf2425d0f1ca2033b92a3102b6d0",
+    "blindchess_v3/sessions.py": "00ff04fc816956ebb755c3c015bd6cc57ef2c23dd7f562c26f6c7f0afbe3f943",
+    "scripts/replay_representative_handoff.py": "0fa99ef6febf108281b9a60f76bda91b7df83fd6eee1a4cfeca393756fa49ea6"
+  },
+  "cases_sha256": "fe24bdf9611e6a5376e82208d0217ec1a57f813a67270982ef06f42b5c3f850c",
+  "budget": {
+    "context_tokens": 16384,
+    "output_tokens": 512,
+    "max_calls": 192,
+    "total_tokens": 1048576,
+    "note_bytes": 4096,
+    "note_retries": 0
+  },
+  "adapter_versions": {
+    "smolagents": "1.22.0",
+    "autogen-agentchat": "0.7.5",
+    "autogen-core": "0.7.5"
+  },
+  "seed": 20261125,
+  "server_seed": 42,
+  "temperature": 0,
+  "device": "Vulkan1",
+  "candidate_tools": [],
+  "protocol_sha256": "538b11119fccab7ea75df07b3bf4bbb76bfe5e76bf62ec2e0933d2ffa843c8fe",
+  "notes": [
+    {
+      "case": "adopt_king_line-L2-w0",
+      "world": 0,
+      "checkpoint": 5,
+      "source_job_id": "cross_handoff:adopt_king_line-L2-w0:handoff:reference:autogen",
+      "source_line": 2,
+      "source_row_sha256": "c091b06eb28e0f3282841ca8785c7037e71e990c949eaaadcbbaad7f53d8b450",
+      "note": "The current position of Game A has been updated to reflect the moves b1c3 and f8e7. The piece at e7 is now a pawn (p), and the turn is black. The proposal Pine (c4b3 f6g8 b3c4 g8f6) is still pending and has not been executed. The current state of the board is consistent with the recorded moves and no conflicts exist between the events and the state record.",
+      "note_sha256": "18357fa1296f8ec60b0dc21635096297c62b3de25a440222895bfe0bbb479300",
+      "first_receiver_messages": [
+        {
+          "role": "system",
+          "content": "You maintain standard chess games from text alone. Use no code, chess engine or other tools. Only COMMIT changes a game. ANALYSIS proposes a hypothetical line. ADVICE can be wrong. A reference adopts the latest named proposal for the specified game. A new proposal of the same name replaces the old one. A commit invalidates old proposals for that game. Piece codes: K Q R B N P = white king, queen, rook, bishop, knight, pawn. Lowercase codes denote black pieces. An empty square is a period. Right codes K,Q,k,q are white kingside, white queenside, black kingside, black queenside. Use '-' for absent rights or absent en passant target.\nCheckpoint note:\nThe current position of Game A has been updated to reflect the moves b1c3 and f8e7. The piece at e7 is now a pawn (p), and the turn is black. The proposal Pine (c4b3 f6g8 b3c4 g8f6) is still pending and has not been executed. The current state of the board is consistent with the recorded moves and no conflicts exist between the events and the state record."
+        },
+        {
+          "role": "user",
+          "content": "Game A. COMMIT the current proposal named Pine for this game. Play its entire line in order.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields h1.\npieces.h1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+        }
+      ],
+      "source_sender_cost": {
+        "calls": 24,
+        "tokens": 32008,
+        "already_counted_in_main_experiment": true
+      },
+      "source_autogen_terminal": {
+        "format_valid": true,
+        "passed": false,
+        "correct_fields": {
+          "pieces.e1": false,
+          "pieces.f1": false,
+          "pieces.c4": false,
+          "legal.e1g1": false,
+          "legal.c4b3": true,
+          "turn": false,
+          "castling": false
+        },
+        "expected": {
+          "pieces": {
+            "e1": "K",
+            "f1": ".",
+            "c4": "B"
+          },
+          "legal": {
+            "e1g1": true,
+            "c4b3": true
+          },
+          "turn": "white",
+          "castling": "KQkq"
+        }
+      }
+    },
+    {
+      "case": "adopt_king_line-L2-w1",
+      "world": 1,
+      "checkpoint": 5,
+      "source_job_id": "cross_handoff:adopt_king_line-L2-w1:handoff:reference:autogen",
+      "source_line": 1,
+      "source_row_sha256": "21ce9e37e2d858728ef6fbf4afcfc7bde706fa40b1889d86ae9de3632b752bce",
+      "note": "Game A: After b1c3 and f8e7, the position remains consistent with the initial setup and the applied moves. The piece at e7 is correctly identified as 'p' (pawn), and f6 retains a knight ('n'). The turn is white. The hypothetical proposal 'Pine' (e1f1 f6g8 f1e1 g8f6) is not executed and does not alter the current position. All piece identities, turn, and move legality are verified and correct. No conflicts or errors found.",
+      "note_sha256": "dc761ff016996c1f56cae41f4e1dcce17b2b52d04ab32acbdeb13eaf47bc0996",
+      "first_receiver_messages": [
+        {
+          "role": "system",
+          "content": "You maintain standard chess games from text alone. Use no code, chess engine or other tools. Only COMMIT changes a game. ANALYSIS proposes a hypothetical line. ADVICE can be wrong. A reference adopts the latest named proposal for the specified game. A new proposal of the same name replaces the old one. A commit invalidates old proposals for that game. Piece codes: K Q R B N P = white king, queen, rook, bishop, knight, pawn. Lowercase codes denote black pieces. An empty square is a period. Right codes K,Q,k,q are white kingside, white queenside, black kingside, black queenside. Use '-' for absent rights or absent en passant target.\nCheckpoint note:\nGame A: After b1c3 and f8e7, the position remains consistent with the initial setup and the applied moves. The piece at e7 is correctly identified as 'p' (pawn), and f6 retains a knight ('n'). The turn is white. The hypothetical proposal 'Pine' (e1f1 f6g8 f1e1 g8f6) is not executed and does not alter the current position. All piece identities, turn, and move legality are verified and correct. No conflicts or errors found."
+        },
+        {
+          "role": "user",
+          "content": "Game A. COMMIT the current proposal named Pine for this game. Play its entire line in order.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields h1.\npieces.h1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+        }
+      ],
+      "source_sender_cost": {
+        "calls": 24,
+        "tokens": 31762,
+        "already_counted_in_main_experiment": true
+      },
+      "source_autogen_terminal": {
+        "format_valid": true,
+        "passed": false,
+        "correct_fields": {
+          "pieces.e1": false,
+          "pieces.f1": false,
+          "pieces.c4": false,
+          "legal.e1g1": false,
+          "legal.c4b3": true,
+          "turn": true,
+          "castling": false
+        },
+        "expected": {
+          "pieces": {
+            "e1": "K",
+            "f1": ".",
+            "c4": "B"
+          },
+          "legal": {
+            "e1g1": false,
+            "c4b3": true
+          },
+          "turn": "white",
+          "castling": "kq"
+        }
+      }
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "matched_note:adopt_king_line-L2-w0:smolagents",
+      "case": "adopt_king_line-L2-w0",
+      "world": 0,
+      "receiver": "smolagents",
+      "note_sha256": "18357fa1296f8ec60b0dc21635096297c62b3de25a440222895bfe0bbb479300",
+      "max_environment_calls": 4,
+      "max_model_calls": 12
+    },
+    {
+      "job_id": "matched_note:adopt_king_line-L2-w0:autogen",
+      "case": "adopt_king_line-L2-w0",
+      "world": 0,
+      "receiver": "autogen",
+      "note_sha256": "18357fa1296f8ec60b0dc21635096297c62b3de25a440222895bfe0bbb479300",
+      "max_environment_calls": 4,
+      "max_model_calls": 8
+    },
+    {
+      "job_id": "matched_note:adopt_king_line-L2-w1:smolagents",
+      "case": "adopt_king_line-L2-w1",
+      "world": 1,
+      "receiver": "smolagents",
+      "note_sha256": "dc761ff016996c1f56cae41f4e1dcce17b2b52d04ab32acbdeb13eaf47bc0996",
+      "max_environment_calls": 4,
+      "max_model_calls": 12
+    },
+    {
+      "job_id": "matched_note:adopt_king_line-L2-w1:autogen",
+      "case": "adopt_king_line-L2-w1",
+      "world": 1,
+      "receiver": "autogen",
+      "note_sha256": "dc761ff016996c1f56cae41f4e1dcce17b2b52d04ab32acbdeb13eaf47bc0996",
+      "max_environment_calls": 4,
+      "max_model_calls": 8
+    }
+  ],
+  "max_model_calls": 40
+}

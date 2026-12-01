@@ -1,0 +1,141 @@
+{
+  "selection": "Frozen 34 episode study, structural rather than empirical difficulty",
+  "selected_cases": 15,
+  "source_groups": 6,
+  "rows": [
+    {
+      "episode": "H001",
+      "case": "new-rebase_proposal-L1-w0",
+      "condition": "stream",
+      "level": 1,
+      "domain": "dialogue",
+      "track": "state",
+      "source_events": 7,
+      "initial_public_bytes": 3475,
+      "initial_visible_event_ids": 0,
+      "initial_render_sha256": "921238eb2c92303f3eff03f7f84de48d090dcdf0c2628546a484ec3fa373663f"
+    },
+    {
+      "episode": "H003",
+      "case": "new-rebase_proposal-L2-w0",
+      "condition": "stream",
+      "level": 2,
+      "domain": "dialogue",
+      "track": "state",
+      "source_events": 16,
+      "initial_public_bytes": 3475,
+      "initial_visible_event_ids": 0,
+      "initial_render_sha256": "921238eb2c92303f3eff03f7f84de48d090dcdf0c2628546a484ec3fa373663f"
+    },
+    {
+      "episode": "H005",
+      "case": "new-rebase_proposal-L3-w0",
+      "condition": "stream",
+      "level": 3,
+      "domain": "dialogue",
+      "track": "state",
+      "source_events": 56,
+      "initial_public_bytes": 3826,
+      "initial_visible_event_ids": 0,
+      "initial_render_sha256": "ca0f52ca7a570db6d642e4258d5feec1911c926f0c2b6472168df7c664543f65"
+    },
+    {
+      "episode": "H007",
+      "case": "new-rebase_proposal-L4-w0",
+      "condition": "stream",
+      "level": 4,
+      "domain": "dialogue",
+      "track": "state",
+      "source_events": 171,
+      "initial_public_bytes": 4528,
+      "initial_visible_event_ids": 0,
+      "initial_render_sha256": "0832a4913da6756253d634aeec6080f27fd7f4f1e079f45e0b05ca4a277bcf40"
+    },
+    {
+      "episode": "H019",
+      "case": "new-cooperation-evidence_routing-00-lost-L2",
+      "condition": "autonomous",
+      "level": 2,
+      "domain": "cooperation",
+      "track": "orchestration",
+      "source_events": 26,
+      "initial_public_bytes": 4238,
+      "initial_visible_event_ids": 10,
+      "initial_render_sha256": "401e8c9f944b047e12a2dc3d36ecf32a2f1cac6589d70d1fae34a303811457c4"
+    },
+    {
+      "episode": "H021",
+      "case": "new-cooperation-evidence_routing-00-lost-L3",
+      "condition": "autonomous",
+      "level": 3,
+      "domain": "cooperation",
+      "track": "orchestration",
+      "source_events": 95,
+      "initial_public_bytes": 4241,
+      "initial_visible_event_ids": 10,
+      "initial_render_sha256": "fe6ea9613d4b4bebf96467943aee085bb37ca88ee19e2a8679f4cb050554ab4a"
+    },
+    {
+      "episode": "H023",
+      "case": "new-cooperation-evidence_routing-00-lost-L4",
+      "condition": "autonomous",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration",
+      "source_events": 233,
+      "initial_public_bytes": 4365,
+      "initial_visible_event_ids": 14,
+      "initial_render_sha256": "9defe1ede25991c4975ca955e46a45e6e9e6e8c6abeaa8bcd853c87c41ace1a6"
+    },
+    {
+      "episode": "H025",
+      "case": "new-cooperation-evidence_routing-00-lost-L4",
+      "condition": "no_communication",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration",
+      "source_events": 233,
+      "initial_public_bytes": 5893,
+      "initial_visible_event_ids": 14,
+      "initial_render_sha256": "00ab84edfd44ba4a5f200ba303dd828e8e5d8c306ee78cb09ce74b240eaa5207"
+    },
+    {
+      "episode": "H028",
+      "case": "new-cooperation-evidence_routing-00-retained-L4",
+      "condition": "no_communication",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration",
+      "source_events": 233,
+      "initial_public_bytes": 5893,
+      "initial_visible_event_ids": 14,
+      "initial_render_sha256": "00ab84edfd44ba4a5f200ba303dd828e8e5d8c306ee78cb09ce74b240eaa5207"
+    },
+    {
+      "episode": "H031",
+      "case": "new-cooperation-evidence_routing-00-white-retained-black-lost-L4",
+      "condition": "no_communication",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration",
+      "source_events": 233,
+      "initial_public_bytes": 5893,
+      "initial_visible_event_ids": 14,
+      "initial_render_sha256": "00ab84edfd44ba4a5f200ba303dd828e8e5d8c306ee78cb09ce74b240eaa5207"
+    },
+    {
+      "episode": "H034",
+      "case": "new-cooperation-evidence_routing-00-white-lost-black-retained-L4",
+      "condition": "no_communication",
+      "level": 4,
+      "domain": "cooperation",
+      "track": "orchestration",
+      "source_events": 233,
+      "initial_public_bytes": 5893,
+      "initial_visible_event_ids": 14,
+      "initial_render_sha256": "00ab84edfd44ba4a5f200ba303dd828e8e5d8c306ee78cb09ce74b240eaa5207"
+    }
+  ],
+  "L4_no_communication_identical_public_initial_inputs": true,
+  "scores_accessed": false
+}

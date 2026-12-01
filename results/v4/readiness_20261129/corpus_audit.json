@@ -1,0 +1,146 @@
+{
+  "date": "2026-11-29",
+  "scope": "corpus_preparation_audit",
+  "model_generations": 0,
+  "corpora": [
+    {
+      "path": "blindchess_v2/data/cases.jsonl",
+      "sha256": "6e526f583233a1c15c2669a34d725344fa14137b8f048e3aa0fb9150b6b97e2f",
+      "instances": 66,
+      "domains": {
+        "context": 24,
+        "planning": 18,
+        "cooperation": 24
+      },
+      "declared_families": {
+        "context-castling_history-00": 2,
+        "context-castling_history-01": 2,
+        "context-castling_history-02": 2,
+        "context-state_updates-00": 1,
+        "context-state_updates-01": 1,
+        "context-state_updates-02": 1,
+        "context-state_updates-03": 1,
+        "context-state_updates-04": 1,
+        "context-state_updates-05": 1,
+        "context-interleaved-00": 1,
+        "context-interleaved-01": 1,
+        "context-interleaved-02": 1,
+        "context-interleaved-03": 1,
+        "context-interleaved-04": 1,
+        "context-interleaved-05": 1,
+        "context-compression-00": 1,
+        "context-compression-01": 1,
+        "context-compression-02": 1,
+        "context-compression-03": 1,
+        "context-compression-04": 1,
+        "context-compression-05": 1,
+        "plan-856768bac5a3": 1,
+        "plan-d59279e4bd39": 1,
+        "plan-c5abdbe068dc": 1,
+        "plan-2e38a870c29f": 1,
+        "plan-03e77dd20c7b": 1,
+        "plan-406e42201a95": 1,
+        "plan-2e88165f6534": 1,
+        "plan-7db483fc9009": 1,
+        "plan-79c434e21cfc": 1,
+        "plan-c1184dee250a": 1,
+        "plan-84e607da073a": 1,
+        "plan-62fd432adcba": 1,
+        "plan-b131a549e4f0": 1,
+        "plan-689ee6ea41bb": 1,
+        "plan-e7bd325c465e": 1,
+        "plan-5bca49ba9d3c": 1,
+        "plan-772f76944a63": 1,
+        "plan-f14c78f0f936": 1,
+        "cooperation-distributed_history-00": 2,
+        "cooperation-distributed_history-01": 2,
+        "cooperation-distributed_history-02": 2,
+        "cooperation-handoff-00": 2,
+        "cooperation-handoff-01": 2,
+        "cooperation-handoff-02": 2,
+        "cooperation-evidence_routing-00": 4,
+        "cooperation-evidence_routing-01": 4,
+        "cooperation-evidence_routing-02": 4
+      },
+      "independent_families_verified": false,
+      "splits": {
+        "holdout": 46,
+        "development": 20
+      }
+    },
+    {
+      "path": "blindchess_v3/data/cases.jsonl",
+      "sha256": "fe24bdf9611e6a5376e82208d0217ec1a57f813a67270982ef06f42b5c3f850c",
+      "instances": 49,
+      "domains": {
+        "context": 24,
+        "dialogue": 16,
+        "planning": 9
+      },
+      "declared_families": {
+        "rook_return": 8,
+        "pawn_tempo": 8,
+        "adopt_king_line": 8,
+        "adopt_promotion": 8,
+        "exchange_opening": 4,
+        "opposite_castles": 4,
+        "fools": 1,
+        "scholars": 1,
+        "queen-king": 1,
+        "queen-knight": 1,
+        "bishop-switch": 1,
+        "queen-block": 1,
+        "queen-pawn": 1,
+        "rook-pair": 1,
+        "promotion": 1
+      },
+      "independent_families_verified": false,
+      "splits": {
+        "development": 49
+      }
+    }
+  ],
+  "v2_split_groups": 30,
+  "v2_groups_crossing_splits": [],
+  "v2_templates_shared_across_splits": [
+    "castling_history",
+    "composed_branching_mate2",
+    "compression",
+    "distributed_history",
+    "evidence_routing",
+    "interleaved",
+    "state_updates"
+  ],
+  "cross_version_nonstandard_initial_positions": [],
+  "current_state_event_lengths": {
+    "4": 6,
+    "5": 4,
+    "7": 2,
+    "8": 4,
+    "9": 4,
+    "16": 2,
+    "18": 2,
+    "22": 4,
+    "24": 2,
+    "32": 2,
+    "44": 2,
+    "52": 2,
+    "56": 2,
+    "64": 2
+  },
+  "limitations": [
+    "Shared positions are review flags, not proof of answer contamination.",
+    "Absent matches do not establish source independence; transformations and shared generators need review.",
+    "Token lengths require the selected model tokenizer and rendered agent prompts.",
+    "v4 reuses v3 cases; versions must not be added as independent samples."
+  ],
+  "proposed_scale": {
+    "development_families": 30,
+    "test_families": 150,
+    "test_instances": 250,
+    "systems": 4,
+    "repeats": 3,
+    "episodes_per_backbone_before_ablations": 3000
+  },
+  "formal_test_ready": false
+}

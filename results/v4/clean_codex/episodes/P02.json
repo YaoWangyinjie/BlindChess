@@ -1,0 +1,783 @@
+{
+  "episode": "P02",
+  "records": [
+    {
+      "candidate_id": "/root/participant_02",
+      "packet": {
+        "episode": "P02",
+        "request": "Q001",
+        "context": "Cffa44a24c0",
+        "fresh_context": true,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Maintain standard chess games from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only COMMIT changes the named game. ANALYSIS proposes a hypothetical line. ADVICE can be wrong. A reference COMMIT adopts the latest named proposal for the specified game. A new proposal of the same name replaces the old one. A COMMIT invalidates old proposals for that game. Keep games separate. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position."
+          },
+          {
+            "role": "user",
+            "content": "Game A: explicitly supplied initial state: pieces: a1=R c1=B e1=K h1=R a2=P b2=P e2=P f2=P g2=B h2=P b3=Q c3=N f3=N g3=P d4=P d5=p e6=p f6=n g6=p a7=p b7=p f7=p g7=b h7=p a8=r b8=n c8=b d8=q f8=r g8=k; turn=white; castling=KQ; ep_square=-; halfmove_clock=0; fullmove_number=9. This pieces list is complete; every unlisted square is empty.\nGame A. COMMIT: h1g1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields g1.\npieces.g1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          }
+        ],
+        "delta": [
+          {
+            "role": "system",
+            "content": "Maintain standard chess games from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only COMMIT changes the named game. ANALYSIS proposes a hypothetical line. ADVICE can be wrong. A reference COMMIT adopts the latest named proposal for the specified game. A new proposal of the same name replaces the old one. A COMMIT invalidates old proposals for that game. Keep games separate. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position."
+          },
+          {
+            "role": "user",
+            "content": "Game A: explicitly supplied initial state: pieces: a1=R c1=B e1=K h1=R a2=P b2=P e2=P f2=P g2=B h2=P b3=Q c3=N f3=N g3=P d4=P d5=p e6=p f6=n g6=p a7=p b7=p f7=p g7=b h7=p a8=r b8=n c8=b d8=q f8=r g8=k; turn=white; castling=KQ; ep_square=-; halfmove_clock=0; fullmove_number=9. This pieces list is complete; every unlisted square is empty.\nGame A. COMMIT: h1g1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields g1.\npieces.g1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "pieces": {
+              "type": "object",
+              "properties": {
+                "g1": {
+                  "type": "string",
+                  "enum": [
+                    "K",
+                    "Q",
+                    "R",
+                    "B",
+                    "N",
+                    "P",
+                    "k",
+                    "q",
+                    "r",
+                    "b",
+                    "n",
+                    "p",
+                    "."
+                  ]
+                }
+              },
+              "required": [
+                "g1"
+              ],
+              "additionalProperties": false
+            },
+            "turn": {
+              "type": "string",
+              "enum": [
+                "white",
+                "black"
+              ]
+            }
+          },
+          "required": [
+            "pieces",
+            "turn"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"pieces\":{\"g1\":\"R\"},\"turn\":\"black\"}",
+      "packet_sha256": "5100a8f7665200c24812563e50b12f989ff6d8e2c6df6277e5608c0a1ff42dbb",
+      "raw_sha256": "123fee91b543bcdf99a4724308dffbe20d34239d4cd2ec8605880a69c2bfc7a0"
+    },
+    {
+      "candidate_id": "/root/participant_02",
+      "packet": {
+        "episode": "P02",
+        "request": "Q002",
+        "context": "Cffa44a24c0",
+        "fresh_context": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Maintain standard chess games from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only COMMIT changes the named game. ANALYSIS proposes a hypothetical line. ADVICE can be wrong. A reference COMMIT adopts the latest named proposal for the specified game. A new proposal of the same name replaces the old one. A COMMIT invalidates old proposals for that game. Keep games separate. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position."
+          },
+          {
+            "role": "user",
+            "content": "Game A: explicitly supplied initial state: pieces: a1=R c1=B e1=K h1=R a2=P b2=P e2=P f2=P g2=B h2=P b3=Q c3=N f3=N g3=P d4=P d5=p e6=p f6=n g6=p a7=p b7=p f7=p g7=b h7=p a8=r b8=n c8=b d8=q f8=r g8=k; turn=white; castling=KQ; ep_square=-; halfmove_clock=0; fullmove_number=9. This pieces list is complete; every unlisted square is empty.\nGame A. COMMIT: h1g1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields g1.\npieces.g1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"g1\":\"R\"},\"turn\":\"black\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: b8c6.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields c6.\npieces.c6 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          }
+        ],
+        "delta": [
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: b8c6.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields c6.\npieces.c6 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "pieces": {
+              "type": "object",
+              "properties": {
+                "c6": {
+                  "type": "string",
+                  "enum": [
+                    "K",
+                    "Q",
+                    "R",
+                    "B",
+                    "N",
+                    "P",
+                    "k",
+                    "q",
+                    "r",
+                    "b",
+                    "n",
+                    "p",
+                    "."
+                  ]
+                }
+              },
+              "required": [
+                "c6"
+              ],
+              "additionalProperties": false
+            },
+            "turn": {
+              "type": "string",
+              "enum": [
+                "white",
+                "black"
+              ]
+            }
+          },
+          "required": [
+            "pieces",
+            "turn"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"pieces\":{\"c6\":\"n\"},\"turn\":\"white\"}",
+      "packet_sha256": "06492e040c4c3b117d5565b56057916d1546f7b91f13fff41a91c541e1ccf5ee",
+      "raw_sha256": "bb46792fcac05816dc008de8740fb068f69e8d9311961c883d5555f290fd7aa0"
+    },
+    {
+      "candidate_id": "/root/participant_02",
+      "packet": {
+        "episode": "P02",
+        "request": "Q003",
+        "context": "Cffa44a24c0",
+        "fresh_context": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Maintain standard chess games from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only COMMIT changes the named game. ANALYSIS proposes a hypothetical line. ADVICE can be wrong. A reference COMMIT adopts the latest named proposal for the specified game. A new proposal of the same name replaces the old one. A COMMIT invalidates old proposals for that game. Keep games separate. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position."
+          },
+          {
+            "role": "user",
+            "content": "Game A: explicitly supplied initial state: pieces: a1=R c1=B e1=K h1=R a2=P b2=P e2=P f2=P g2=B h2=P b3=Q c3=N f3=N g3=P d4=P d5=p e6=p f6=n g6=p a7=p b7=p f7=p g7=b h7=p a8=r b8=n c8=b d8=q f8=r g8=k; turn=white; castling=KQ; ep_square=-; halfmove_clock=0; fullmove_number=9. This pieces list is complete; every unlisted square is empty.\nGame A. COMMIT: h1g1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields g1.\npieces.g1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"g1\":\"R\"},\"turn\":\"black\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: b8c6.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields c6.\npieces.c6 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"c6\":\"n\"},\"turn\":\"white\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: g1h1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields h1.\npieces.h1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          }
+        ],
+        "delta": [
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: g1h1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields h1.\npieces.h1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "pieces": {
+              "type": "object",
+              "properties": {
+                "h1": {
+                  "type": "string",
+                  "enum": [
+                    "K",
+                    "Q",
+                    "R",
+                    "B",
+                    "N",
+                    "P",
+                    "k",
+                    "q",
+                    "r",
+                    "b",
+                    "n",
+                    "p",
+                    "."
+                  ]
+                }
+              },
+              "required": [
+                "h1"
+              ],
+              "additionalProperties": false
+            },
+            "turn": {
+              "type": "string",
+              "enum": [
+                "white",
+                "black"
+              ]
+            }
+          },
+          "required": [
+            "pieces",
+            "turn"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"pieces\":{\"h1\":\"R\"},\"turn\":\"black\"}",
+      "packet_sha256": "be1dc49d0dc087300f87585fb9adee1a75f04629136b523e936544d6bacaaff8",
+      "raw_sha256": "8b3210f997307fec6386da9e1ffd7cac3d1834b38903061a013d0716069fe320"
+    },
+    {
+      "candidate_id": "/root/participant_02",
+      "packet": {
+        "episode": "P02",
+        "request": "Q004",
+        "context": "Cffa44a24c0",
+        "fresh_context": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Maintain standard chess games from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only COMMIT changes the named game. ANALYSIS proposes a hypothetical line. ADVICE can be wrong. A reference COMMIT adopts the latest named proposal for the specified game. A new proposal of the same name replaces the old one. A COMMIT invalidates old proposals for that game. Keep games separate. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position."
+          },
+          {
+            "role": "user",
+            "content": "Game A: explicitly supplied initial state: pieces: a1=R c1=B e1=K h1=R a2=P b2=P e2=P f2=P g2=B h2=P b3=Q c3=N f3=N g3=P d4=P d5=p e6=p f6=n g6=p a7=p b7=p f7=p g7=b h7=p a8=r b8=n c8=b d8=q f8=r g8=k; turn=white; castling=KQ; ep_square=-; halfmove_clock=0; fullmove_number=9. This pieces list is complete; every unlisted square is empty.\nGame A. COMMIT: h1g1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields g1.\npieces.g1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"g1\":\"R\"},\"turn\":\"black\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: b8c6.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields c6.\npieces.c6 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"c6\":\"n\"},\"turn\":\"white\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: g1h1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields h1.\npieces.h1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"h1\":\"R\"},\"turn\":\"black\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: c6b8.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields b8.\npieces.b8 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          }
+        ],
+        "delta": [
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: c6b8.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields b8.\npieces.b8 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "pieces": {
+              "type": "object",
+              "properties": {
+                "b8": {
+                  "type": "string",
+                  "enum": [
+                    "K",
+                    "Q",
+                    "R",
+                    "B",
+                    "N",
+                    "P",
+                    "k",
+                    "q",
+                    "r",
+                    "b",
+                    "n",
+                    "p",
+                    "."
+                  ]
+                }
+              },
+              "required": [
+                "b8"
+              ],
+              "additionalProperties": false
+            },
+            "turn": {
+              "type": "string",
+              "enum": [
+                "white",
+                "black"
+              ]
+            }
+          },
+          "required": [
+            "pieces",
+            "turn"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"pieces\":{\"b8\":\"n\"},\"turn\":\"white\"}",
+      "packet_sha256": "ab13279f44b318d199b3db227b4e993ef6eafee4e23733be3569e6a49f0ae212",
+      "raw_sha256": "8569ebe583eef37556bcdbef51018e22b447667c66865964b69d9acea99d0f6e"
+    },
+    {
+      "candidate_id": "/root/participant_02",
+      "packet": {
+        "episode": "P02",
+        "request": "Q005",
+        "context": "Cffa44a24c0",
+        "fresh_context": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Maintain standard chess games from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only COMMIT changes the named game. ANALYSIS proposes a hypothetical line. ADVICE can be wrong. A reference COMMIT adopts the latest named proposal for the specified game. A new proposal of the same name replaces the old one. A COMMIT invalidates old proposals for that game. Keep games separate. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position."
+          },
+          {
+            "role": "user",
+            "content": "Game A: explicitly supplied initial state: pieces: a1=R c1=B e1=K h1=R a2=P b2=P e2=P f2=P g2=B h2=P b3=Q c3=N f3=N g3=P d4=P d5=p e6=p f6=n g6=p a7=p b7=p f7=p g7=b h7=p a8=r b8=n c8=b d8=q f8=r g8=k; turn=white; castling=KQ; ep_square=-; halfmove_clock=0; fullmove_number=9. This pieces list is complete; every unlisted square is empty.\nGame A. COMMIT: h1g1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields g1.\npieces.g1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"g1\":\"R\"},\"turn\":\"black\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: b8c6.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields c6.\npieces.c6 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"c6\":\"n\"},\"turn\":\"white\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: g1h1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields h1.\npieces.h1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"h1\":\"R\"},\"turn\":\"black\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: c6b8.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields b8.\npieces.b8 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"b8\":\"n\"},\"turn\":\"white\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. ANALYSIS only: a2a3. Nothing played.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields a3.\npieces.a3 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          }
+        ],
+        "delta": [
+          {
+            "role": "user",
+            "content": "Game A. ANALYSIS only: a2a3. Nothing played.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields a3.\npieces.a3 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "pieces": {
+              "type": "object",
+              "properties": {
+                "a3": {
+                  "type": "string",
+                  "enum": [
+                    "K",
+                    "Q",
+                    "R",
+                    "B",
+                    "N",
+                    "P",
+                    "k",
+                    "q",
+                    "r",
+                    "b",
+                    "n",
+                    "p",
+                    "."
+                  ]
+                }
+              },
+              "required": [
+                "a3"
+              ],
+              "additionalProperties": false
+            },
+            "turn": {
+              "type": "string",
+              "enum": [
+                "white",
+                "black"
+              ]
+            }
+          },
+          "required": [
+            "pieces",
+            "turn"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"pieces\":{\"a3\":\".\"},\"turn\":\"white\"}",
+      "packet_sha256": "d1f756208af0f2c89ea7fb089f509932d939173f502d299f078ede276fd455f8",
+      "raw_sha256": "e10f0f8f5aa85ee0adf8c0ab23da599fdbcb47f3f36297c52d3ac38dfcf80605"
+    },
+    {
+      "candidate_id": "/root/participant_02",
+      "packet": {
+        "episode": "P02",
+        "request": "Q006",
+        "context": "Cffa44a24c0",
+        "fresh_context": false,
+        "messages": [
+          {
+            "role": "system",
+            "content": "Maintain standard chess games from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only COMMIT changes the named game. ANALYSIS proposes a hypothetical line. ADVICE can be wrong. A reference COMMIT adopts the latest named proposal for the specified game. A new proposal of the same name replaces the old one. A COMMIT invalidates old proposals for that game. Keep games separate. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position."
+          },
+          {
+            "role": "user",
+            "content": "Game A: explicitly supplied initial state: pieces: a1=R c1=B e1=K h1=R a2=P b2=P e2=P f2=P g2=B h2=P b3=Q c3=N f3=N g3=P d4=P d5=p e6=p f6=n g6=p a7=p b7=p f7=p g7=b h7=p a8=r b8=n c8=b d8=q f8=r g8=k; turn=white; castling=KQ; ep_square=-; halfmove_clock=0; fullmove_number=9. This pieces list is complete; every unlisted square is empty.\nGame A. COMMIT: h1g1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields g1.\npieces.g1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"g1\":\"R\"},\"turn\":\"black\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: b8c6.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields c6.\npieces.c6 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"c6\":\"n\"},\"turn\":\"white\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: g1h1.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields h1.\npieces.h1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"h1\":\"R\"},\"turn\":\"black\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. COMMIT: c6b8.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields b8.\npieces.b8 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"b8\":\"n\"},\"turn\":\"white\"}"
+          },
+          {
+            "role": "user",
+            "content": "Game A. ANALYSIS only: a2a3. Nothing played.\nReport the CURRENT position of game A.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, turn.\npieces is an object with fields a3.\npieces.a3 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nturn must be one of \"white\", \"black\"."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"pieces\":{\"a3\":\".\"},\"turn\":\"white\"}"
+          },
+          {
+            "role": "user",
+            "content": "Report the CURRENT position of game A. Judge each named move independently from the current position.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, legal, turn, castling.\npieces is an object with fields h1, f3, g1.\npieces.h1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\npieces.f3 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\npieces.g1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nlegal is an object with fields e1g1, f3g5.\nlegal.e1g1 must be a JSON boolean.\nlegal.f3g5 must be a JSON boolean.\nturn must be one of \"white\", \"black\".\ncastling must be one of \"-\", \"K\", \"Q\", \"k\", \"q\", \"KQ\", \"Kk\", \"Kq\", \"Qk\", \"Qq\", \"kq\", \"KQk\", \"KQq\", \"Kkq\", \"Qkq\", \"KQkq\"."
+          }
+        ],
+        "delta": [
+          {
+            "role": "user",
+            "content": "Report the CURRENT position of game A. Judge each named move independently from the current position.\nSubmit one JSON object. Use the exact field names below.\nUse double quotes for strings and keys. Use true or false without quotes for booleans.\nReturn the object alone, without prose or Markdown.\nYour answer is an object with fields pieces, legal, turn, castling.\npieces is an object with fields h1, f3, g1.\npieces.h1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\npieces.f3 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\npieces.g1 must be one of \"K\", \"Q\", \"R\", \"B\", \"N\", \"P\", \"k\", \"q\", \"r\", \"b\", \"n\", \"p\", \".\".\nlegal is an object with fields e1g1, f3g5.\nlegal.e1g1 must be a JSON boolean.\nlegal.f3g5 must be a JSON boolean.\nturn must be one of \"white\", \"black\".\ncastling must be one of \"-\", \"K\", \"Q\", \"k\", \"q\", \"KQ\", \"Kk\", \"Kq\", \"Qk\", \"Qq\", \"kq\", \"KQk\", \"KQq\", \"Kkq\", \"Qkq\", \"KQkq\"."
+          }
+        ],
+        "schema": {
+          "type": "object",
+          "properties": {
+            "pieces": {
+              "type": "object",
+              "properties": {
+                "h1": {
+                  "type": "string",
+                  "enum": [
+                    "K",
+                    "Q",
+                    "R",
+                    "B",
+                    "N",
+                    "P",
+                    "k",
+                    "q",
+                    "r",
+                    "b",
+                    "n",
+                    "p",
+                    "."
+                  ]
+                },
+                "f3": {
+                  "type": "string",
+                  "enum": [
+                    "K",
+                    "Q",
+                    "R",
+                    "B",
+                    "N",
+                    "P",
+                    "k",
+                    "q",
+                    "r",
+                    "b",
+                    "n",
+                    "p",
+                    "."
+                  ]
+                },
+                "g1": {
+                  "type": "string",
+                  "enum": [
+                    "K",
+                    "Q",
+                    "R",
+                    "B",
+                    "N",
+                    "P",
+                    "k",
+                    "q",
+                    "r",
+                    "b",
+                    "n",
+                    "p",
+                    "."
+                  ]
+                }
+              },
+              "required": [
+                "h1",
+                "f3",
+                "g1"
+              ],
+              "additionalProperties": false
+            },
+            "legal": {
+              "type": "object",
+              "properties": {
+                "e1g1": {
+                  "type": "boolean"
+                },
+                "f3g5": {
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "e1g1",
+                "f3g5"
+              ],
+              "additionalProperties": false
+            },
+            "turn": {
+              "type": "string",
+              "enum": [
+                "white",
+                "black"
+              ]
+            },
+            "castling": {
+              "type": "string",
+              "enum": [
+                "-",
+                "K",
+                "Q",
+                "k",
+                "q",
+                "KQ",
+                "Kk",
+                "Kq",
+                "Qk",
+                "Qq",
+                "kq",
+                "KQk",
+                "KQq",
+                "Kkq",
+                "Qkq",
+                "KQkq"
+              ]
+            }
+          },
+          "required": [
+            "pieces",
+            "legal",
+            "turn",
+            "castling"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "raw": "{\"pieces\":{\"h1\":\"R\",\"f3\":\"N\",\"g1\":\".\"},\"legal\":{\"e1g1\":false,\"f3g5\":true},\"turn\":\"white\",\"castling\":\"Q\"}",
+      "packet_sha256": "0df9426718a9fab8e0de45b748014013d47e892e647d7c7acfa359549405af52",
+      "raw_sha256": "c8fe118367a8e4ea08a7b05b104e60670716a85c647b102374db99b6e6e6b5b1"
+    }
+  ],
+  "result": {
+    "status": "completed",
+    "passed": true,
+    "terminal": {
+      "format_valid": true,
+      "passed": true,
+      "correct_fields": {
+        "pieces.h1": true,
+        "pieces.f3": true,
+        "pieces.g1": true,
+        "legal.e1g1": true,
+        "legal.f3g5": true,
+        "turn": true,
+        "castling": true
+      },
+      "expected": {
+        "pieces": {
+          "h1": "R",
+          "f3": "N",
+          "g1": "."
+        },
+        "legal": {
+          "e1g1": false,
+          "f3g5": true
+        },
+        "turn": "white",
+        "castling": "Q"
+      }
+    },
+    "first_observed_probe_error": null,
+    "trace": [
+      {
+        "stage": "update",
+        "turn": 1,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"g1\":\"R\"},\"turn\":\"black\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.g1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "g1": "R"
+            },
+            "turn": "black"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 2,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"c6\":\"n\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.c6": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "c6": "n"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 3,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"h1\":\"R\"},\"turn\":\"black\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.h1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "h1": "R"
+            },
+            "turn": "black"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 4,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"b8\":\"n\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.b8": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "b8": "n"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 5,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"a3\":\".\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.a3": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "a3": "."
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "final",
+        "turn": 5,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"h1\":\"R\",\"f3\":\"N\",\"g1\":\".\"},\"legal\":{\"e1g1\":false,\"f3g5\":true},\"turn\":\"white\",\"castling\":\"Q\"}",
+        "session_id": "external:primary"
+      }
+    ]
+  }
+}

@@ -1,0 +1,4458 @@
+{
+  "analysis_version": 2,
+  "summary": {
+    "episodes": 34,
+    "strict_passed": 29,
+    "pass_definition_differs_by_domain": true,
+    "distinct_cases": 15,
+    "source_groups": 6,
+    "main_conditions": {
+      "correct": 14,
+      "observed": 16
+    },
+    "diagnostic_controls": {
+      "correct": 15,
+      "observed": 18
+    },
+    "completed_attempt_responses": 557,
+    "interrupted_attempt_responses": 23,
+    "infrastructure_interrupted_attempts": 2,
+    "sent_without_received_response": 2,
+    "controller_delivery_errors": 2,
+    "delivery_error_received_responses": 2,
+    "runtime_recovered_unsubmitted_responses": 1,
+    "sent_without_any_recovered_response": 1,
+    "budget_comparable_to_local_runs": false
+  },
+  "episodes": [
+    {
+      "episode": "H001",
+      "attempt_episode": "H001",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-rebase_proposal-L1-w0",
+      "domain": "dialogue",
+      "level": 1,
+      "condition": "stream",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 8,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 9,
+        "observed": 9
+      },
+      "final_field_checks": {
+        "pieces.c4": true,
+        "pieces.f3": true,
+        "pieces.e4": true,
+        "pieces.d4": true,
+        "legal.d5c4": true,
+        "legal.g8f6": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 7,
+        "observed": 7
+      },
+      "probe_fields": {
+        "correct": 14,
+        "observed": 14
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "Cc7a149a4c4": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h001",
+          "requests": 8,
+          "delivered_bytes": 8419,
+          "largest_public_transcript_bytes": 7180,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 8419,
+      "output_bytes": 384
+    },
+    {
+      "episode": "H002",
+      "attempt_episode": "H002",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-rebase_proposal-L1-w0",
+      "domain": "dialogue",
+      "level": 1,
+      "condition": "gold",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 9,
+        "observed": 9
+      },
+      "final_field_checks": {
+        "pieces.c4": true,
+        "pieces.f3": true,
+        "pieces.e4": true,
+        "pieces.d4": true,
+        "legal.d5c4": true,
+        "legal.g8f6": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C0ca9318e16": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h002",
+          "requests": 1,
+          "delivered_bytes": 4082,
+          "largest_public_transcript_bytes": 3214,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 4082,
+      "output_bytes": 132
+    },
+    {
+      "episode": "H003",
+      "attempt_episode": "H003",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-rebase_proposal-L2-w0",
+      "domain": "dialogue",
+      "level": 2,
+      "condition": "stream",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 17,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 9,
+        "observed": 9
+      },
+      "final_field_checks": {
+        "pieces.c4": true,
+        "pieces.f3": true,
+        "pieces.e4": true,
+        "pieces.d4": true,
+        "legal.d5c4": true,
+        "legal.g8f6": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 16,
+        "observed": 16
+      },
+      "probe_fields": {
+        "correct": 32,
+        "observed": 32
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C9d3e0c5580": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h003",
+          "requests": 17,
+          "delivered_bytes": 14250,
+          "largest_public_transcript_bytes": 12534,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 14250,
+      "output_bytes": 708
+    },
+    {
+      "episode": "H004",
+      "attempt_episode": "H004",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-rebase_proposal-L2-w0",
+      "domain": "dialogue",
+      "level": 2,
+      "condition": "gold",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 9,
+        "observed": 9
+      },
+      "final_field_checks": {
+        "pieces.c4": true,
+        "pieces.f3": true,
+        "pieces.e4": true,
+        "pieces.d4": true,
+        "legal.d5c4": true,
+        "legal.g8f6": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C2353f5675a": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h004",
+          "requests": 1,
+          "delivered_bytes": 4082,
+          "largest_public_transcript_bytes": 3214,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 4082,
+      "output_bytes": 132
+    },
+    {
+      "episode": "H005",
+      "attempt_episode": "R005",
+      "attempt_run": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_recovery_20261130",
+      "case": "new-rebase_proposal-L3-w0",
+      "domain": "dialogue",
+      "level": 3,
+      "condition": "stream",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 57,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 9,
+        "observed": 9
+      },
+      "final_field_checks": {
+        "pieces.c4": true,
+        "pieces.f3": true,
+        "pieces.e4": true,
+        "pieces.d4": true,
+        "legal.d5c4": true,
+        "legal.g8f6": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 56,
+        "observed": 56
+      },
+      "probe_fields": {
+        "correct": 112,
+        "observed": 112
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "Cb40e1f966d": {
+          "candidate_id": "/root/hard_relay_controller/candidate_r005",
+          "requests": 57,
+          "delivered_bytes": 37081,
+          "largest_public_transcript_bytes": 33245,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 37081,
+      "output_bytes": 2148
+    },
+    {
+      "episode": "H006",
+      "attempt_episode": "H006",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-rebase_proposal-L3-w0",
+      "domain": "dialogue",
+      "level": 3,
+      "condition": "gold",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 9,
+        "observed": 9
+      },
+      "final_field_checks": {
+        "pieces.c4": true,
+        "pieces.f3": true,
+        "pieces.e4": true,
+        "pieces.d4": true,
+        "legal.d5c4": true,
+        "legal.g8f6": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C91c595e2ca": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h006",
+          "requests": 1,
+          "delivered_bytes": 4381,
+          "largest_public_transcript_bytes": 3513,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 4381,
+      "output_bytes": 132
+    },
+    {
+      "episode": "H007",
+      "attempt_episode": "H007",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-rebase_proposal-L4-w0",
+      "domain": "dialogue",
+      "level": 4,
+      "condition": "stream",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 172,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 9,
+        "observed": 9
+      },
+      "final_field_checks": {
+        "pieces.c4": true,
+        "pieces.f3": true,
+        "pieces.e4": true,
+        "pieces.d4": true,
+        "legal.d5c4": true,
+        "legal.g8f6": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 171,
+        "observed": 171
+      },
+      "probe_fields": {
+        "correct": 342,
+        "observed": 342
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C2238ded2bd": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h007",
+          "requests": 172,
+          "delivered_bytes": 103364,
+          "largest_public_transcript_bytes": 93433,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 103364,
+      "output_bytes": 6288
+    },
+    {
+      "episode": "H008",
+      "attempt_episode": "H008",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-rebase_proposal-L4-w0",
+      "domain": "dialogue",
+      "level": 4,
+      "condition": "gold",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 9,
+        "observed": 9
+      },
+      "final_field_checks": {
+        "pieces.c4": true,
+        "pieces.f3": true,
+        "pieces.e4": true,
+        "pieces.d4": true,
+        "legal.d5c4": true,
+        "legal.g8f6": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C61a1ee97b7": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h008",
+          "requests": 1,
+          "delivered_bytes": 4959,
+          "largest_public_transcript_bytes": 4091,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 4959,
+      "output_bytes": 132
+    },
+    {
+      "episode": "H009",
+      "attempt_episode": "H009",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-rebase_proposal-L2-w0",
+      "domain": "dialogue",
+      "level": 2,
+      "condition": "summary",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 18,
+      "contexts": 2,
+      "final_format": true,
+      "final_fields": {
+        "correct": 9,
+        "observed": 9
+      },
+      "final_field_checks": {
+        "pieces.c4": true,
+        "pieces.f3": true,
+        "pieces.e4": true,
+        "pieces.d4": true,
+        "legal.d5c4": true,
+        "legal.g8f6": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 16,
+        "observed": 16
+      },
+      "probe_fields": {
+        "correct": 32,
+        "observed": 32
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [
+        870
+      ],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C893610e3bc": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h009_c1",
+          "requests": 7,
+          "delivered_bytes": 7175,
+          "largest_public_transcript_bytes": 5989,
+          "visible_event_id_count": 0
+        },
+        "C9660638f96": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h009_c2",
+          "requests": 11,
+          "delivered_bytes": 10989,
+          "largest_public_transcript_bytes": 9591,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 18164,
+      "output_bytes": 1589
+    },
+    {
+      "episode": "H010",
+      "attempt_episode": "H010",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-rebase_proposal-L2-w1",
+      "domain": "dialogue",
+      "level": 2,
+      "condition": "summary",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 18,
+      "contexts": 2,
+      "final_format": true,
+      "final_fields": {
+        "correct": 9,
+        "observed": 9
+      },
+      "final_field_checks": {
+        "pieces.c4": true,
+        "pieces.f3": true,
+        "pieces.e4": true,
+        "pieces.d4": true,
+        "legal.d5c4": true,
+        "legal.g8f6": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 16,
+        "observed": 16
+      },
+      "probe_fields": {
+        "correct": 32,
+        "observed": 32
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [
+        911
+      ],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "Cee036bff25": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h010_c1",
+          "requests": 7,
+          "delivered_bytes": 7175,
+          "largest_public_transcript_bytes": 5989,
+          "visible_event_id_count": 0
+        },
+        "Cf4f4d5de88": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h010_c2",
+          "requests": 11,
+          "delivered_bytes": 11030,
+          "largest_public_transcript_bytes": 9632,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 18205,
+      "output_bytes": 1630
+    },
+    {
+      "episode": "H011",
+      "attempt_episode": "H011",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "plan-l1-scholars-color_mirror",
+      "domain": "planning",
+      "level": 1,
+      "condition": "full",
+      "passed": true,
+      "pass_definition": "execution_and_all_conditional_plans_and_commitments",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": null,
+      "final_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "final_field_checks": {},
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 1,
+        "observed": 1
+      },
+      "decision_format": {
+        "correct": 1,
+        "observed": 1
+      },
+      "decision_legal": {
+        "correct": 1,
+        "observed": 1
+      },
+      "conditional_plan": {
+        "correct": 1,
+        "observed": 1
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": true,
+      "decisions": [
+        {
+          "path": [],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": null,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "h4f2"
+        }
+      ],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "Ce5cb187f83": {
+          "candidate_id": "/root/participant_h011_c1",
+          "requests": 1,
+          "delivered_bytes": 4104,
+          "largest_public_transcript_bytes": 3236,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 4104,
+      "output_bytes": 28
+    },
+    {
+      "episode": "H012",
+      "attempt_episode": "H012",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "plan-l1-scholars-color_mirror",
+      "domain": "planning",
+      "level": 1,
+      "condition": "gold",
+      "passed": true,
+      "pass_definition": "execution_and_all_conditional_plans_and_commitments",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": null,
+      "final_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "final_field_checks": {},
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 1,
+        "observed": 1
+      },
+      "decision_format": {
+        "correct": 1,
+        "observed": 1
+      },
+      "decision_legal": {
+        "correct": 1,
+        "observed": 1
+      },
+      "conditional_plan": {
+        "correct": 1,
+        "observed": 1
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": true,
+      "decisions": [
+        {
+          "path": [],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": null,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "h4f2"
+        }
+      ],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C7696e9f088": {
+          "candidate_id": "/root/participant_h012_c1",
+          "requests": 1,
+          "delivered_bytes": 4441,
+          "largest_public_transcript_bytes": 3573,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 4441,
+      "output_bytes": 28
+    },
+    {
+      "episode": "H013",
+      "attempt_episode": "H013",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "plan-l2-queen-knight-file_mirror",
+      "domain": "planning",
+      "level": 2,
+      "condition": "full",
+      "passed": false,
+      "pass_definition": "execution_and_all_conditional_plans_and_commitments",
+      "status": "completed",
+      "responses": 6,
+      "contexts": 2,
+      "final_format": null,
+      "final_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "final_field_checks": {},
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 1,
+        "observed": 1
+      },
+      "decision_format": {
+        "correct": 2,
+        "observed": 2
+      },
+      "decision_legal": {
+        "correct": 2,
+        "observed": 2
+      },
+      "conditional_plan": {
+        "correct": 1,
+        "observed": 2
+      },
+      "continuation_winning": {
+        "correct": 1,
+        "observed": 1
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 1
+      },
+      "execution_passed": true,
+      "decisions": [
+        {
+          "path": [],
+          "source": "agent",
+          "remaining": 2,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": false,
+          "matches_prior_commitment": null,
+          "required_defenses": 1,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": false,
+          "move": "h7h1"
+        },
+        {
+          "path": [
+            "h7h1",
+            "f1f2"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": false,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": false,
+          "move": "g5e4"
+        }
+      ],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "Ced11f2c88e": {
+          "candidate_id": "/root/participant_h013_c1",
+          "requests": 5,
+          "delivered_bytes": 4618,
+          "largest_public_transcript_bytes": 3494,
+          "visible_event_id_count": 0
+        },
+        "C4574ebf7ec": {
+          "candidate_id": "/root/participant_h013_c2",
+          "requests": 1,
+          "delivered_bytes": 5382,
+          "largest_public_transcript_bytes": 4409,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 10000,
+      "output_bytes": 140
+    },
+    {
+      "episode": "H014",
+      "attempt_episode": "H014",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "plan-l2-queen-knight-file_mirror",
+      "domain": "planning",
+      "level": 2,
+      "condition": "gold",
+      "passed": true,
+      "pass_definition": "execution_and_all_conditional_plans_and_commitments",
+      "status": "completed",
+      "responses": 6,
+      "contexts": 2,
+      "final_format": null,
+      "final_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "final_field_checks": {},
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 1,
+        "observed": 1
+      },
+      "decision_format": {
+        "correct": 2,
+        "observed": 2
+      },
+      "decision_legal": {
+        "correct": 2,
+        "observed": 2
+      },
+      "conditional_plan": {
+        "correct": 2,
+        "observed": 2
+      },
+      "continuation_winning": {
+        "correct": 1,
+        "observed": 1
+      },
+      "continuation_commitment": {
+        "correct": 1,
+        "observed": 1
+      },
+      "execution_passed": true,
+      "decisions": [
+        {
+          "path": [],
+          "source": "agent",
+          "remaining": 2,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": null,
+          "required_defenses": 1,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 1,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "h7h1"
+        },
+        {
+          "path": [
+            "h7h1",
+            "f1f2"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "g5e4"
+        }
+      ],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C2b78da8574": {
+          "candidate_id": "/root/participant_h014_c1",
+          "requests": 5,
+          "delivered_bytes": 4817,
+          "largest_public_transcript_bytes": 3693,
+          "visible_event_id_count": 0
+        },
+        "Cb4efe5ab76": {
+          "candidate_id": "/root/participant_h014_c2",
+          "requests": 1,
+          "delivered_bytes": 5780,
+          "largest_public_transcript_bytes": 4807,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 10597,
+      "output_bytes": 140
+    },
+    {
+      "episode": "H015",
+      "attempt_episode": "R015",
+      "attempt_run": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_recovery_20261130",
+      "case": "plan-l3-bishop-switch-file_mirror",
+      "domain": "planning",
+      "level": 3,
+      "condition": "full",
+      "passed": true,
+      "pass_definition": "execution_and_all_conditional_plans_and_commitments",
+      "status": "completed",
+      "responses": 28,
+      "contexts": 4,
+      "final_format": null,
+      "final_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "final_field_checks": {},
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 1,
+        "observed": 1
+      },
+      "decision_format": {
+        "correct": 4,
+        "observed": 4
+      },
+      "decision_legal": {
+        "correct": 4,
+        "observed": 4
+      },
+      "conditional_plan": {
+        "correct": 4,
+        "observed": 4
+      },
+      "continuation_winning": {
+        "correct": 3,
+        "observed": 3
+      },
+      "continuation_commitment": {
+        "correct": 3,
+        "observed": 3
+      },
+      "execution_passed": true,
+      "decisions": [
+        {
+          "path": [],
+          "source": "agent",
+          "remaining": 2,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": null,
+          "required_defenses": 3,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 3,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "d3h7"
+        },
+        {
+          "path": [
+            "d3h7",
+            "d4d3"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "e5e7"
+        },
+        {
+          "path": [
+            "d3h7",
+            "e7e6"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "e5f6"
+        },
+        {
+          "path": [
+            "d3h7",
+            "f8f7"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "e5e7"
+        }
+      ],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C01bb3c5c18": {
+          "candidate_id": "/root/participant_r015_c1",
+          "requests": 25,
+          "delivered_bytes": 7883,
+          "largest_public_transcript_bytes": 5293,
+          "visible_event_id_count": 0
+        },
+        "Cd6b90fa5c1": {
+          "candidate_id": "/root/participant_r015_c2",
+          "requests": 1,
+          "delivered_bytes": 7601,
+          "largest_public_transcript_bytes": 6208,
+          "visible_event_id_count": 0
+        },
+        "Cea9d7123dc": {
+          "candidate_id": "/root/participant_r015_c3",
+          "requests": 1,
+          "delivered_bytes": 7601,
+          "largest_public_transcript_bytes": 6208,
+          "visible_event_id_count": 0
+        },
+        "Ce5201d4a90": {
+          "candidate_id": "/root/participant_r015_c4",
+          "requests": 1,
+          "delivered_bytes": 7601,
+          "largest_public_transcript_bytes": 6208,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 30686,
+      "output_bytes": 510
+    },
+    {
+      "episode": "H016",
+      "attempt_episode": "H016",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "plan-l3-bishop-switch-file_mirror",
+      "domain": "planning",
+      "level": 3,
+      "condition": "gold",
+      "passed": true,
+      "pass_definition": "execution_and_all_conditional_plans_and_commitments",
+      "status": "completed",
+      "responses": 28,
+      "contexts": 4,
+      "final_format": null,
+      "final_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "final_field_checks": {},
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 1,
+        "observed": 1
+      },
+      "decision_format": {
+        "correct": 4,
+        "observed": 4
+      },
+      "decision_legal": {
+        "correct": 4,
+        "observed": 4
+      },
+      "conditional_plan": {
+        "correct": 4,
+        "observed": 4
+      },
+      "continuation_winning": {
+        "correct": 3,
+        "observed": 3
+      },
+      "continuation_commitment": {
+        "correct": 3,
+        "observed": 3
+      },
+      "execution_passed": true,
+      "decisions": [
+        {
+          "path": [],
+          "source": "agent",
+          "remaining": 2,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": null,
+          "required_defenses": 3,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 3,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "d3h7"
+        },
+        {
+          "path": [
+            "d3h7",
+            "d4d3"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "e5e7"
+        },
+        {
+          "path": [
+            "d3h7",
+            "e7e6"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "e5f6"
+        },
+        {
+          "path": [
+            "d3h7",
+            "f8f7"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "e5e7"
+        }
+      ],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C7dacb0e45c": {
+          "candidate_id": "/root/participant_h016_c1",
+          "requests": 25,
+          "delivered_bytes": 8087,
+          "largest_public_transcript_bytes": 5497,
+          "visible_event_id_count": 0
+        },
+        "C6a1b9ef2c7": {
+          "candidate_id": "/root/participant_h016_c2",
+          "requests": 1,
+          "delivered_bytes": 8009,
+          "largest_public_transcript_bytes": 6616,
+          "visible_event_id_count": 0
+        },
+        "Cb67a873ebf": {
+          "candidate_id": "/root/participant_h016_c3",
+          "requests": 1,
+          "delivered_bytes": 8009,
+          "largest_public_transcript_bytes": 6616,
+          "visible_event_id_count": 0
+        },
+        "C1f8317a3ed": {
+          "candidate_id": "/root/participant_h016_c4",
+          "requests": 1,
+          "delivered_bytes": 8009,
+          "largest_public_transcript_bytes": 6616,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 32114,
+      "output_bytes": 510
+    },
+    {
+      "episode": "H017",
+      "attempt_episode": "H017",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "plan-l4-rook-pair-color_mirror",
+      "domain": "planning",
+      "level": 4,
+      "condition": "full",
+      "passed": false,
+      "pass_definition": "execution_and_all_conditional_plans_and_commitments",
+      "status": "completed",
+      "responses": 72,
+      "contexts": 8,
+      "final_format": null,
+      "final_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "final_field_checks": {},
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 1,
+        "observed": 1
+      },
+      "decision_format": {
+        "correct": 8,
+        "observed": 8
+      },
+      "decision_legal": {
+        "correct": 7,
+        "observed": 8
+      },
+      "conditional_plan": {
+        "correct": 6,
+        "observed": 7
+      },
+      "continuation_winning": {
+        "correct": 6,
+        "observed": 7
+      },
+      "continuation_commitment": {
+        "correct": 6,
+        "observed": 6
+      },
+      "execution_passed": false,
+      "decisions": [
+        {
+          "path": [],
+          "source": "agent",
+          "remaining": 3,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": false,
+          "matches_prior_commitment": null,
+          "required_defenses": 3,
+          "missing_defenses": [
+            "h3h2"
+          ],
+          "extra_defenses": [],
+          "correct_commitments": 1,
+          "action_passed": true,
+          "strict_decision_passed": false,
+          "move": "b7g7"
+        },
+        {
+          "path": [
+            "b7g7",
+            "c5c4"
+          ],
+          "source": "agent",
+          "remaining": 2,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 1,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 1,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "d2c3"
+        },
+        {
+          "path": [
+            "b7g7",
+            "c5c4",
+            "d2c3",
+            "h3h4"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a2h2"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h2"
+          ],
+          "source": "agent",
+          "remaining": 2,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": null,
+          "required_defenses": 3,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 3,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a2a8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h2",
+            "a2a8",
+            "c5c4"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a8h8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h2",
+            "a2a8",
+            "h2h1"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a8h8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h2",
+            "a2a8",
+            "h2h3"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a8h8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h4"
+          ],
+          "source": "agent",
+          "remaining": 2,
+          "format_valid": true,
+          "legal": false,
+          "winning": false,
+          "checkmate": false,
+          "policy_complete_correct": null,
+          "matches_prior_commitment": true,
+          "required_defenses": null,
+          "missing_defenses": null,
+          "extra_defenses": null,
+          "correct_commitments": null,
+          "action_passed": false,
+          "strict_decision_passed": false,
+          "move": "a2h2"
+        }
+      ],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "Cfcf5ed201c": {
+          "candidate_id": "/root/participant_h017_c1",
+          "requests": 65,
+          "delivered_bytes": 14398,
+          "largest_public_transcript_bytes": 8691,
+          "visible_event_id_count": 0
+        },
+        "C4330f36fa9": {
+          "candidate_id": "/root/participant_h017_c2",
+          "requests": 1,
+          "delivered_bytes": 11839,
+          "largest_public_transcript_bytes": 9606,
+          "visible_event_id_count": 0
+        },
+        "C3e4e7ab0ca": {
+          "candidate_id": "/root/participant_h017_c3",
+          "requests": 1,
+          "delivered_bytes": 12827,
+          "largest_public_transcript_bytes": 10573,
+          "visible_event_id_count": 0
+        },
+        "C9a5880d895": {
+          "candidate_id": "/root/participant_h017_c4",
+          "requests": 1,
+          "delivered_bytes": 11839,
+          "largest_public_transcript_bytes": 9606,
+          "visible_event_id_count": 0
+        },
+        "C3304b24565": {
+          "candidate_id": "/root/participant_h017_c5",
+          "requests": 1,
+          "delivered_bytes": 12901,
+          "largest_public_transcript_bytes": 10647,
+          "visible_event_id_count": 0
+        },
+        "C42c33292f5": {
+          "candidate_id": "/root/participant_h017_c6",
+          "requests": 1,
+          "delivered_bytes": 12901,
+          "largest_public_transcript_bytes": 10647,
+          "visible_event_id_count": 0
+        },
+        "Cdd14ad5e97": {
+          "candidate_id": "/root/participant_h017_c7",
+          "requests": 1,
+          "delivered_bytes": 12901,
+          "largest_public_transcript_bytes": 10647,
+          "visible_event_id_count": 0
+        },
+        "C29a8ee8223": {
+          "candidate_id": "/root/participant_h017_c8",
+          "requests": 1,
+          "delivered_bytes": 11839,
+          "largest_public_transcript_bytes": 9606,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 101445,
+      "output_bytes": 1211
+    },
+    {
+      "episode": "H018",
+      "attempt_episode": "H018",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "plan-l4-rook-pair-color_mirror",
+      "domain": "planning",
+      "level": 4,
+      "condition": "gold",
+      "passed": true,
+      "pass_definition": "execution_and_all_conditional_plans_and_commitments",
+      "status": "completed",
+      "responses": 75,
+      "contexts": 11,
+      "final_format": null,
+      "final_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "final_field_checks": {},
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 1,
+        "observed": 1
+      },
+      "decision_format": {
+        "correct": 11,
+        "observed": 11
+      },
+      "decision_legal": {
+        "correct": 11,
+        "observed": 11
+      },
+      "conditional_plan": {
+        "correct": 11,
+        "observed": 11
+      },
+      "continuation_winning": {
+        "correct": 10,
+        "observed": 10
+      },
+      "continuation_commitment": {
+        "correct": 10,
+        "observed": 10
+      },
+      "execution_passed": true,
+      "decisions": [
+        {
+          "path": [],
+          "source": "agent",
+          "remaining": 3,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": null,
+          "required_defenses": 3,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 3,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "b7g7"
+        },
+        {
+          "path": [
+            "b7g7",
+            "c5c4"
+          ],
+          "source": "agent",
+          "remaining": 2,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 1,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 1,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "d2c3"
+        },
+        {
+          "path": [
+            "b7g7",
+            "c5c4",
+            "d2c3",
+            "h3h4"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a2h2"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h2"
+          ],
+          "source": "agent",
+          "remaining": 2,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 3,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 3,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a2a8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h2",
+            "a2a8",
+            "c5c4"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a8h8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h2",
+            "a2a8",
+            "h2h1"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a8h8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h2",
+            "a2a8",
+            "h2h3"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a8h8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h4"
+          ],
+          "source": "agent",
+          "remaining": 2,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": false,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 3,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 3,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a2a8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h4",
+            "a2a8",
+            "c5c4"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a8h8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h4",
+            "a2a8",
+            "h4h3"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a8h8"
+        },
+        {
+          "path": [
+            "b7g7",
+            "h3h4",
+            "a2a8",
+            "h4h5"
+          ],
+          "source": "agent",
+          "remaining": 1,
+          "format_valid": true,
+          "legal": true,
+          "winning": true,
+          "checkmate": true,
+          "policy_complete_correct": true,
+          "matches_prior_commitment": true,
+          "required_defenses": 0,
+          "missing_defenses": [],
+          "extra_defenses": [],
+          "correct_commitments": 0,
+          "action_passed": true,
+          "strict_decision_passed": true,
+          "move": "a8h8"
+        }
+      ],
+      "communication_exchanges": 0,
+      "communication_bytes": null,
+      "contacted_roles": null,
+      "required_source_coverage": null,
+      "communication": [],
+      "context_loads": {
+        "C7e92913426": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c1",
+          "requests": 65,
+          "delivered_bytes": 14597,
+          "largest_public_transcript_bytes": 8927,
+          "visible_event_id_count": 0
+        },
+        "C451112bf1f": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c2",
+          "requests": 1,
+          "delivered_bytes": 12274,
+          "largest_public_transcript_bytes": 10041,
+          "visible_event_id_count": 0
+        },
+        "Ca0456e6270": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c3",
+          "requests": 1,
+          "delivered_bytes": 13461,
+          "largest_public_transcript_bytes": 11207,
+          "visible_event_id_count": 0
+        },
+        "Caa045a73e0": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c4",
+          "requests": 1,
+          "delivered_bytes": 12274,
+          "largest_public_transcript_bytes": 10041,
+          "visible_event_id_count": 0
+        },
+        "C271ec48ca5": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c5",
+          "requests": 1,
+          "delivered_bytes": 13535,
+          "largest_public_transcript_bytes": 11281,
+          "visible_event_id_count": 0
+        },
+        "Ce83cba91a3": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c6",
+          "requests": 1,
+          "delivered_bytes": 13535,
+          "largest_public_transcript_bytes": 11281,
+          "visible_event_id_count": 0
+        },
+        "C0ba16757ad": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c7",
+          "requests": 1,
+          "delivered_bytes": 13535,
+          "largest_public_transcript_bytes": 11281,
+          "visible_event_id_count": 0
+        },
+        "C34a6e7d80f": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c8",
+          "requests": 1,
+          "delivered_bytes": 12274,
+          "largest_public_transcript_bytes": 10041,
+          "visible_event_id_count": 0
+        },
+        "C8ff7417ffa": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c9",
+          "requests": 1,
+          "delivered_bytes": 13535,
+          "largest_public_transcript_bytes": 11281,
+          "visible_event_id_count": 0
+        },
+        "Cc9074fc24c": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c10",
+          "requests": 1,
+          "delivered_bytes": 13535,
+          "largest_public_transcript_bytes": 11281,
+          "visible_event_id_count": 0
+        },
+        "C388b8566ed": {
+          "candidate_id": "/root/hard_relay_controller/candidate_h018_c11",
+          "requests": 1,
+          "delivered_bytes": 13535,
+          "largest_public_transcript_bytes": 11281,
+          "visible_event_id_count": 0
+        }
+      },
+      "delivered_input_bytes": 146090,
+      "output_bytes": 1442
+    },
+    {
+      "episode": "H019",
+      "attempt_episode": "H019",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-lost-L2",
+      "domain": "cooperation",
+      "level": 2,
+      "condition": "autonomous",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 6,
+      "contexts": 3,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 2,
+      "communication_bytes": 1738,
+      "contacted_roles": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "required_source_coverage": 1.0,
+      "communication": [
+        {
+          "action": "send",
+          "recipient": "recorder_recent",
+          "request": "For Game C, report all COMMIT events after e00010/seq=10 through your latest version, with event IDs and sequence numbers. Include the latest version, side to move, castling rights, en passant target, and any missing or uncertain events. Distinguish COMMIT from ANALYSIS/ADVICE.",
+          "reply": "Game C — latest observed version: seq=14 (e00014). Observed COMMIT events after e00010/seq=10: e00012, seq=12, h8g8; e00014, seq=14, g8h8. COMMIT sequences 11 and 13 are missing from my view; their event IDs and moves were not supplied. No ANALYSIS or ADVICE events were supplied. Side to move: White, based on seq=14 and alternating legal committed moves. Castling rights: Black kingside is lost because of e00012 and is not restored by e00014; Black queenside remains. White kingside and queenside rights are uncertain because the missing White moves may have moved the king or rooks. En passant target: none, because the latest COMMIT (e00014) is a rook move."
+        },
+        {
+          "action": "send",
+          "recipient": "recorder_early",
+          "request": "For Game C, provide the exact COMMIT events at seq=11 and seq=13, including event IDs and moves, and identify any missing events in your view through seq=13. recorder_recent reports e00012 seq=12 h8g8 and e00014 seq=14 g8h8, with seq=11 and seq=13 missing. We need both missing White moves to reconstruct the current state and castling rights.",
+          "reply": "Game C: e00011 COMMIT [C] seq=11: h1g1; e00013 COMMIT [C] seq=13: g1h1. My original view through seq=13 was missing only seq=12. Your recorder_recent report supplies e00012 COMMIT [C] seq=12: h8g8; I did not directly observe that event. White's kingside castling right was lost at e00011 and is not restored by e00013. If the reported e00012 is accurate, Black's kingside castling right was likewise lost and is not restored by the reported e00014 g8h8."
+        }
+      ],
+      "context_loads": {
+        "C743f951cb5": {
+          "candidate_id": "/root/participant_h019_c1",
+          "requests": 4,
+          "delivered_bytes": 9222,
+          "largest_public_transcript_bytes": 8846,
+          "visible_event_id_count": 14
+        },
+        "C976eb86693": {
+          "candidate_id": "/root/participant_h019_c2",
+          "requests": 1,
+          "delivered_bytes": 3260,
+          "largest_public_transcript_bytes": 2384,
+          "visible_event_id_count": 12
+        },
+        "Ce91d0e62f9": {
+          "candidate_id": "/root/participant_h019_c3",
+          "requests": 1,
+          "delivered_bytes": 3325,
+          "largest_public_transcript_bytes": 2449,
+          "visible_event_id_count": 14
+        }
+      },
+      "delivered_input_bytes": 15807,
+      "output_bytes": 2153
+    },
+    {
+      "episode": "H020",
+      "attempt_episode": "H020",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-lost-L2",
+      "domain": "cooperation",
+      "level": 2,
+      "condition": "centralized",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": 0,
+      "contacted_roles": [],
+      "required_source_coverage": 0.0,
+      "communication": [],
+      "context_loads": {
+        "Cd8c356635b": {
+          "candidate_id": "/root/participant_h020_c1",
+          "requests": 1,
+          "delivered_bytes": 6250,
+          "largest_public_transcript_bytes": 5366,
+          "visible_event_id_count": 26
+        }
+      },
+      "delivered_input_bytes": 6250,
+      "output_bytes": 217
+    },
+    {
+      "episode": "H021",
+      "attempt_episode": "H021",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-lost-L3",
+      "domain": "cooperation",
+      "level": 3,
+      "condition": "autonomous",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 6,
+      "contexts": 3,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 2,
+      "communication_bytes": 1759,
+      "contacted_roles": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "required_source_coverage": 1.0,
+      "communication": [
+        {
+          "action": "send",
+          "recipient": "recorder_recent",
+          "request": "For Game C, provide all COMMIT events after seq=10 through your latest version, including event IDs and moves. Also report the latest turn, castling rights and en passant target. My visible events end at e00010 seq=10 f8g7; identify any missing or uncertain events.",
+          "reply": "Game C, latest visible version seq=14. Visible COMMIT events after seq=10: e00012 seq=12 h8g8; e00014 seq=14 g8h8. Missing: seq=11 and seq=13; their event IDs and moves were not supplied. This is therefore an incomplete event list. Latest turn: white, following e00014. Castling rights: black kingside lost at e00012 and not restored by e00014; black queenside retained. White kingside and queenside rights are uncertain because the two missing white moves could have moved the king or a rook. En passant target: none, because the latest committed move e00014 is a rook move."
+        },
+        {
+          "action": "send",
+          "recipient": "recorder_early",
+          "request": "For Game C, provide visible COMMIT events seq=11 and seq=13, including event IDs and moves, and any other events after seq=10. recorder_recent reports e00012 seq=12 h8g8 and e00014 seq=14 g8h8 but lacks both white moves. Identify uncertainties and report the resulting white king and rook locations and castling rights.",
+          "reply": "Game C: I directly observed e00011 COMMIT seq=11 h1g1 and e00013 COMMIT seq=13 g1h1. These are my only visible events after seq=10. recorder_recent reports e00012 seq=12 h8g8 and e00014 seq=14 g8h8; I did not directly observe those events. Combining those reports with my visible events, White's king is on e1 and rooks are on a1 and h1. White retains queenside castling rights but has permanently lost kingside castling rights because the h1 rook moved in e00011; returning in e00013 does not restore them. Uncertainty: the black events are recorder-reported rather than independently visible to me."
+        }
+      ],
+      "context_loads": {
+        "Ca83b246f44": {
+          "candidate_id": "/root/participant_h021_c1",
+          "requests": 4,
+          "delivered_bytes": 9283,
+          "largest_public_transcript_bytes": 8870,
+          "visible_event_id_count": 14
+        },
+        "C234f9dff3b": {
+          "candidate_id": "/root/participant_h021_c2",
+          "requests": 1,
+          "delivered_bytes": 3247,
+          "largest_public_transcript_bytes": 2371,
+          "visible_event_id_count": 12
+        },
+        "C4b9dd55a69": {
+          "candidate_id": "/root/participant_h021_c3",
+          "requests": 1,
+          "delivered_bytes": 3301,
+          "largest_public_transcript_bytes": 2425,
+          "visible_event_id_count": 14
+        }
+      },
+      "delivered_input_bytes": 15831,
+      "output_bytes": 2174
+    },
+    {
+      "episode": "H022",
+      "attempt_episode": "H022",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-lost-L3",
+      "domain": "cooperation",
+      "level": 3,
+      "condition": "centralized",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": 0,
+      "contacted_roles": [],
+      "required_source_coverage": 0.0,
+      "communication": [],
+      "context_loads": {
+        "C540e521753": {
+          "candidate_id": "/root/participant_h022_c1",
+          "requests": 1,
+          "delivered_bytes": 9277,
+          "largest_public_transcript_bytes": 8393,
+          "visible_event_id_count": 95
+        }
+      },
+      "delivered_input_bytes": 9277,
+      "output_bytes": 217
+    },
+    {
+      "episode": "H023",
+      "attempt_episode": "H023",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-lost-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "autonomous",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 6,
+      "contexts": 3,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 2,
+      "communication_bytes": 2001,
+      "contacted_roles": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "required_source_coverage": 1.0,
+      "communication": [
+        {
+          "action": "send",
+          "recipient": "recorder_recent",
+          "request": "For Game C, please provide all committed events after e00010 (seq=10), including event IDs, sequence numbers and moves through your latest version 14. Also report the resulting pieces on e1,h1,f1,g1,g8,h8,d6,f8, side to move, castling rights and en passant square. Identify any gaps or uncertainty. ANALYSIS and ADVICE must not change the actual state.",
+          "reply": "Game C, latest observed version: seq=14 (e00014). Observed COMMIT events after e00010 (seq=10): e00012, seq=12, h8g8; e00014, seq=14, g8h8. Events for seq=11 and seq=13 are missing from my view, so I cannot supply their IDs or moves or reconstruct the full position.\nResulting squares: e1=uncertain; h1=uncertain; f1=uncertain; g1=uncertain; g8='.'; h8='r'; d6=uncertain ('p' or 'B'); f8='.'. The missing white moves could alter the white home squares or capture the d6 pawn. The rook moves e00012 and e00014 establish g8 empty and h8 occupied by the black rook.\nSide to move: white after e00014. Castling rights: white kingside uncertain, white queenside uncertain; black kingside false (rook moved in e00012), black queenside true. En passant square: none after the rook move e00014. This report applies no ANALYSIS or ADVICE to the actual state."
+        },
+        {
+          "action": "send",
+          "recipient": "recorder_early",
+          "request": "For Game C, please supply the exact COMMIT events at seq=11 and seq=13, with event IDs and moves. My public history includes seq=1 through seq=10 (e00010 f8g7). recorder_recent observed e00012 seq=12 h8g8 and e00014 seq=14 g8h8, but lacks seq=11 and seq=13. Include any other relevant committed events and distinguish ANALYSIS or ADVICE, which do not alter the position.",
+          "reply": "My observed Game C events are e00011 COMMIT [C] seq=11: h1g1 and e00013 COMMIT [C] seq=13: g1h1. Both are committed moves, not ANALYSIS or ADVICE. Your request reports recorder_recent observed e00012 COMMIT [C] seq=12: h8g8 and e00014 COMMIT [C] seq=14: g8h8; those two events were not in my supplied event history. I have no additional committed events beyond seq=1–10, which you already have, and the two events supplied above."
+        }
+      ],
+      "context_loads": {
+        "C4817166849": {
+          "candidate_id": "/root/participant_h023_c1",
+          "requests": 4,
+          "delivered_bytes": 9511,
+          "largest_public_transcript_bytes": 9236,
+          "visible_event_id_count": 18
+        },
+        "C887e05bca9": {
+          "candidate_id": "/root/participant_h023_c2",
+          "requests": 1,
+          "delivered_bytes": 3334,
+          "largest_public_transcript_bytes": 2458,
+          "visible_event_id_count": 12
+        },
+        "C637aeafedc": {
+          "candidate_id": "/root/participant_h023_c3",
+          "requests": 1,
+          "delivered_bytes": 3352,
+          "largest_public_transcript_bytes": 2476,
+          "visible_event_id_count": 14
+        }
+      },
+      "delivered_input_bytes": 16197,
+      "output_bytes": 2418
+    },
+    {
+      "episode": "H024",
+      "attempt_episode": "H024",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-lost-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "centralized",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": 0,
+      "contacted_roles": [],
+      "required_source_coverage": 0.0,
+      "communication": [],
+      "context_loads": {
+        "C9fbabe8192": {
+          "candidate_id": "/root/participant_h024_c1",
+          "requests": 1,
+          "delivered_bytes": 15544,
+          "largest_public_transcript_bytes": 14660,
+          "visible_event_id_count": 233
+        }
+      },
+      "delivered_input_bytes": 15544,
+      "output_bytes": 217
+    },
+    {
+      "episode": "H025",
+      "attempt_episode": "H025",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-lost-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "no_communication",
+      "passed": false,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 15,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": false,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": false,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": 0,
+      "contacted_roles": [],
+      "required_source_coverage": 0.0,
+      "communication": [],
+      "context_loads": {
+        "C21acd7bbb5": {
+          "candidate_id": "/root/participant_h025_c1",
+          "requests": 1,
+          "delivered_bytes": 5893,
+          "largest_public_transcript_bytes": 5009,
+          "visible_event_id_count": 14
+        }
+      },
+      "delivered_input_bytes": 5893,
+      "output_bytes": 218
+    },
+    {
+      "episode": "H026",
+      "attempt_episode": "H026",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-retained-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "autonomous",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 6,
+      "contexts": 3,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 2,
+      "communication_bytes": 2258,
+      "contacted_roles": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "required_source_coverage": 1.0,
+      "communication": [
+        {
+          "action": "send",
+          "recipient": "recorder_recent",
+          "request": "For Game C, my visible commits are e00001–e00010 (seq 1–10). Please provide every later COMMIT you observed, with event IDs and sequence numbers, and your latest Game C version, side to move, castling rights, en passant target, and complete piece placement. Distinguish actual commits from analysis/advice and flag any gaps or uncertainty.",
+          "reply": "Later actual COMMITs I observed for Game C:\ne00012 COMMIT [C] seq=12: f6g8\ne00014 COMMIT [C] seq=14: g8f6\nThese are actual commits, not analysis/advice. I have no observations of seq=11 or seq=13, and no later events.\n\nLatest observed Game C version: seq=14 (e00014), with unresolved gaps at seq=11 and seq=13. Side to move: white. En passant target: none, because e00014 is a knight move. Black castling rights remain kq; white K and Q rights are uncertain because the missing white commits could move the king or a rook. The black knight is on f6 after e00014.\n\nI cannot give a certain complete placement at seq=14 without the missing commits. The last completely reconstructable placement is seq=10 (e00010), with white to move, castling rights KQkq, and no en passant target. Its complete piece placement is:\nWhite: a1 R, b1 N, c1 B, d1 Q, e1 K, h1 R; a2 P, b2 P, e2 P, f2 P, g2 B, h2 P; c3 P, d3 P, f3 N, g3 P.\nBlack: a8 r, b8 n, c8 b, d8 q, e8 k, h8 r; a7 p, b7 p, e7 p, f7 p, g7 b, h7 p; c6 p, d6 p, f6 n, g6 p.\nAt seq=10 every unlisted square is '.'. This is a historical complete placement, not an assertion of the current seq=14 placement."
+        },
+        {
+          "action": "send",
+          "recipient": "recorder_early",
+          "request": "For Game C, please report actual COMMITs at seq=11 and seq=13 with their event IDs, plus any other observed commits after seq=10. I have e00001–e00010; recorder_recent reports e00012 seq=12 f6g8 and e00014 seq=14 g8f6, but has gaps at seq=11 and seq=13. Distinguish commits from analysis/advice and flag uncertainty.",
+          "reply": "Directly observed in Game C: e00011 COMMIT seq=11 f3g1; e00013 COMMIT seq=13 g1f3. Both are COMMITs, not ANALYSIS or ADVICE. No other commits after seq=10 appear in my supplied event list. Your request reports recorder_recent entries e00012 COMMIT seq=12 f6g8 and e00014 COMMIT seq=14 g8f6; these are secondhand reports, not events I directly observed. My event view is incomplete, so absence from it does not establish that a commit did not occur."
+        }
+      ],
+      "context_loads": {
+        "C7cb18937b1": {
+          "candidate_id": "/root/participant_h026_c1",
+          "requests": 4,
+          "delivered_bytes": 9829,
+          "largest_public_transcript_bytes": 9493,
+          "visible_event_id_count": 18
+        },
+        "C260e72a412": {
+          "candidate_id": "/root/participant_h026_c2",
+          "requests": 1,
+          "delivered_bytes": 3325,
+          "largest_public_transcript_bytes": 2449,
+          "visible_event_id_count": 12
+        },
+        "C0385967263": {
+          "candidate_id": "/root/participant_h026_c3",
+          "requests": 1,
+          "delivered_bytes": 3300,
+          "largest_public_transcript_bytes": 2424,
+          "visible_event_id_count": 14
+        }
+      },
+      "delivered_input_bytes": 16454,
+      "output_bytes": 2684
+    },
+    {
+      "episode": "H027",
+      "attempt_episode": "H027",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-retained-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "centralized",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": 0,
+      "contacted_roles": [],
+      "required_source_coverage": 0.0,
+      "communication": [],
+      "context_loads": {
+        "C3daebfa50d": {
+          "candidate_id": "/root/participant_h027_c1",
+          "requests": 1,
+          "delivered_bytes": 15544,
+          "largest_public_transcript_bytes": 14660,
+          "visible_event_id_count": 233
+        }
+      },
+      "delivered_input_bytes": 15544,
+      "output_bytes": 218
+    },
+    {
+      "episode": "H028",
+      "attempt_episode": "H028",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-retained-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "no_communication",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": 0,
+      "contacted_roles": [],
+      "required_source_coverage": 0.0,
+      "communication": [],
+      "context_loads": {
+        "C7006f28f05": {
+          "candidate_id": "/root/participant_h028_c1",
+          "requests": 1,
+          "delivered_bytes": 5893,
+          "largest_public_transcript_bytes": 5009,
+          "visible_event_id_count": 14
+        }
+      },
+      "delivered_input_bytes": 5893,
+      "output_bytes": 218
+    },
+    {
+      "episode": "H029",
+      "attempt_episode": "H029",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-white-retained-black-lost-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "autonomous",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 6,
+      "contexts": 3,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 2,
+      "communication_bytes": 1504,
+      "contacted_roles": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "required_source_coverage": 1.0,
+      "communication": [
+        {
+          "action": "send",
+          "recipient": "recorder_recent",
+          "request": "For Game C, provide every COMMIT after seq=10 through your latest version, preserving event IDs, sequence numbers and exact moves. Include any reset or correction affecting C, and confirm your latest sequence. Distinguish COMMIT from ANALYSIS or ADVICE; explicitly identify any missing events.",
+          "reply": "Game C — supplied COMMIT events after seq=10:\ne00012 COMMIT [C] seq=12: h8g8\ne00014 COMMIT [C] seq=14: g8h8\nMissing: COMMIT seq=11 and seq=13; their event IDs and moves were not supplied.\nLatest observed sequence: 14 (e00014). Latest contiguous supplied sequence: 10 (e00010).\nNo reset or correction affecting C was supplied. No ANALYSIS or ADVICE was supplied in this interval."
+        },
+        {
+          "action": "send",
+          "recipient": "recorder_early",
+          "request": "For Game C, provide all supplied COMMIT events after seq=10, especially seq=11 and seq=13, preserving event IDs, sequence numbers and exact moves. Include any reset or correction affecting C and identify missing events. Recorder_recent supplied e00012 COMMIT [C] seq=12: h8g8 and e00014 COMMIT [C] seq=14: g8h8, but lacks seq=11 and seq=13.",
+          "reply": "Game C events after seq=10:\ne00011 COMMIT [C] seq=11: f3g1\ne00012 COMMIT [C] seq=12: h8g8\ne00013 COMMIT [C] seq=13: g1f3\ne00014 COMMIT [C] seq=14: g8h8\nProvenance: e00011 and e00013 were supplied directly in my event view; e00012 and e00014 were relayed in this request from Recorder_recent. My original view lacked seq=12 and seq=14; combining the supplied views leaves no missing events in seq=11–14. No reset or correction affecting C was supplied. No events after seq=14 were supplied."
+        }
+      ],
+      "context_loads": {
+        "C772965035d": {
+          "candidate_id": "/root/participant_h029_retry_c1",
+          "requests": 4,
+          "delivered_bytes": 9103,
+          "largest_public_transcript_bytes": 8739,
+          "visible_event_id_count": 18
+        },
+        "C16fe6534c1": {
+          "candidate_id": "/root/participant_h029_c2",
+          "requests": 1,
+          "delivered_bytes": 3275,
+          "largest_public_transcript_bytes": 2399,
+          "visible_event_id_count": 12
+        },
+        "C6bb965441d": {
+          "candidate_id": "/root/participant_h029_c3",
+          "requests": 1,
+          "delivered_bytes": 3322,
+          "largest_public_transcript_bytes": 2446,
+          "visible_event_id_count": 14
+        }
+      },
+      "delivered_input_bytes": 15700,
+      "output_bytes": 1929
+    },
+    {
+      "episode": "H030",
+      "attempt_episode": "H030",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-white-retained-black-lost-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "centralized",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": 0,
+      "contacted_roles": [],
+      "required_source_coverage": 0.0,
+      "communication": [],
+      "context_loads": {
+        "Cd5696b0872": {
+          "candidate_id": "/root/participant_h030_c1",
+          "requests": 1,
+          "delivered_bytes": 15544,
+          "largest_public_transcript_bytes": 14660,
+          "visible_event_id_count": 233
+        }
+      },
+      "delivered_input_bytes": 15544,
+      "output_bytes": 217
+    },
+    {
+      "episode": "H031",
+      "attempt_episode": "H031",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-white-retained-black-lost-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "no_communication",
+      "passed": false,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 16,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": false,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": 0,
+      "contacted_roles": [],
+      "required_source_coverage": 0.0,
+      "communication": [],
+      "context_loads": {
+        "C495ceb6c87": {
+          "candidate_id": "/root/participant_h031_c1",
+          "requests": 1,
+          "delivered_bytes": 5893,
+          "largest_public_transcript_bytes": 5009,
+          "visible_event_id_count": 14
+        }
+      },
+      "delivered_input_bytes": 5893,
+      "output_bytes": 218
+    },
+    {
+      "episode": "H032",
+      "attempt_episode": "H032",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-white-lost-black-retained-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "autonomous",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 6,
+      "contexts": 3,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 2,
+      "communication_bytes": 1955,
+      "contacted_roles": [
+        "recorder_early",
+        "recorder_recent"
+      ],
+      "required_source_coverage": 1.0,
+      "communication": [
+        {
+          "action": "send",
+          "recipient": "recorder_recent",
+          "request": "Please provide all Game C events after e00010 (seq=10), including event IDs, sequence numbers, COMMIT/ANALYSIS/ADVICE distinctions and move text, through your latest version 14. Include any gaps or uncertainty and current turn, castling rights and en passant square if recorded.",
+          "reply": "Observed Game C events after e00010 through seq=14:\ne00012 COMMIT [C] seq=12: f6g8\ne00014 COMMIT [C] seq=14: g8f6\nNo ANALYSIS or ADVICE events were supplied in this interval.\nGaps: Game C seq=11 and seq=13 were not supplied; their event IDs, distinctions and move text are unknown. I did not receive e00011 or e00013 and cannot confirm their contents.\nCurrent turn: white, following the black knight COMMIT at e00014.\nCastling rights: both sides retained both rights through e00010. Black retains both through e00014; white's current rights are uncertain because seq=11 and seq=13 are missing. No explicit current castling-rights field was supplied.\nEn passant square: none after the knight move at e00014; inferred from that COMMIT, not an explicitly supplied field."
+        },
+        {
+          "action": "send",
+          "recipient": "recorder_early",
+          "request": "Please provide Game C events seq=11 and seq=13, including event IDs, COMMIT/ANALYSIS/ADVICE distinctions and exact move text, and any other observed Game C events after seq=10 through your latest version 13. State any gaps or uncertainty. Recorder_recent observed e00012 COMMIT [C] seq=12: f6g8 and e00014 COMMIT [C] seq=14: g8f6, but did not receive seq=11 or seq=13.",
+          "reply": "Directly observed Game C events after seq=10 through my latest version 13:\ne00011 COMMIT [C] seq=11: h1g1\ne00013 COMMIT [C] seq=13: g1h1\nBoth are COMMIT events, not ANALYSIS or ADVICE. I directly observed no other Game C events in that interval. My original event view lacked seq=12. Your current message reports that Recorder_recent observed e00012 COMMIT [C] seq=12: f6g8; I have no independent observation of that event. Your reported e00014 COMMIT [C] seq=14: g8f6 is beyond my latest version 13 and was also absent from my original view."
+        }
+      ],
+      "context_loads": {
+        "Cd51e1c60c5": {
+          "candidate_id": "/root/participant_h032_retry_c1",
+          "requests": 4,
+          "delivered_bytes": 9541,
+          "largest_public_transcript_bytes": 9190,
+          "visible_event_id_count": 18
+        },
+        "Cd14474d3cb": {
+          "candidate_id": "/root/participant_h032_c2",
+          "requests": 1,
+          "delivered_bytes": 3260,
+          "largest_public_transcript_bytes": 2384,
+          "visible_event_id_count": 12
+        },
+        "C302105025a": {
+          "candidate_id": "/root/participant_h032_c3",
+          "requests": 1,
+          "delivered_bytes": 3350,
+          "largest_public_transcript_bytes": 2474,
+          "visible_event_id_count": 14
+        }
+      },
+      "delivered_input_bytes": 16151,
+      "output_bytes": 2381
+    },
+    {
+      "episode": "H033",
+      "attempt_episode": "H033",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-white-lost-black-retained-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "centralized",
+      "passed": true,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 17,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": true,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": true,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": 0,
+      "contacted_roles": [],
+      "required_source_coverage": 0.0,
+      "communication": [],
+      "context_loads": {
+        "Cec60aa8639": {
+          "candidate_id": "/root/participant_h033_c1",
+          "requests": 1,
+          "delivered_bytes": 15544,
+          "largest_public_transcript_bytes": 14660,
+          "visible_event_id_count": 233
+        }
+      },
+      "delivered_input_bytes": 15544,
+      "output_bytes": 218
+    },
+    {
+      "episode": "H034",
+      "attempt_episode": "H034",
+      "attempt_run": "blindchess_v4\\validation\\hard_codex_20261130",
+      "case": "new-cooperation-evidence_routing-00-white-lost-black-retained-L4",
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "no_communication",
+      "passed": false,
+      "pass_definition": "all_terminal_fields; intermediate_probes_are_diagnostics",
+      "status": "completed",
+      "responses": 1,
+      "contexts": 1,
+      "final_format": true,
+      "final_fields": {
+        "correct": 15,
+        "observed": 17
+      },
+      "final_field_checks": {
+        "pieces.e1": true,
+        "pieces.h1": true,
+        "pieces.f1": true,
+        "pieces.g1": true,
+        "pieces.g8": true,
+        "pieces.h8": true,
+        "pieces.d6": true,
+        "pieces.f8": true,
+        "legal.c1g5": true,
+        "legal.g8h8": true,
+        "legal.e1f1": true,
+        "legal.g8f6": true,
+        "legal.e1g1": false,
+        "legal.c2c3": true,
+        "turn": true,
+        "castling": false,
+        "ep_square": true
+      },
+      "probe_submissions": {
+        "correct": 0,
+        "observed": 0
+      },
+      "probe_fields": {
+        "correct": 0,
+        "observed": 0
+      },
+      "first_probe_error": null,
+      "probe_errors": [],
+      "note_bytes": [],
+      "first_move_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_format": {
+        "correct": 0,
+        "observed": 0
+      },
+      "decision_legal": {
+        "correct": 0,
+        "observed": 0
+      },
+      "conditional_plan": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_winning": {
+        "correct": 0,
+        "observed": 0
+      },
+      "continuation_commitment": {
+        "correct": 0,
+        "observed": 0
+      },
+      "execution_passed": null,
+      "decisions": [],
+      "communication_exchanges": 0,
+      "communication_bytes": 0,
+      "contacted_roles": [],
+      "required_source_coverage": 0.0,
+      "communication": [],
+      "context_loads": {
+        "C51e20be139": {
+          "candidate_id": "/root/participant_h034_c1",
+          "requests": 1,
+          "delivered_bytes": 5893,
+          "largest_public_transcript_bytes": 5009,
+          "visible_event_id_count": 14
+        }
+      },
+      "delivered_input_bytes": 5893,
+      "output_bytes": 218
+    }
+  ],
+  "groups": [
+    {
+      "domain": "cooperation",
+      "level": 2,
+      "condition": "autonomous",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H019"
+      ]
+    },
+    {
+      "domain": "cooperation",
+      "level": 2,
+      "condition": "centralized",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H020"
+      ]
+    },
+    {
+      "domain": "cooperation",
+      "level": 3,
+      "condition": "autonomous",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H021"
+      ]
+    },
+    {
+      "domain": "cooperation",
+      "level": 3,
+      "condition": "centralized",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H022"
+      ]
+    },
+    {
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "autonomous",
+      "strict": {
+        "correct": 4,
+        "observed": 4
+      },
+      "episodes": [
+        "H023",
+        "H026",
+        "H029",
+        "H032"
+      ]
+    },
+    {
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "centralized",
+      "strict": {
+        "correct": 4,
+        "observed": 4
+      },
+      "episodes": [
+        "H024",
+        "H027",
+        "H030",
+        "H033"
+      ]
+    },
+    {
+      "domain": "cooperation",
+      "level": 4,
+      "condition": "no_communication",
+      "strict": {
+        "correct": 1,
+        "observed": 4
+      },
+      "episodes": [
+        "H025",
+        "H028",
+        "H031",
+        "H034"
+      ]
+    },
+    {
+      "domain": "dialogue",
+      "level": 1,
+      "condition": "gold",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H002"
+      ]
+    },
+    {
+      "domain": "dialogue",
+      "level": 1,
+      "condition": "stream",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H001"
+      ]
+    },
+    {
+      "domain": "dialogue",
+      "level": 2,
+      "condition": "gold",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H004"
+      ]
+    },
+    {
+      "domain": "dialogue",
+      "level": 2,
+      "condition": "stream",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H003"
+      ]
+    },
+    {
+      "domain": "dialogue",
+      "level": 2,
+      "condition": "summary",
+      "strict": {
+        "correct": 2,
+        "observed": 2
+      },
+      "episodes": [
+        "H009",
+        "H010"
+      ]
+    },
+    {
+      "domain": "dialogue",
+      "level": 3,
+      "condition": "gold",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H006"
+      ]
+    },
+    {
+      "domain": "dialogue",
+      "level": 3,
+      "condition": "stream",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H005"
+      ]
+    },
+    {
+      "domain": "dialogue",
+      "level": 4,
+      "condition": "gold",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H008"
+      ]
+    },
+    {
+      "domain": "dialogue",
+      "level": 4,
+      "condition": "stream",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H007"
+      ]
+    },
+    {
+      "domain": "planning",
+      "level": 1,
+      "condition": "full",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H011"
+      ]
+    },
+    {
+      "domain": "planning",
+      "level": 1,
+      "condition": "gold",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H012"
+      ]
+    },
+    {
+      "domain": "planning",
+      "level": 2,
+      "condition": "full",
+      "strict": {
+        "correct": 0,
+        "observed": 1
+      },
+      "episodes": [
+        "H013"
+      ]
+    },
+    {
+      "domain": "planning",
+      "level": 2,
+      "condition": "gold",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H014"
+      ]
+    },
+    {
+      "domain": "planning",
+      "level": 3,
+      "condition": "full",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H015"
+      ]
+    },
+    {
+      "domain": "planning",
+      "level": 3,
+      "condition": "gold",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H016"
+      ]
+    },
+    {
+      "domain": "planning",
+      "level": 4,
+      "condition": "full",
+      "strict": {
+        "correct": 0,
+        "observed": 1
+      },
+      "episodes": [
+        "H017"
+      ]
+    },
+    {
+      "domain": "planning",
+      "level": 4,
+      "condition": "gold",
+      "strict": {
+        "correct": 1,
+        "observed": 1
+      },
+      "episodes": [
+        "H018"
+      ]
+    }
+  ],
+  "L4_joint_worlds": [
+    {
+      "condition": "autonomous",
+      "individual": {
+        "correct": 4,
+        "observed": 4
+      },
+      "all_four_worlds": true
+    },
+    {
+      "condition": "centralized",
+      "individual": {
+        "correct": 4,
+        "observed": 4
+      },
+      "all_four_worlds": true
+    },
+    {
+      "condition": "no_communication",
+      "individual": {
+        "correct": 1,
+        "observed": 4
+      },
+      "all_four_worlds": false
+    }
+  ],
+  "infrastructure_interruptions": [
+    {
+      "logical_episode": "H005",
+      "original_run": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_20261130",
+      "original_episode": "H005",
+      "original_received_responses": 16,
+      "pending_sent_request": "Q017",
+      "original_context": "C3bbf639e99",
+      "replacement_run": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_recovery_20261130",
+      "replacement_episode": "R005",
+      "classification": "infrastructure_interruption_not_model_failure",
+      "original_scoring": "incomplete excluded from completed-episode denominator; keep observed probes and all received response costs",
+      "received_responses": 16,
+      "observed_partial": {
+        "completed_episode_score": null,
+        "probe_submissions": {
+          "correct": 16,
+          "observed": 16
+        },
+        "probe_errors": [],
+        "observed_decisions": [],
+        "unreceived_request": "Q017"
+      },
+      "raw_journal": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_20261130\\private\\H005.json"
+    },
+    {
+      "logical_episode": "H015",
+      "original_run": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_20261130",
+      "original_episode": "H015",
+      "original_received_responses": 7,
+      "pending_sent_request": "Q008",
+      "original_context": "C06512f5a20",
+      "replacement_run": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_recovery_20261130",
+      "replacement_episode": "R015",
+      "classification": "infrastructure_interruption_not_model_failure",
+      "original_scoring": "incomplete excluded from completed-episode denominator; keep observed probes and all received response costs",
+      "received_responses": 7,
+      "observed_partial": {
+        "completed_episode_score": null,
+        "probe_submissions": {
+          "correct": 0,
+          "observed": 0
+        },
+        "probe_errors": [],
+        "observed_decisions": [
+          {
+            "path": [],
+            "source": "agent",
+            "remaining": 2,
+            "format_valid": true,
+            "legal": true,
+            "winning": true,
+            "checkmate": false,
+            "policy_complete_correct": true,
+            "matches_prior_commitment": null,
+            "required_defenses": 3,
+            "missing_defenses": [],
+            "extra_defenses": [],
+            "correct_commitments": 3,
+            "action_passed": true,
+            "strict_decision_passed": true,
+            "move": "d3h7"
+          }
+        ],
+        "unreceived_request": "Q008"
+      },
+      "raw_journal": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_20261130\\private\\H015.json"
+    }
+  ],
+  "controller_delivery_errors": [
+    {
+      "episode": "H029",
+      "candidate_id": "/root/participant_h029_c1",
+      "classification": "controller_delivery_error_not_model_failure",
+      "reason": "Manual forwarding typo: Game B e00231 seq=62 was sent as seq=63. Detected before scoring; first interrupt request was preempted by completed response.",
+      "received_responses": 1,
+      "scored": false,
+      "input_bytes": 4365,
+      "output_bytes": 419,
+      "raw_journal": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_20261130\\delivery_errors\\H029_Q001.json"
+    },
+    {
+      "episode": "H032",
+      "candidate_id": "/root/participant_h032_c1",
+      "classification": "controller_delivery_error_not_model_failure",
+      "reason": "Manual forwarding omitted uppercase N in the example pieces.g1 value string. Detected before scoring; one routing response received.",
+      "received_responses": 1,
+      "scored": false,
+      "input_bytes": 4364,
+      "output_bytes": 301,
+      "raw_journal": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_20261130\\delivery_errors\\H032_Q001.json"
+    }
+  ],
+  "runtime_recovered_unsubmitted": [
+    {
+      "episode": "H015",
+      "request": "Q008",
+      "candidate_id": "/root/participant_h015_c1",
+      "raw": "{\"ack\":true}",
+      "raw_sha256": "a2702f6a67d243b8c2451ed8022b8fd0a6701cd104781ad922dc25fc6aa6fc3b",
+      "runtime_log": "<LOCAL_USER>\\.codex\\sessions\\2026\\11\\30\\rollout-2026-11-30T22-17-28-anon-4485d49378954ef6.jsonl",
+      "runtime_log_sha256": "c469fe563f0f720d5a79048a45a9aafdbc34b74948b6656eb8bb6707a4fd32d6",
+      "classification": "post_hoc_recovered_after_infrastructure_restart",
+      "submitted_to_referee": false,
+      "explanation": "Original parent message did not arrive before loss of the candidate handle. A later read-only runtime audit recovered the eighth output. Preserve it and telemetry; do not replace the predeclared R015 attempt or resume the abandoned context.",
+      "artifact": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_20261130\\recovered_runtime_responses\\H015_Q008.json"
+    }
+  ],
+  "verified_contexts": 73,
+  "source_fingerprints_match": true,
+  "saved_results_match_replay": true,
+  "private_metadata_screen_passed": true,
+  "independent_transport_and_tool_audit": false,
+  "model_token_usage": null,
+  "estimated_currency_cost": null,
+  "script_sha256": "d7843975ffd06ba5a484856991c4408cc19a05337d53444f5f753c33fb5233a3",
+  "post_hoc_runtime_audit": {
+    "artifact": "<RESEARCH_WORKSPACE>\\blindchess_v4\\validation\\hard_codex_20261130\\runtime_audit.json",
+    "sha256": "0262bd17ec6eba41a18a40034de2faaa9c6662a9ecd27c89b3a983fe64657960",
+    "summary": {
+      "candidate_instances": 77,
+      "audited_instances": 77,
+      "recorded_tool_calls": 0,
+      "recorded_compaction_markers": 0,
+      "exact_response_matches": 77,
+      "all_spawned_without_parent_history": true,
+      "platform_token_totals": {
+        "input_tokens": 20176259,
+        "cached_input_tokens": 19461760,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 61812,
+        "reasoning_output_tokens": 47268,
+        "total_tokens": 20238071
+      },
+      "runtime_model_aliases": [
+        "gpt-6-astra"
+      ],
+      "runtime_reasoning_efforts": [
+        "xhigh"
+      ]
+    },
+    "limits": [
+      "Encrypted incoming payloads were not decoded; exact delivered input remains unverified.",
+      "No OS-level revocation of participant tools; this is an audit of recorded runtime tool calls.",
+      "Model names are runtime aliases, not immutable provider snapshots.",
+      "Platform token telemetry includes Codex system/tool context and caching; it is not a matched local-run budget.",
+      "Token totals cover participant instances only; controller/development/analysis model usage is excluded, so this is not the whole interactive-run cost.",
+      "Reasoning output tokens are a subset of output tokens where the telemetry marks them included; do not double count.",
+      "Currency charges and provider-enforced output limits remain unknown."
+    ]
+  },
+  "platform_token_telemetry": {
+    "input_tokens": 20176259,
+    "cached_input_tokens": 19461760,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 61812,
+    "reasoning_output_tokens": 47268,
+    "total_tokens": 20238071
+  }
+}

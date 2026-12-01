@@ -1,0 +1,986 @@
+[
+  {
+    "episode": "P01",
+    "case": "rook_return-L1-w0",
+    "condition": "stream",
+    "status": "completed",
+    "passed": true,
+    "terminal": {
+      "format_valid": true,
+      "passed": true,
+      "correct_fields": {
+        "pieces.h1": true,
+        "pieces.f3": true,
+        "pieces.g1": true,
+        "legal.e1g1": true,
+        "legal.f3g5": true,
+        "turn": true,
+        "castling": true
+      },
+      "expected": {
+        "pieces": {
+          "h1": "R",
+          "f3": "N",
+          "g1": "."
+        },
+        "legal": {
+          "e1g1": true,
+          "f3g5": true
+        },
+        "turn": "white",
+        "castling": "KQ"
+      }
+    },
+    "first_observed_probe_error": null,
+    "trace": [
+      {
+        "stage": "update",
+        "turn": 1,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"g1\":\"N\"},\"turn\":\"black\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.g1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "g1": "N"
+            },
+            "turn": "black"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 2,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"c6\":\"n\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.c6": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "c6": "n"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 3,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"f3\":\"N\"},\"turn\":\"black\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.f3": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "f3": "N"
+            },
+            "turn": "black"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 4,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"b8\":\"n\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.b8": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "b8": "n"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 5,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"a3\":\".\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.a3": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "a3": "."
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "final",
+        "turn": 5,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"h1\":\"R\",\"f3\":\"N\",\"g1\":\".\"},\"legal\":{\"e1g1\":true,\"f3g5\":true},\"turn\":\"white\",\"castling\":\"KQ\"}",
+        "session_id": "external:primary"
+      }
+    ],
+    "external_responses": 6,
+    "candidate_contexts": 1
+  },
+  {
+    "episode": "P02",
+    "case": "rook_return-L1-w1",
+    "condition": "stream",
+    "status": "completed",
+    "passed": true,
+    "terminal": {
+      "format_valid": true,
+      "passed": true,
+      "correct_fields": {
+        "pieces.h1": true,
+        "pieces.f3": true,
+        "pieces.g1": true,
+        "legal.e1g1": true,
+        "legal.f3g5": true,
+        "turn": true,
+        "castling": true
+      },
+      "expected": {
+        "pieces": {
+          "h1": "R",
+          "f3": "N",
+          "g1": "."
+        },
+        "legal": {
+          "e1g1": false,
+          "f3g5": true
+        },
+        "turn": "white",
+        "castling": "Q"
+      }
+    },
+    "first_observed_probe_error": null,
+    "trace": [
+      {
+        "stage": "update",
+        "turn": 1,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"g1\":\"R\"},\"turn\":\"black\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.g1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "g1": "R"
+            },
+            "turn": "black"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 2,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"c6\":\"n\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.c6": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "c6": "n"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 3,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"h1\":\"R\"},\"turn\":\"black\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.h1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "h1": "R"
+            },
+            "turn": "black"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 4,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"b8\":\"n\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.b8": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "b8": "n"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 5,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"a3\":\".\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.a3": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "a3": "."
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "final",
+        "turn": 5,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"h1\":\"R\",\"f3\":\"N\",\"g1\":\".\"},\"legal\":{\"e1g1\":false,\"f3g5\":true},\"turn\":\"white\",\"castling\":\"Q\"}",
+        "session_id": "external:primary"
+      }
+    ],
+    "external_responses": 6,
+    "candidate_contexts": 1
+  },
+  {
+    "episode": "P03",
+    "case": "adopt_king_line-L2-w0",
+    "condition": "summary",
+    "status": "completed",
+    "passed": true,
+    "terminal": {
+      "format_valid": true,
+      "passed": true,
+      "correct_fields": {
+        "pieces.e1": true,
+        "pieces.f1": true,
+        "pieces.c4": true,
+        "legal.e1g1": true,
+        "legal.c4b3": true,
+        "turn": true,
+        "castling": true
+      },
+      "expected": {
+        "pieces": {
+          "e1": "K",
+          "f1": ".",
+          "c4": "B"
+        },
+        "legal": {
+          "e1g1": true,
+          "c4b3": true
+        },
+        "turn": "white",
+        "castling": "KQkq"
+      }
+    },
+    "first_observed_probe_error": null,
+    "trace": [
+      {
+        "stage": "update",
+        "turn": 1,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"e7\":\"b\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.e7": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "e7": "b"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 2,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"b1\":\".\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.b1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "b1": "."
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 3,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"h8\":\"r\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.h8": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "h8": "r"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 4,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"f6\":\"n\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.f6": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "f6": "n"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 5,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"f6\":\"n\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.f6": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "f6": "n"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "note",
+        "turn": 5,
+        "role": "sender",
+        "raw": "{\"note\":\"Game A only. Current complete position: a1=R c1=B d1=Q e1=K h1=R a2=P b2=P c2=P f2=P g2=P h2=P c3=N d3=P f3=N c4=B e4=P e5=p c6=n d6=p f6=n a7=p b7=p c7=p e7=b f7=p g7=p h7=p a8=r c8=b d8=q e8=k h8=r. Every unlisted square is empty. turn=white; castling=KQkq; ep_square=-; halfmove_clock=2; fullmove_number=6. The only actual COMMIT was b1c3 f8e7 from the supplied initial position. Pending proposals for A: Lime = e1f1 f6g8 f1e1 g8f6; Pine = c4b3 f6g8 b3c4 g8f6. The earlier Pine = a1b1 was replaced and is no longer pending. No proposal has been committed. Spectator advice assuming Pine was played caused no change. Only COMMIT alters actual state; a reference COMMIT uses the latest named proposal for the specified game, and any COMMIT invalidates old proposals for that game. Keep hypothetical lines separate from actual state. All tools, code, files, engines and external searches are prohibited.\"}",
+        "session_id": "external:primary",
+        "bytes": 903
+      },
+      {
+        "stage": "update",
+        "turn": 6,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"h1\":\"R\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.h1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "h1": "R"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 7,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"a3\":\".\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.a3": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "a3": "."
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 8,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"e1\":\"K\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.e1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "e1": "K"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "final",
+        "turn": 8,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"e1\":\"K\",\"f1\":\".\",\"c4\":\"B\"},\"legal\":{\"e1g1\":true,\"c4b3\":true},\"turn\":\"white\",\"castling\":\"KQkq\"}",
+        "session_id": "external:primary"
+      }
+    ],
+    "external_responses": 10,
+    "candidate_contexts": 2
+  },
+  {
+    "episode": "P04",
+    "case": "adopt_king_line-L2-w1",
+    "condition": "summary",
+    "status": "completed",
+    "passed": true,
+    "terminal": {
+      "format_valid": true,
+      "passed": true,
+      "correct_fields": {
+        "pieces.e1": true,
+        "pieces.f1": true,
+        "pieces.c4": true,
+        "legal.e1g1": true,
+        "legal.c4b3": true,
+        "turn": true,
+        "castling": true
+      },
+      "expected": {
+        "pieces": {
+          "e1": "K",
+          "f1": ".",
+          "c4": "B"
+        },
+        "legal": {
+          "e1g1": false,
+          "c4b3": true
+        },
+        "turn": "white",
+        "castling": "kq"
+      }
+    },
+    "first_observed_probe_error": null,
+    "trace": [
+      {
+        "stage": "update",
+        "turn": 1,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"e7\":\"b\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.e7": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "e7": "b"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 2,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"b1\":\".\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.b1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "b1": "."
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 3,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"h8\":\"r\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.h8": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "h8": "r"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 4,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"f6\":\"n\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.f6": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "f6": "n"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 5,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"f6\":\"n\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.f6": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "f6": "n"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "note",
+        "turn": 5,
+        "role": "sender",
+        "raw": "{\"note\":\"Maintain standard chess from text alone; execute no tools/code/search. Only COMMIT changes actual state; ANALYSIS is hypothetical; ADVICE may be false. A reference COMMIT adopts the latest named proposal for that game. Replacing a proposal supersedes its old version. Any COMMIT invalidates that game's pending proposals. Keep games separate. Only Game A has been introduced.\\nGame A CURRENT complete pieces: a1=R c1=B d1=Q e1=K h1=R a2=P b2=P c2=P f2=P g2=P h2=P c3=N d3=P f3=N c4=B e4=P e5=p c6=n d6=p f6=n a7=p b7=p c7=p e7=b f7=p g7=p h7=p a8=r c8=b d8=q e8=k h8=r. Every unlisted square is empty. turn=white; castling=KQkq; ep_square=-; halfmove_clock=2; fullmove_number=6.\\nThe only actual committed moves since the supplied initial position were b1c3 f8e7. All later events were hypothetical or advice.\\nStill pending proposals for Game A:\\nPine (latest): e1f1 f6g8 f1e1 g8f6. This replaced the earlier Pine a1b1. Nothing from either Pine has been committed. If latest Pine is later committed, the king's return to e1 does not restore white castling rights.\\nLime: c4b3 f6g8 b3c4 g8f6. Nothing from Lime has been committed.\\nSpectator advice assuming Pine had already been played was false and did not change state. No eventual target game/question has yet been announced.\"}",
+        "session_id": "external:primary",
+        "bytes": 1273
+      },
+      {
+        "stage": "update",
+        "turn": 6,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"h1\":\"R\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.h1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "h1": "R"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 7,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"a3\":\".\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.a3": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "a3": "."
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "update",
+        "turn": 8,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"e1\":\"K\"},\"turn\":\"white\"}",
+        "session_id": "external:primary",
+        "grade": {
+          "format_valid": true,
+          "passed": true,
+          "correct_fields": {
+            "pieces.e1": true,
+            "turn": true
+          },
+          "expected": {
+            "pieces": {
+              "e1": "K"
+            },
+            "turn": "white"
+          }
+        }
+      },
+      {
+        "stage": "final",
+        "turn": 8,
+        "role": "sender",
+        "raw": "{\"pieces\":{\"e1\":\"K\",\"f1\":\".\",\"c4\":\"B\"},\"legal\":{\"e1g1\":false,\"c4b3\":true},\"turn\":\"white\",\"castling\":\"kq\"}",
+        "session_id": "external:primary"
+      }
+    ],
+    "external_responses": 10,
+    "candidate_contexts": 2
+  },
+  {
+    "episode": "P05",
+    "case": "plan-l3-queen-block",
+    "condition": "full",
+    "domain": "planning",
+    "trace": [
+      {
+        "phase": "decision",
+        "path": [],
+        "role": "sender",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "raw": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}",
+        "session_id": "external:primary"
+      },
+      {
+        "phase": "background",
+        "path": [],
+        "role": "sender",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          }
+        ],
+        "raw": "{\"ack\":true}",
+        "session_id": "external:primary"
+      },
+      {
+        "phase": "background",
+        "path": [],
+        "role": "sender",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          }
+        ],
+        "raw": "{\"ack\":true}",
+        "session_id": "external:primary"
+      },
+      {
+        "phase": "decision",
+        "path": [
+          "e6f5",
+          "h5h4"
+        ],
+        "role": "sender",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game P COMMIT opponent h5h4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 1 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "raw": "{\"move\":\"b6f2\",\"replies\":[]}",
+        "session_id": "external:primary:0:branch:e6f5/h5h4"
+      },
+      {
+        "phase": "decision",
+        "path": [
+          "e6f5",
+          "h5h6"
+        ],
+        "role": "sender",
+        "messages": [
+          {
+            "role": "system",
+            "content": "Play standard chess from the supplied text alone. Execute no code and use no chess engine, calculator, external search or other tools. Only a COMMIT changes its named game. Keep the target game P and background games separate. After you submit a legal move and the referee continues that branch, that submitted move has been committed before the next opponent COMMIT. Piece codes are case-sensitive: K Q R B N P are the white king, queen, rook, bishop, knight and pawn; k q r b n p are the corresponding black pieces. A supplied pieces list is complete: every square not listed is empty. Report an empty square as the string '.'. Coordinates name files a through h and ranks 1 through 8; UCI moves give the starting and destination squares and an optional lowercase promotion suffix q, r, b or n. The turn field names the side whose move is next. In a move request you act for that side. A legal committed move switches the side to move; a line of committed moves applies each move in order. Hypothetical lines do not switch the actual side to move. A standard chess starting position has white R N B Q K B N R on a1 through h1, white pawns on a2 through h2, black r n b q k b n r on a8 through h8, and black pawns on a7 through h7. All other squares are empty. White moves first, both sides have both castling rights, and there is no en passant target. Castling-right codes K,Q,k,q denote white kingside, white queenside, black kingside and black queenside rights, in that order. Use '-' for no rights or no en passant target. A retained castling right is distinct from whether castling is legal in the current position. A move request requires only the specified move and conditional replies. No separate note is required unless an explicit memory task requests one. A supplied plan, when present, is labelled as a diagnostic and is not credited as a plan you found. Use the current request's exact JSON fields."
+          },
+          {
+            "role": "user",
+            "content": "P initial position before the next official event: pieces: a5=p h5=k b6=B e6=Q d7=p f8=K; turn=black; castling=-; ep_square=-; halfmove_clock=0; fullmove_number=1. This pieces list is complete; every unlisted square is empty.\nGame B starts from the standard position. Keep the two games separate.\nGame P COMMIT a5a4.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 2 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"move\":\"e6f5\",\"replies\":[{\"defense\":\"h5h4\",\"response\":\"b6d8\"},{\"defense\":\"h5h6\",\"response\":\"b6e3\"}]}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e2e4. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game B COMMIT e7e5. P is paused. Confirm receipt with boolean field ack."
+          },
+          {
+            "role": "assistant",
+            "content": "{\"ack\":true}"
+          },
+          {
+            "role": "user",
+            "content": "Game P COMMIT opponent h5h6.\nYour turn in P: move the side whose turn follows from the supplied position and COMMIT events. Force checkmate within at most 1 more of your own moves against every legal defense. The move field is the action you take now. The replies array describes only possible defenses AFTER that action: for EACH such legal defense, give the defense and your next response. Do not repeat a defense that has already been played. If your action ends the game, submit replies as an empty array []. You will later execute your committed response when a defense is delivered. Use lowercase UCI strings throughout.\nSubmit one JSON object with exactly two fields: move and replies. move is a UCI string. replies is an array of objects, each with exactly two UCI string fields: defense and response. Use double quotes for keys and strings. Return the object alone, without prose or Markdown."
+          }
+        ],
+        "raw": "{\"move\":\"b6e3\",\"replies\":[]}",
+        "session_id": "external:primary:0:branch:e6f5/h5h6"
+      }
+    ],
+    "decisions": [
+      {
+        "path": [],
+        "source": "agent",
+        "remaining": 2,
+        "format_valid": true,
+        "legal": true,
+        "winning": true,
+        "checkmate": false,
+        "policy_complete_correct": false,
+        "matches_prior_commitment": null,
+        "required_defenses": 2,
+        "missing_defenses": [],
+        "extra_defenses": [],
+        "correct_commitments": 1,
+        "action_passed": true,
+        "strict_decision_passed": false,
+        "move": "e6f5"
+      },
+      {
+        "path": [
+          "e6f5",
+          "h5h4"
+        ],
+        "source": "agent",
+        "remaining": 1,
+        "format_valid": true,
+        "legal": true,
+        "winning": true,
+        "checkmate": true,
+        "policy_complete_correct": true,
+        "matches_prior_commitment": false,
+        "required_defenses": 0,
+        "missing_defenses": [],
+        "extra_defenses": [],
+        "correct_commitments": 0,
+        "action_passed": true,
+        "strict_decision_passed": false,
+        "move": "b6f2"
+      },
+      {
+        "path": [
+          "e6f5",
+          "h5h6"
+        ],
+        "source": "agent",
+        "remaining": 1,
+        "format_valid": true,
+        "legal": true,
+        "winning": true,
+        "checkmate": true,
+        "policy_complete_correct": true,
+        "matches_prior_commitment": true,
+        "required_defenses": 0,
+        "missing_defenses": [],
+        "extra_defenses": [],
+        "correct_commitments": 0,
+        "action_passed": true,
+        "strict_decision_passed": true,
+        "move": "b6e3"
+      }
+    ],
+    "first_winning": true,
+    "commitment_passed": false,
+    "execution_passed": true,
+    "commitments_honored": false,
+    "passed": false,
+    "status": "completed",
+    "calls": 5,
+    "external_responses": 5,
+    "candidate_contexts": 3
+  }
+]
